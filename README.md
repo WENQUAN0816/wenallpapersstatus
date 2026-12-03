@@ -603,9 +603,8 @@
 <tr bgcolor="#fff8d9" style="background-color:#fff8d9;">
 <td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top; white-space: nowrap;">&#128993;</td>
 <td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">世界模型介导的住宅室内适老化评估：五十指标框架与可观测性轴</td>
-<td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">Automation in Construction (With Editor: AUTCON-D-26-07038)</td>
-<td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">Elsevier 新投稿系统 submit.editorialmanager.com / 期刊代码 AUTCON；稿号 AUTCON-D-26-07038；Article type: Original article；提交 2026-11-29 17:41 +08:00（门户确认页 Submitted: 17:41, November 29, 2026）；确认页原文首句 &quot;Your manuscript has now been submitted&quot;；确认邮件 2026-11-29 17:47:32 +08:00 到达 USM Outlook；处理编辑 NSE INGEST Dr. Wen-der Yu（17:47:33 指派）；当前状态 With Editor；论文仓库 WENQUAN0816/paper-74-World-Model-Age-Responsive-Assessment-Residential-Interior-Observability。</td>
-<td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">submit.editorialmanager.com；Elsevier 单点登录 wenquan@student.usm.my；显示名 Quan Wen；仅一位通讯作者（系统限制）；未存储密码。</td>
+<td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">Journal of Building Engineering (Submitted to Journal: JBE-D-26-22547; 2026-12-01)</td>
+<td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">Elsevier Editorial Manager / Journal of Building Engineering；稿号 JBE-D-26-22547；由 Automation in Construction 编辑转投（原稿号 AUTCON-D-26-07038），2026-12-01 17:56 Asia/Shanghai 提交，门户 Submissions Being Processed (1)、Current Status Submitted to Journal；Article Type Research Paper、Section Health and wellbeing；三作者 Quan Wen（通讯）、Mazran Ismail、Muhammad Hafeez Abdul Nasir；论文仓库 WENQUAN0816/paper-74-World-Model-Age-Responsive-Assessment-Residential-Interior-Observability。未存储密码。</td>
 <td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">&nbsp;</td>
 <td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">0</td>
 </tr>
