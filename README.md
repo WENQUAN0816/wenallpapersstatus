@@ -1,6 +1,6 @@
 # 全部论文投稿状态
 
-> **最后更新：** 2026-12-02
+> **最后更新：** 2026-12-03
 
 > 前端显示仅保留中文内容；期刊名称保持英文；GitHub 仓库链接不在前端表格显示。
 
@@ -606,6 +606,7 @@
 <td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">Journal of Building Engineering (Submitted to Journal: JBE-D-26-22547; 2026-12-01)</td>
 <td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">Elsevier Editorial Manager / Journal of Building Engineering；稿号 JBE-D-26-22547；由 Automation in Construction 编辑转投（原稿号 AUTCON-D-26-07038），2026-12-01 17:56 Asia/Shanghai 提交，门户 Submissions Being Processed (1)、Current Status Submitted to Journal；Article Type Research Paper、Section Health and wellbeing；三作者 Quan Wen（通讯）、Mazran Ismail、Muhammad Hafeez Abdul Nasir；论文仓库 WENQUAN0816/paper-74-World-Model-Age-Responsive-Assessment-Residential-Interior-Observability。未存储密码。</td>
 <td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">&nbsp;</td>
+<td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">0</td>
 <td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">0</td>
 </tr>
 
