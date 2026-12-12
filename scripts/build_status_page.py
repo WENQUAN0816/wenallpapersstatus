@@ -348,10 +348,24 @@ def build_xr_index():
     return out
 
 
+# MDPI 官方 Ei Compendex 名单（https://www.mdpi.com/about/journals/compendex）
+# 本地 journals/ei_journals_raw.csv 是第三方 Engineering Village 摘录，未收录 MDPI 刊，
+# 直接用会漏判。以下刊名按 MDPI 官网 compendex 页核对，附收录起始日期。
+EI_MANUAL = {
+    "FUTURE INTERNET",     # 2012-04-12
+    "COMPUTERS",           # 2025-04-09
+    "INFORMATION",         # 2013-02-19
+    "ALGORITHMS",          # 2013-02-25
+    "TECHNOLOGIES",        # 2025-04-09
+}
+
+
 def build_ei_set():
     path = first_existing(ROOT / "journals" / "ei_journals_raw.csv", HOME / "EIlist" / "ei_journals_raw.csv")
     rows = load_csv(path)
-    return {norm_name(r.get("Journal_Name") or r.get("Journal") or r.get("Source title")) for r in rows}
+    out = {norm_name(r.get("Journal_Name") or r.get("Journal") or r.get("Source title")) for r in rows}
+    out |= {norm_name(n) for n in EI_MANUAL}
+    return out
 
 
 def build_jcr_index():
