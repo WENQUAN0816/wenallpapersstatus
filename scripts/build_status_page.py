@@ -262,9 +262,9 @@ CORRESPONDING_AUTHOR_MAP = {
 
 RECOMMEND_MAP = {
     "基于条件 GAN 与随机森林的多源数据融合社区韧性评估：来自中国河南的证据": "Frontiers in Environmental Science；International Journal of Disaster Risk Reduction；Sustainable Cities and Society",
-    "基于注意力机制与跨模态特征融合的痴呆早期检测多模态情绪分析": "Frontiers in Neurology；IEEE Journal of Biomedical and Health Informatics；Biomedical Signal Processing and Control；Computers in Biology and Medicine",
+    "基于注意力机制与跨模态特征融合的痴呆早期检测多模态情绪分析": "Brain Informatics；Computer Methods in Biomechanics and Biomedical Engineering: Imaging and Visualization；Biomedical Engineering - Applications, Basis and Communications",
     "基于多模态特征学习的依赖感知三维场景图生成：用于自动化居家适老环境评估": "Applied Sciences；Pattern Recognition；Image and Vision Computing；IEEE Access",
-    "灵活半监督元学习少样本居家安全评估网络": "IEEE Access；Engineering Applications of Artificial Intelligence；Sensors",
+    "灵活半监督元学习少样本居家安全评估网络": "Neural Computing and Applications；Journal of Ambient Intelligence and Humanized Computing；International Journal of Cognitive Computing in Engineering",
     "面向多层粮仓围护结构的梯度纳米结构气凝胶复合保温材料": "Applied Thermal Engineering；Journal of Materials Research and Technology；Construction and Building Materials",
     "基于线性调度法的适老改造模块制造多目标优化": "Computers & Industrial Engineering",
     "适老社区时序评估的贝叶斯元学习框架": "Neurocomputing；Energy；BMC Medical Research Methodology",

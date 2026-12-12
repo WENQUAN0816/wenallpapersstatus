@@ -379,7 +379,7 @@
     "statusOrder": 0,
     "title": "基于注意力机制与跨模态特征融合的痴呆早期检测多模态情绪分析",
     "journalTrack": "Computers in Biology and Medicine (Rejected: CIBM-D-26-00934) → Biomedical Signal Processing and Control (Rejected: BSPC-D-26-07670) → Frontiers in Neurology (Rejected: 1901990) → Frontiers in Aging Neuroscience (Rejected: 1852729; user confirmation 2026-08-10)",
-    "submissionSystemInfo": "Frontiers submission portal / My Frontiers；Frontiers in Neurology 稿号 1901990 于 2026-06-08 20:26 Asia/Shanghai 收到 cannot be accepted 决定（Gmail messageId 19ea732c9f55b293）；同题稿 Frontiers in Aging Neuroscience 稿号 1852729 于 2026-06-08 20:31 Asia/Shanghai 收到 source data/code/original images/ethics approval 原件及英文译文请求，截止 2026-06-24（Gmail messageId 19ea737369baf8cb）。投稿系统账号 Peng Chao / hngmpengchao@gmail.com；未存储密码。",
+    "submissionSystemInfo": "Frontiers submission portal / My Frontiers；Frontiers in Neurology 稿号 1901990 于 2026-06-08 20:26 Asia/Shanghai 收到 cannot be accepted 决定（Gmail messageId 19ea732c9f55b293）；同题稿 Frontiers in Aging Neuroscience 稿号 1852729 于 2026-06-08 20:31 Asia/Shanghai 收到 source data/code/original images/ethics approval 原件及英文译文请求，截止 2026-06-24（Gmail messageId 19ea737369baf8cb）。投稿系统账号 Peng Chao / hngmpengchao@gmail.com；未存储密码。；2026-12-13 作者口径更正：Han Xueping / xuepinghan118@gmail.com，原 Peng Chao 记录保留为历史投稿账号名",
     "loginInfo": "",
     "codexCode": "",
     "rejectionIndex": 4,
@@ -394,12 +394,12 @@
     "jcr": "",
     "impactFactor": "",
     "indexType": "",
-    "recommendedJournals": "Frontiers in Neurology；IEEE Journal of Biomedical and Health Informatics；Biomedical Signal Processing and Control；Computers in Biology and Medicine",
-    "authors": "Peng Chao",
+    "recommendedJournals": "Brain Informatics；Computer Methods in Biomechanics and Biomedical Engineering: Imaging and Visualization；Biomedical Engineering - Applications, Basis and Communications",
+    "authors": "Han Xueping",
     "correspondingAuthors": [
-      "Peng Chao"
+      "Han Xueping"
     ],
-    "situation": "待投稿。英文题名为 “Multimodal Emotion Analysis for Early Dementia Detection with Attention Mechanisms and Cross-Modal Feature Fusion”。2026-06-08 20:26 Asia/Shanghai 收到 Frontiers in Neurology 稿号 1901990 decision cannot be accepted（Gmail messageId 19ea732c9f55b293）。同题稿 Frontiers in Aging Neuroscience 稿号 1852729 于 2026-06-08 20:31 Asia/Shanghai 收到数据/材料请求（Gmail messageId 19ea737369baf8cb），要求 source data、code/script、original images（如适用）、ethics approval 原件及英文译文，截止 2026-06-24。2026-08-10 03:42:40 +08:00，用户明确指示所有目前在投且论文作者为 Peng Chao 的稿件一律按被拒稿处理；据此将 1852729 记录为已拒稿并回到待投稿。该状态依据为用户明确确认，正式决定邮件时间和拒稿原因未提供。",
+    "situation": "待投稿。英文题名为 “Multimodal Emotion Analysis for Early Dementia Detection with Attention Mechanisms and Cross-Modal Feature Fusion”。2026-06-08 20:26 Asia/Shanghai 收到 Frontiers in Neurology 稿号 1901990 decision cannot be accepted（Gmail messageId 19ea732c9f55b293）。同题稿 Frontiers in Aging Neuroscience 稿号 1852729 于 2026-06-08 20:31 Asia/Shanghai 收到数据/材料请求（Gmail messageId 19ea737369baf8cb），要求 source data、code/script、original images（如适用）、ethics approval 原件及英文译文，截止 2026-06-24。2026-08-10 03:42:40 +08:00，用户明确指示所有目前在投且论文作者为 Peng Chao 的稿件一律按被拒稿处理；据此将 1852729 记录为已拒稿并回到待投稿。该状态依据为用户明确确认，正式决定邮件时间和拒稿原因未提供。\n\n2026-12-13 更正：作者由 Peng Chao 更正为 Han Xueping（单作者，通讯 xuepinghan118@gmail.com）。推荐期刊已重选为 Ei Compendex 收录、且无 SCIE/SSCI 收录的期刊。历史投稿（Sensors/IEEE Access/Frontiers 等）按当时 Peng Chao 口径留档，不再作为本次投稿基础。",
     "plagiarism": false,
     "impactSort": -1,
     "apc": ""
@@ -442,7 +442,7 @@
     "statusOrder": 0,
     "title": "灵活半监督元学习少样本居家安全评估网络",
     "journalTrack": "Sensors (Rejected: sensors-4282374) → IEEE Access (Rejected: Access-2026-26733; user confirmation 2026-08-10)",
-    "submissionSystemInfo": "IEEE Author Portal / IEEE Access / Research Exchange (Atypon ReX)；稿号：Access-2026-26733；投稿系统用户名/显示名：Peng Chao；注册邮箱：wenquan632@gmail.com；ORCID：已绑定（系统显示 My ORCID iD 菜单项）；投稿系统作者（与 LaTeX 一致）：Peng Chao；核对时间：2026-06-05；来源：IEEE Author Portal 页面右上角用户名 Peng + 所有提交记录显示 by Peng Chao；未存储密码。",
+    "submissionSystemInfo": "IEEE Author Portal / IEEE Access / Research Exchange (Atypon ReX)；稿号：Access-2026-26733；投稿系统用户名/显示名：Peng Chao；注册邮箱：wenquan632@gmail.com；ORCID：已绑定（系统显示 My ORCID iD 菜单项）；投稿系统作者（与 LaTeX 一致）：Peng Chao；核对时间：2026-06-05；来源：IEEE Author Portal 页面右上角用户名 Peng + 所有提交记录显示 by Peng Chao；未存储密码。；2026-12-13 作者口径更正：Han Xueping / xuepinghan118@gmail.com，原 Peng Chao 记录保留为历史投稿账号名",
     "loginInfo": "",
     "codexCode": "",
     "rejectionIndex": 2,
@@ -457,12 +457,12 @@
     "jcr": "",
     "impactFactor": "",
     "indexType": "",
-    "recommendedJournals": "IEEE Access；Engineering Applications of Artificial Intelligence；Sensors",
-    "authors": "Peng Chao",
+    "recommendedJournals": "Neural Computing and Applications；Journal of Ambient Intelligence and Humanized Computing；International Journal of Cognitive Computing in Engineering",
+    "authors": "Han Xueping",
     "correspondingAuthors": [
-      "Peng Chao"
+      "Han Xueping"
     ],
-    "situation": "待投稿。英文题名为 “Flexible Semi-Supervised Meta-Learning Network for Few-Shot Home Environment Safety Level Assessment”。Sensors 稿号 sensors-4282374 于 2026-04-14 06:01 Asia/Shanghai 收到 Declined for Publication；2026-06-04 01:21 Asia/Shanghai IEEE Access / Research Exchange 发出 “Manuscript submitted to IEEE Access”（Gmail messageId 19e8e812f42cb966），2026-06-04 01:45 Asia/Shanghai 确认稿号 Access-2026-26733（Gmail messageId 19e8e96c638e4f17）。2026-08-10 03:42:40 +08:00，用户明确指示所有目前在投且论文作者为 Peng Chao 的稿件一律按被拒稿处理；据此将 Access-2026-26733 记录为已拒稿并回到待投稿。该状态依据为用户明确确认，正式决定邮件时间和拒稿原因未提供。",
+    "situation": "待投稿。英文题名为 “Flexible Semi-Supervised Meta-Learning Network for Few-Shot Home Environment Safety Level Assessment”。Sensors 稿号 sensors-4282374 于 2026-04-14 06:01 Asia/Shanghai 收到 Declined for Publication；2026-06-04 01:21 Asia/Shanghai IEEE Access / Research Exchange 发出 “Manuscript submitted to IEEE Access”（Gmail messageId 19e8e812f42cb966），2026-06-04 01:45 Asia/Shanghai 确认稿号 Access-2026-26733（Gmail messageId 19e8e96c638e4f17）。2026-08-10 03:42:40 +08:00，用户明确指示所有目前在投且论文作者为 Peng Chao 的稿件一律按被拒稿处理；据此将 Access-2026-26733 记录为已拒稿并回到待投稿。该状态依据为用户明确确认，正式决定邮件时间和拒稿原因未提供。\n\n2026-12-13 更正：作者由 Peng Chao 更正为 Han Xueping（单作者，通讯 xuepinghan118@gmail.com）。推荐期刊已重选为 Ei Compendex 收录、且无 SCIE/SSCI 收录的期刊。历史投稿（Sensors/IEEE Access/Frontiers 等）按当时 Peng Chao 口径留档，不再作为本次投稿基础。",
     "plagiarism": false,
     "impactSort": -1,
     "apc": ""
@@ -2089,7 +2089,7 @@
     "cas": "",
     "xr": "",
     "jcr": "Q1",
-    "impactFactor": "4.5",
+    "impactFactor": "3.8",
     "indexType": "SCIE&SSCI",
     "recommendedJournals": "",
     "authors": "Quan Wen；Mazran Ismail；Muhammad Hafeez Abdul Nasir；Yanting Wu",
@@ -2100,7 +2100,7 @@
     ],
     "situation": "已接受。英文题名为 “An Older HIV-Infected Individual-Centric Framework for Age-Friendly Living Environment Assessment in China: Integrating Topic Modeling, Delphi Consensus, and Hierarchical Needs Analysis”。Submission ID c4ee9984-966a-4c9f-a548-2341676a77aa。2026-08-04 02:00 Asia/Shanghai，腾讯企业邮箱正式接受邮件写明 manuscript has been accepted for publication in BMC Geriatrics；Gmail Spam 有同一接受决定。2026-08-06 Gmail 收到 proofs，并有签署 publishing agreement 的邮件；DOI 为 10.1186/s12877-026-08090-6。论文仓库已同步接受状态，commit 15d95c34785ed70bc4a0144e93fc0bd1a6ab794d。",
     "plagiarism": false,
-    "impactSort": 4.5,
+    "impactSort": 3.8,
     "apc": "原价 EUR 2,340.90 ≈ ¥17,261｜自付 是 ¥17,261｜USM 补助 已申请 RM 8,000（¥13,058）"
   },
   {
@@ -2184,7 +2184,7 @@
     "cas": "",
     "xr": "",
     "jcr": "Q1",
-    "impactFactor": "4.1",
+    "impactFactor": "3.4",
     "indexType": "SCIE&SSCI",
     "recommendedJournals": "",
     "authors": "Quan Wen；Yanting Wu；Frontiers portal 名单如前；最终 LaTeX 不一致：Quan Wen、Dr. Mazran Ismail、Dr. Muhammad Hafeez Abdul Nasir、Yanting Wu，前三位为通讯作者，portal 作者同步请求待处理",
@@ -2193,7 +2193,7 @@
     ],
     "situation": "已接受。Frontiers in Public Health / Aging and Public Health 稿号 1873646，最终英文题名为 “Literature-derived criteria and expert-perceived influence structure for age-friendly living environments among older adults living with HIV in China: a text-mining, fuzzy Delphi, and fuzzy DEMATEL study”。2026-05-06 正式投稿；2026-07-10 06:31 Review Forum 显示 Version 2 提交成功。Version 2 删除因果表述和不受支持的 affiliation-based regional EWM，替换不受支持引用，补充完整 43 项 FDM 表与敏感性分析，并按标准零对角线重算 FDEMATEL。2026-07-16 15:09:11 Asia/Shanghai 收到正式录用邮件 “Fantastic news: your article has been accepted”（Gmail messageId 19f69c222aea8e1c），确认稿件已接受并进入 production；同日收到 Frontiers invoice，2026-07-18 已发送 authorship change form 签名请求。Frontiers portal 当前作者为 Quan Wen（corresponding）、Yanting Wu（non-corresponding）；最终 LaTeX 作者为 Quan Wen、Dr. Mazran Ismail、Dr. Muhammad Hafeez Abdul Nasir、Yanting Wu，前三位为通讯作者，portal 同步仍待处理。最终修订记录在论文仓库 commit 1acc520，录用状态记录在 commit 3dfda39。",
     "plagiarism": false,
-    "impactSort": 4.1,
+    "impactSort": 3.4,
     "apc": "原价 CHF 2,047.50 ≈ ¥16,294｜自付 否（他人付款）｜未申请补助"
   },
   {
@@ -2280,7 +2280,7 @@
     "cas": "",
     "xr": "",
     "jcr": "Q1",
-    "impactFactor": "4.5",
+    "impactFactor": "3.8",
     "indexType": "SCIE&SSCI",
     "recommendedJournals": "",
     "authors": "Quan Wen；Dr. Mazran Ismail；Dr. Muhammad Hafeez Abdul Nasir",
@@ -2291,7 +2291,7 @@
     ],
     "situation": "",
     "plagiarism": false,
-    "impactSort": 4.5,
+    "impactSort": 3.8,
     "apc": "原价 EUR 2,259.90 ≈ ¥16,664｜自付 是 ¥16,664｜USM 补助 已申请 RM 8,000（¥13,058）"
   },
   {
@@ -2313,7 +2313,7 @@
     "cas": "",
     "xr": "",
     "jcr": "Q1",
-    "impactFactor": "2.4",
+    "impactFactor": "2.0",
     "indexType": "SSCI",
     "recommendedJournals": "",
     "authors": "Wenjing Xu；Dr. Mazran Ismail；Syafizal Shahruddin；Wen Quan；Yingrui Li",
@@ -2322,7 +2322,7 @@
     ],
     "situation": "",
     "plagiarism": false,
-    "impactSort": 2.4,
+    "impactSort": 2.0,
     "apc": "官网价 USD 2,400 ≈ ¥16,013（无付款记录）"
   },
   {
