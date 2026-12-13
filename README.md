@@ -38,9 +38,9 @@
 <td valign="top" width="34%">
 <table width="100%">
 <tr><th>状态</th><th>数量</th></tr>
-<tr bgcolor="#f2f2f2" style="background-color:#f2f2f2;"><td>&#9898; 待投稿</td><td>41</td></tr>
+<tr bgcolor="#f2f2f2" style="background-color:#f2f2f2;"><td>&#9898; 待投稿</td><td>40</td></tr>
 <tr bgcolor="#ffd9ec" style="background-color:#ffd9ec;"><td>&#128150; 需修订</td><td>2</td></tr>
-<tr bgcolor="#fff8d9" style="background-color:#fff8d9;"><td>&#128993; 内审中</td><td>15</td></tr>
+<tr bgcolor="#fff8d9" style="background-color:#fff8d9;"><td>&#128993; 内审中</td><td>16</td></tr>
 <tr bgcolor="#e8f9ee" style="background-color:#e8f9ee;"><td>&#128994; 外审中</td><td>2</td></tr>
 <tr bgcolor="#dbeafe" style="background-color:#dbeafe;"><td>&#9989; 已接受</td><td>15</td></tr>
 <tr><td><strong>合计</strong></td><td><strong>75</strong></td></tr>
@@ -246,15 +246,6 @@
 <td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">&nbsp;</td>
 <td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">&nbsp;</td>
 <td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">4</td>
-</tr>
-
-<tr bgcolor="#fff8d9" style="background-color:#fff8d9;">
-<td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top; white-space: nowrap;">&#128993;</td>
-<td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">从空间符号到社会实践：适老文化主题建筑空间意义建构的动态框架</td>
-<td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">Buildings (Rejected: ID unavailable; user confirmation 2026-08-10 05:08:42 +08:00) -> SAGE Open (ScholarOne draft ready 2026-12-14 02:02 +08:00; not yet submitted)</td><td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">ScholarOne Manuscripts / SAGE Open（https://mc.manuscriptcentral.com/sageopen）；英文题名：From Spatial Symbols to Social Practice: A Dynamic Framework for Meaning Construction in Age-Friendly Culturally Themed Architectural Spaces；2026-12-14 02:02 +08:00 Steps 1-5 已保存、Step 6 Review 已核验、服务器 proof 已生成并下载留档（proof_S1_20261214.pdf），稿号未分配（proof 显示 Draft），停在最终 Submit 前；上传 8 文件（manuscript.tex 双盲匿名版主文 + sagej.cls + 5×600dpi PNG 图 + title_page_sage.docx），基金=Education Department of Henan Province（无批准号）；APC 知悉已勾选（$2400 与官方一致）；双盲期刊：完整署名版 manuscript_sage.tex 留仓库未上传；证据 submission_record.md / confirmation_20261214.png / review_page_20261214.pdf；论文仓库提交 b4ece84fcc897e98e10c332e0dd86a6d7c7ab950；登录账号 wenquan6328@gmail.com（见 Notion 密码合集）；未存储密码。</td>
-<td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">2026-12-14 02:02 +08:00（Asia/Shanghai）：SAGE Open（ScholarOne Manuscripts）投稿草稿全部填妥——Step1 类型/标题/摘要/Plain Language、Step2 文件上传（8 文件，规则19 单 .tex）、Step3 学科/关键词/方法、Step4 作者顺序 Zhu→Wen(唯一通讯,双机构,ORCID 0009-0005-3975-8104)→Saelee、Step5 基金/图表字数/利益冲突/伦理同意声明/APC 知悉，Step6 Review 页面与服务器 10 页 proof 已核验（Anonymous×4、无署名泄漏、图1-5与32条参考文献齐全）。状态：Submission started (not yet completed)，稿号未分配（proof 显示 Draft），已停在最终 Submit 按钮，绝不代点。期刊信息：SAGE Open，SSCI/ESCI 综合社科 OA 刊，Double anonymized 双盲审稿，APC $2400（与官方指南一致，常设授权下勾选知悉框）。待用户手工事项：点最终 Submit；决定 ScholarOne 账户邮箱（wenquan6328@gmail.com）与 title page 通讯邮箱（wenquan@student.usm.my）的取舍。2026-12-13 用户裁决署名与基金：第一作者 Xuejia Zhu，第二作者兼唯一通讯 Quan Wen（USM SHBP + 河南工贸双机构），第三作者 Suebsiri Saelee。Funding=河南省教育厅人文社会科学研究项目青年项目（黄河国家文化公园文化遗产价值重构与活化路径研究），无批准号，与在审稿 1871578 同措辞。本稿为纯概念框架稿，未报告任何实证数据；逆向项目 E:\NX\1213ZX1从空间符号到社会实践NX数据 未被打开/引用/写入。历史：Buildings 2026-08-10 用户确认拒稿；2026-05-03 曾准备 Buildings 本地投稿包。论文仓库提交 b4ece84fcc897e98e10c332e0dd86a6d7c7ab950（main，local=origin）。证据：论文仓库 submission_record.md、proof_S1_20261214.pdf、confirmation_20261214.png、review_page_20261214.pdf。</td>
-<td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">&nbsp;</td>
-<td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">1</td>
 </tr>
 
 <tr bgcolor="#f2f2f2" style="background-color:#f2f2f2;">
@@ -471,6 +462,15 @@
 <td bgcolor="#ffd9ec" style="background-color:#ffd9ec; vertical-align: top;">&nbsp;</td>
 <td bgcolor="#ffd9ec" style="background-color:#ffd9ec; vertical-align: top;">&nbsp;</td>
 <td bgcolor="#ffd9ec" style="background-color:#ffd9ec; vertical-align: top;">0</td>
+</tr>
+
+<tr bgcolor="#fff8d9" style="background-color:#fff8d9;">
+<td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top; white-space: nowrap;">&#128993;</td>
+<td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">从空间符号到社会实践：适老文化主题建筑空间意义建构的动态框架</td>
+<td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">Buildings (Rejected: ID unavailable; user confirmation 2026-08-10 05:08:42 +08:00) -&gt; SAGE Open (ScholarOne draft ready 2026-12-14 02:02 +08:00; not yet submitted)</td><td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">ScholarOne Manuscripts / SAGE Open（https://mc.manuscriptcentral.com/sageopen）；英文题名：From Spatial Symbols to Social Practice: A Dynamic Framework for Meaning Construction in Age-Friendly Culturally Themed Architectural Spaces；2026-12-14 02:02 +08:00 Steps 1-5 已保存、Step 6 Review 已核验、服务器 proof 已生成并下载留档（proof_S1_20261214.pdf），稿号未分配（proof 显示 Draft），停在最终 Submit 前；上传 8 文件（manuscript.tex 双盲匿名版主文 + sagej.cls + 5&#215;600dpi PNG 图 + title_page_sage.docx），基金=Education Department of Henan Province（无批准号）；APC 知悉已勾选（$2400 与官方一致）；双盲期刊：完整署名版 manuscript_sage.tex 留仓库未上传；证据 submission_record.md / confirmation_20261214.png / review_page_20261214.pdf；论文仓库提交 b4ece84fcc897e98e10c332e0dd86a6d7c7ab950；登录账号 wenquan6328@gmail.com（见 Notion 密码合集）；未存储密码。</td>
+<td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">2026-12-14 02:02 +08:00（Asia/Shanghai）：SAGE Open（ScholarOne Manuscripts）投稿草稿全部填妥——Step1 类型/标题/摘要/Plain Language、Step2 文件上传（8 文件，规则19 单 .tex）、Step3 学科/关键词/方法、Step4 作者顺序 Zhu→Wen(唯一通讯,双机构,ORCID 0009-0005-3975-8104)→Saelee、Step5 基金/图表字数/利益冲突/伦理同意声明/APC 知悉，Step6 Review 页面与服务器 10 页 proof 已核验（Anonymous×4、无署名泄漏、图1-5与32条参考文献齐全）。状态：Submission started (not yet completed)，稿号未分配（proof 显示 Draft），已停在最终 Submit 按钮，绝不代点。期刊信息：SAGE Open，SSCI/ESCI 综合社科 OA 刊，Double anonymized 双盲审稿，APC $2400（与官方指南一致，常设授权下勾选知悉框）。待用户手工事项：点最终 Submit；决定 ScholarOne 账户邮箱（wenquan6328@gmail.com）与 title page 通讯邮箱（wenquan@student.usm.my）的取舍。2026-12-13 用户裁决署名与基金：第一作者 Xuejia Zhu，第二作者兼唯一通讯 Quan Wen（USM SHBP + 河南工贸双机构），第三作者 Suebsiri Saelee。Funding=河南省教育厅人文社会科学研究项目青年项目（黄河国家文化公园文化遗产价值重构与活化路径研究），无批准号，与在审稿 1871578 同措辞。本稿为纯概念框架稿，未报告任何实证数据；逆向项目 E:\NX\1213ZX1从空间符号到社会实践NX数据 未被打开/引用/写入。历史：Buildings 2026-08-10 用户确认拒稿；2026-05-03 曾准备 Buildings 本地投稿包。论文仓库提交 b4ece84fcc897e98e10c332e0dd86a6d7c7ab950（main，local=origin）。证据：论文仓库 submission_record.md、proof_S1_20261214.pdf、confirmation_20261214.png、review_page_20261214.pdf。</td>
+<td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">&nbsp;</td>
+<td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">1</td>
 </tr>
 
 <tr bgcolor="#fff8d9" style="background-color:#fff8d9;">
