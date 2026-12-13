@@ -38,9 +38,9 @@
 <td valign="top" width="34%">
 <table width="100%">
 <tr><th>状态</th><th>数量</th></tr>
-<tr bgcolor="#f2f2f2" style="background-color:#f2f2f2;"><td>&#9898; 待投稿</td><td>41</td></tr>
+<tr bgcolor="#f2f2f2" style="background-color:#f2f2f2;"><td>&#9898; 待投稿</td><td>43</td></tr>
 <tr bgcolor="#ffd9ec" style="background-color:#ffd9ec;"><td>&#128150; 需修订</td><td>2</td></tr>
-<tr bgcolor="#fff8d9" style="background-color:#fff8d9;"><td>&#128993; 内审中</td><td>15</td></tr>
+<tr bgcolor="#fff8d9" style="background-color:#fff8d9;"><td>&#128993; 内审中</td><td>13</td></tr>
 <tr bgcolor="#e8f9ee" style="background-color:#e8f9ee;"><td>&#128994; 外审中</td><td>2</td></tr>
 <tr bgcolor="#dbeafe" style="background-color:#dbeafe;"><td>&#9989; 已接受</td><td>15</td></tr>
 <tr><td><strong>合计</strong></td><td><strong>75</strong></td></tr>
@@ -455,6 +455,24 @@
 <td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">1</td>
 </tr>
 
+<tr bgcolor="#f2f2f2" style="background-color:#f2f2f2;">
+<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top; white-space: nowrap;">&#9898;</td>
+<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">马来西亚监狱老年服刑人员住区适老化环境评估：指标工具与 AHP 优先结构</td>
+<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">Cities (Rejected: JCIT-D-26-08628; 2026-11-30) → Habitat International (Rejected: HABITATINT-D-26-05286; 2026-12-04)</td><td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">Elsevier 新投稿服务 submit.elsevier.com / 期刊代码 HABITATINT / Habitat International；提交 2026-12-02 10:19 Asia/Shanghai（UTC+08:00），服务端 2026-12-02T02:19:41.816Z，status=SUBMITTED；确认页原文首句 &quot;Your manuscript has now been submitted&quot;；提交后状态 Submitted to Journal；作者 4 位（Quan Wen、Mazran Ismail、Muhammad Hafeez Abdul Nasir、XiaoXi Zhao）；稿号待门户异步下发后补录；论文仓库 WENQUAN0816/paper-72-Age-Responsive-Environmental-Assessment-Older-Prisoners-Malaysia。未存储密码。 决定结果：2026-12-04 21:48 Asia/Shanghai（UTC+08:00）收到 Habitat International 拒稿决定（主题 “Decision on submission to Habitat International”，稿号 HABITATINT-D-26-05286，发件人 em.habitatint.0.9fe4f6.46c44863@editorialmanager.com），该稿已不在审；当前状态 待投稿，下一目标刊 Sustainable Cities and Society 尚未提交。</td>
+<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">submit.elsevier.com；用户名 QuanWenUSM；显示名 Quan Wen；注册邮箱 wenquan@student.usm.my</td>
+<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">&nbsp;</td>
+<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">2</td>
+</tr>
+
+<tr bgcolor="#f2f2f2" style="background-color:#f2f2f2;">
+<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top; white-space: nowrap;">&#9898;</td>
+<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">世界模型介导的住宅室内适老化评估：五十指标框架与可观测性轴</td>
+<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">Automation in Construction (Transferred to JBE: AUTCON-D-26-07038; 2026-11-29) → Journal of Building Engineering (Rejected: JBE-D-26-22547; 2026-12-06)</td><td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">Elsevier Editorial Manager / Journal of Building Engineering；稿号 JBE-D-26-22547；由 Automation in Construction 编辑转投（原稿号 AUTCON-D-26-07038），2026-12-01 17:56 Asia/Shanghai 提交，门户 Submissions Being Processed (1)、Current Status Submitted to Journal；Article Type Research Paper、Section Health and wellbeing；三作者 Quan Wen（通讯）、Mazran Ismail、Muhammad Hafeez Abdul Nasir；论文仓库 WENQUAN0816/paper-74-World-Model-Age-Responsive-Assessment-Residential-Interior-Observability。未存储密码。 决定结果：2026-12-06 02:26 Asia/Shanghai（UTC+08:00）收到 Journal of Building Engineering 拒稿决定（主题 “Your Submission JBE-D-26-22547”，发件人 em.jbe.0.9febab.06b52d0f@editorialmanager.com），该稿已不在审；当前状态 待投稿，下一目标刊 Advanced Engineering Informatics 仅有未完成草稿、尚未提交。</td>
+<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">&nbsp;</td>
+<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">0</td>
+<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">2</td>
+</tr>
+
 <tr bgcolor="#ffd9ec" style="background-color:#ffd9ec;">
 <td bgcolor="#ffd9ec" style="background-color:#ffd9ec; vertical-align: top; white-space: nowrap;">&#128150;</td>
 <td bgcolor="#ffd9ec" style="background-color:#ffd9ec; vertical-align: top;">智慧养老系统中智能情绪监测与干预的双通道注意力机制</td>
@@ -590,25 +608,6 @@
 <td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">Universal Access in the Information Society</td><td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">&nbsp;</td>
 <td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">&nbsp;</td>
 <td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">&nbsp;</td>
-<td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">0</td>
-</tr>
-
-<tr bgcolor="#fff8d9" style="background-color:#fff8d9;">
-<td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top; white-space: nowrap;">&#128993;</td>
-<td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">马来西亚监狱老年服刑人员住区适老化环境评估：指标工具与 AHP 优先结构</td>
-<td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">Habitat International (Submitted to Journal)</td><td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">Elsevier 新投稿服务 submit.elsevier.com / 期刊代码 HABITATINT / Habitat International；提交 2026-12-02 10:19 Asia/Shanghai（UTC+08:00），服务端 2026-12-02T02:19:41.816Z，status=SUBMITTED；确认页原文首句 &quot;Your manuscript has now been submitted&quot;；提交后状态 Submitted to Journal；作者 4 位（Quan Wen、Mazran Ismail、Muhammad Hafeez Abdul Nasir、XiaoXi Zhao）；稿号待门户异步下发后补录；论文仓库 WENQUAN0816/paper-72-Age-Responsive-Environmental-Assessment-Older-Prisoners-Malaysia。未存储密码。</td>
-<td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">submit.elsevier.com；用户名 QuanWenUSM；显示名 Quan Wen；注册邮箱 wenquan@student.usm.my</td>
-<td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">&nbsp;</td>
-<td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">0</td>
-</tr>
-
-<tr bgcolor="#fff8d9" style="background-color:#fff8d9;">
-<td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top; white-space: nowrap;">&#128993;</td>
-<td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">世界模型介导的住宅室内适老化评估：五十指标框架与可观测性轴</td>
-<td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">Journal of Building Engineering (Submitted to Journal: JBE-D-26-22547; 2026-12-01)</td>
-<td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">Elsevier Editorial Manager / Journal of Building Engineering；稿号 JBE-D-26-22547；由 Automation in Construction 编辑转投（原稿号 AUTCON-D-26-07038），2026-12-01 17:56 Asia/Shanghai 提交，门户 Submissions Being Processed (1)、Current Status Submitted to Journal；Article Type Research Paper、Section Health and wellbeing；三作者 Quan Wen（通讯）、Mazran Ismail、Muhammad Hafeez Abdul Nasir；论文仓库 WENQUAN0816/paper-74-World-Model-Age-Responsive-Assessment-Residential-Interior-Observability。未存储密码。</td>
-<td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">&nbsp;</td>
-<td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">0</td>
 <td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">0</td>
 </tr>
 
