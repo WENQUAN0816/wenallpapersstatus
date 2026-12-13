@@ -672,10 +672,10 @@ def enrich_rows(rows):
                 row["status"] = row_override.get("status") or STATUS_META[dot]["label"]
                 row["statusOrder"] = STATUS_META[dot]["order"]
                 row["bg"] = STATUS_META[dot]["bg"]
-            for key in ("journalTrack", "submissionSystemInfo", "loginInfo", "codexCode", "updatedAt"):
+            for key in ("journalTrack", "submissionSystemInfo", "loginInfo", "codexCode", "updatedAt", "currentJournal"):
                 if key in row_override:
                     row[key] = row_override[key]
-        journal = current_journal(row)
+        journal = row.get("currentJournal") or current_journal(row)
         row["currentJournal"] = journal
         row["similarity"] = similarity_by_title.get(row["title"], "")
         row["qualityRisk"] = quality_risk_by_title.get(row["title"], row.get("qualityRisk", ""))
@@ -831,6 +831,12 @@ def render(rows):
     .controls button.active {{ border-color:#2563eb; color:#1d4ed8; background:#eff6ff; }}
     .column-panel {{ display:flex; flex-wrap:wrap; gap:8px 14px; padding:10px; margin-bottom:12px; border:1px solid var(--line); border-radius:8px; background:#fff; }}
     .column-panel label {{ font-size:13px; color:#334155; white-space:nowrap; }}
+    .status-panel {{ display:flex; flex-wrap:wrap; gap:8px 16px; align-items:center; padding:10px; margin-bottom:12px; border:1px solid #c7d2fe; border-radius:8px; background:#f8faff; }}
+    .status-panel .status-panel-title {{ font-size:13px; font-weight:800; color:#1e293b; }}
+    .status-panel label {{ font-size:13px; color:#334155; white-space:nowrap; display:inline-flex; align-items:center; gap:4px; cursor:pointer; }}
+    .status-panel label .status-count {{ color:#64748b; font-weight:700; }}
+    .status-panel .status-total {{ margin-left:auto; font-size:12px; color:#64748b; font-weight:700; }}
+    .status-panel .status-all {{ border:1px solid var(--line); background:#fff; color:var(--text); border-radius:6px; padding:4px 8px; cursor:pointer; font-weight:700; font-size:12px; }}
     .table-panel {{ padding:14px; overflow-x:auto; }}
     table.paper-status-table {{ width:100%; min-width:1900px; border-collapse:collapse; table-layout:auto; font-size:13px; }}
     table.paper-status-table th, table.paper-status-table td {{ padding:9px 10px; border:1px solid var(--line); vertical-align:top; }}
@@ -891,6 +897,7 @@ def render(rows):
         <button type="button" data-title-width="520px">标题列宽</button>
         <button type="button" id="showAllColumns">全部显示各列</button>
       </div>
+      <div id="statusFilter" class="status-panel" aria-label="选择显示哪些投稿状态"></div>
       <div id="columnToggles" class="column-panel" aria-label="选择显示列"></div>
       <table class="paper-status-table">
         <thead><tr id="tableHead"></tr></thead>
@@ -923,6 +930,13 @@ def render(rows):
       ["situation", "情况说明"]
     ];
     const hidden = new Set(JSON.parse(localStorage.getItem("paperStatusHiddenColumns") || "[]"));
+    const STATUS_ORDER = ["待投稿", "需修订", "内审中", "外审中", "已接受"];
+    const STATUS_DOT = {{"待投稿":"⚪", "需修订":"💖", "内审中":"🟡", "外审中":"🟢", "已接受":"✅"}};
+    let hiddenStatuses;
+    try {{
+      const saved = JSON.parse(localStorage.getItem("paperStatusHiddenStatuses") || "null");
+      hiddenStatuses = new Set(Array.isArray(saved) ? saved.filter(s => STATUS_ORDER.includes(s)) : []);
+    }} catch (err) {{ hiddenStatuses = new Set(); }}
     let currentSort = "status";
     let titleWidth = localStorage.getItem("paperStatusTitleWidth") || "360px";
 
@@ -972,7 +986,7 @@ def render(rows):
     }}
 
     function sortedRows() {{
-      const data = [...rows];
+      const data = rows.filter(row => !hiddenStatuses.has(row.status));
       if (currentSort === "impact") {{
         data.sort((a, b) => (b.impactSort - a.impactSort) || (a.statusOrder - b.statusOrder) || a.title.localeCompare(b.title, "zh-CN"));
       }} else if (currentSort === "updated") {{
@@ -1005,10 +1019,50 @@ def render(rows):
       renderTable();
     }}
 
+    function statusCounts() {{
+      const counts = {{}};
+      rows.forEach(row => {{ counts[row.status] = (counts[row.status] || 0) + 1; }});
+      return counts;
+    }}
+
+    function renderStatusFilter() {{
+      const el = document.getElementById("statusFilter");
+      if (!el) return;
+      const counts = statusCounts();
+      const shown = rows.filter(row => !hiddenStatuses.has(row.status)).length;
+      el.innerHTML = '<span class="status-panel-title">按状态显示</span>'
+        + STATUS_ORDER.filter(s => counts[s]).map(s => `
+          <label><input type="checkbox" data-status="${{s}}" ${{hiddenStatuses.has(s) ? "" : "checked"}}> ${{STATUS_DOT[s]}} ${{s}} <span class="status-count">(${{counts[s]}})</span></label>
+        `).join("")
+        + '<button type="button" class="status-all" id="showAllStatuses">全部状态</button>'
+        + `<span class="status-total">当前显示 ${{shown}} / ${{rows.length}} 篇</span>`;
+      el.querySelectorAll("input[data-status]").forEach(input => {{
+        input.addEventListener("change", () => {{
+          if (input.checked) hiddenStatuses.delete(input.dataset.status);
+          else hiddenStatuses.add(input.dataset.status);
+          localStorage.setItem("paperStatusHiddenStatuses", JSON.stringify([...hiddenStatuses]));
+          renderStatusFilter();
+          renderTable();
+        }});
+      }});
+      const all = document.getElementById("showAllStatuses");
+      if (all) all.addEventListener("click", () => {{
+        hiddenStatuses.clear();
+        localStorage.setItem("paperStatusHiddenStatuses", JSON.stringify([]));
+        renderStatusFilter();
+        renderTable();
+      }});
+    }}
+
     function renderTable() {{
       const cols = shownColumns();
       document.getElementById("tableHead").innerHTML = cols.map(([key, label]) => `<th data-key="${{key}}">${{label}}</th>`).join("");
-      document.getElementById("tableBody").innerHTML = sortedRows().map(row => {{
+      const visible = sortedRows();
+      if (!visible.length) {{
+        document.getElementById("tableBody").innerHTML = `<tr><td colspan="${{cols.length}}" style="text-align:center;color:#64748b;font-weight:700;">当前筛选下没有稿件（请在上方「按状态显示」重新勾选）</td></tr>`;
+        return;
+      }}
+      document.getElementById("tableBody").innerHTML = visible.map(row => {{
         const rowClass = row.plagiarism ? ' class="row-plagiarism"' : "";
         return `<tr${{rowClass}} style="background-color:${{row.bg}};">${{cols.map(([key]) => {{
           const value = key === "status" ? row.statusDot : row[key];
@@ -1037,6 +1091,7 @@ def render(rows):
     document.getElementById("showAllColumns").addEventListener("click", showAllColumns);
     applyTitleWidth();
     renderToggles();
+    renderStatusFilter();
     renderTable();
   </script>
 </body>
