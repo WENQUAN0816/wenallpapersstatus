@@ -38,9 +38,9 @@
 <td valign="top" width="34%">
 <table width="100%">
 <tr><th>状态</th><th>数量</th></tr>
-<tr bgcolor="#f2f2f2" style="background-color:#f2f2f2;"><td>&#9898; 待投稿</td><td>43</td></tr>
+<tr bgcolor="#f2f2f2" style="background-color:#f2f2f2;"><td>&#9898; 待投稿</td><td>42</td></tr>
 <tr bgcolor="#ffd9ec" style="background-color:#ffd9ec;"><td>&#128150; 需修订</td><td>2</td></tr>
-<tr bgcolor="#fff8d9" style="background-color:#fff8d9;"><td>&#128993; 内审中</td><td>13</td></tr>
+<tr bgcolor="#fff8d9" style="background-color:#fff8d9;"><td>&#128993; 内审中</td><td>14</td></tr>
 <tr bgcolor="#e8f9ee" style="background-color:#e8f9ee;"><td>&#128994; 外审中</td><td>2</td></tr>
 <tr bgcolor="#dbeafe" style="background-color:#dbeafe;"><td>&#9989; 已接受</td><td>15</td></tr>
 <tr><td><strong>合计</strong></td><td><strong>75</strong></td></tr>
@@ -239,13 +239,13 @@
 <td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">1</td>
 </tr>
 
-<tr bgcolor="#f2f2f2" style="background-color:#f2f2f2;">
-<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top; white-space: nowrap;">&#9898;</td>
-<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">历史社区智慧适老化改造策略的居民支持：整合地方依恋与技术接受</td>
-<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">Buildings (Rejected: buildings-4326137) → Buildings (Rejected: buildings-4326224) → Land (Rejected: land-4335735) → Frontiers in Environmental Science (Rejected: 1889154; decision email 2026-09-18 17:53:29 Asia/Shanghai) → Sustainability (Submission started 2026-12-14)</td><td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">MDPI SuSy / Sustainability（当前在投，2026-12-14 02:04 Asia/Shanghai 停在 Step 6 Confirm and Send，未点 Submit）。投稿向导 https://susy.mdpi.com/user/submit_manuscript/6dc1c9c32c07c63992386c56dbb8d1db/6；登录 https://auth.mdpi.com/login，账号 wenquan@hngm.edu.cn（MDPI 全站统一账号），密码仅存 Notion 密码合集，不入库。Article 类型；上传 paper5_sustainability_mdpi_latex_source.zip（门户 manuscript.v1.zip，648.54KB，MDPI Sustainability 模板 LaTeX 源）与 cover_letter_sustainability.pdf（门户 coverletter.v1.pdf）。论文仓库 commit 785aacc2da8c49e04717802f8cf7ba08626eb8c3。 历史门户与账户资料（保留原验证时间，不表示本次已重新核验门户）：Frontiers submission portal / My Frontiers / Frontiers in Environmental Science；稿号 1889154；2026-05-23 18:13 Asia/Shanghai 收到正式投稿确认；用户名/显示名 Quan Wen；注册邮箱 wenquan@student.usm.my；ORCID 0009-0005-3975-8104；未存储密码。</td>
-<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">&nbsp;</td>
-<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">&nbsp;</td>
-<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">4</td>
+<tr bgcolor="#fff8d9" style="background-color:#fff8d9;">
+<td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top; white-space: nowrap;">&#128993;</td>
+<td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">历史社区智慧适老化改造策略的居民支持：整合地方依恋与技术接受</td>
+<td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">Buildings (Rejected: buildings-4326137) → Buildings (Rejected: buildings-4326224) → Land (Rejected: land-4335735) → Frontiers in Environmental Science (Rejected: 1889154; decision email 2026-09-18 17:53:29 Asia/Shanghai) → Sustainability (Submitted 2026-12-14 03:54 +08:00, ID sustainability-4808118)</td><td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">Sustainability (MDPI SuSy)；稿号 sustainability-4808118；2026-12-14 03:54:01 Asia/Shanghai 正式提交，门户确认页原文「All steps completed / Your manuscript (Manuscript ID: sustainability-4808118) has been successfully submitted」；Submitted Manuscripts 列表状态 Pending review（内审中）。投稿向导 https://susy.mdpi.com/user/submit_manuscript/6dc1c9c32c07c63992386c56dbb8d1db/6；登录 https://auth.mdpi.com/login，账号 wenquan@hngm.edu.cn（MDPI 全站统一账号），密码仅存 Notion 密码合集，不入库。Article 类型；上传 paper5_sustainability_mdpi_latex_source.zip（门户 manuscript.v1.zip，648.54KB）与 coverletter.v1.pdf。论文仓库提交 6b05ad5bca8642fd8010c9873c5a732ab397bf77。确认邮件投递 wenquan@hngm.edu.cn，该邮箱未接入邮件 API，需用户自查。 历史门户与账户资料（保留原验证时间，不表示本次已重新核验门户）：Frontiers submission portal / My Frontiers / Frontiers in Environmental Science；稿号 1889154；2026-05-23 18:13 Asia/Shanghai 收到正式投稿确认；用户名/显示名 Quan Wen；注册邮箱 wenquan@student.usm.my；ORCID 0009-0005-3975-8104；未存储密码。</td>
+<td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">&nbsp;</td>
+<td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">&nbsp;</td>
+<td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">4</td>
 </tr>
 
 <tr bgcolor="#f2f2f2" style="background-color:#f2f2f2;">
