@@ -36,9 +36,9 @@
 <td valign="top" width="34%">
 <table width="100%">
 <tr><th>状态</th><th>数量</th></tr>
-<tr bgcolor="#f2f2f2" style="background-color:#f2f2f2;"><td>&#9898; 待投稿</td><td>43</td></tr>
+<tr bgcolor="#f2f2f2" style="background-color:#f2f2f2;"><td>&#9898; 待投稿</td><td>42</td></tr>
 <tr bgcolor="#ffd9ec" style="background-color:#ffd9ec;"><td>&#128150; 需修订</td><td>2</td></tr>
-<tr bgcolor="#fff8d9" style="background-color:#fff8d9;"><td>&#128993; 内审中</td><td>13</td></tr>
+<tr bgcolor="#fff8d9" style="background-color:#fff8d9;"><td>&#128993; 内审中</td><td>14</td></tr>
 <tr bgcolor="#e8f9ee" style="background-color:#e8f9ee;"><td>&#128994; 外审中</td><td>2</td></tr>
 <tr bgcolor="#dbeafe" style="background-color:#dbeafe;"><td>&#9989; 已接受</td><td>15</td></tr>
 <tr><td><strong>合计</strong></td><td><strong>75</strong></td></tr>
@@ -181,15 +181,6 @@
 <td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">&nbsp;</td>
 <td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">&nbsp;</td>
 <td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">2</td>
-</tr>
-
-<tr bgcolor="#f2f2f2" style="background-color:#f2f2f2;">
-<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top; white-space: nowrap;">&#9898;</td>
-<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">基于注意力机制与跨模态特征融合的痴呆早期检测多模态情绪分析</td>
-<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">Computers in Biology and Medicine (Rejected: CIBM-D-26-00934) → Biomedical Signal Processing and Control (Rejected: BSPC-D-26-07670) → Frontiers in Neurology (Rejected: 1901990) → Frontiers in Aging Neuroscience (Rejected: 1852729; user confirmation 2026-08-10)</td><td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">Frontiers submission portal / My Frontiers；Frontiers in Neurology 稿号 1901990 于 2026-06-08 20:26 Asia/Shanghai 收到 cannot be accepted 决定（Gmail messageId 19ea732c9f55b293）；同题稿 Frontiers in Aging Neuroscience 稿号 1852729 于 2026-06-08 20:31 Asia/Shanghai 收到 source data/code/original images/ethics approval 原件及英文译文请求，截止 2026-06-24（Gmail messageId 19ea737369baf8cb）。投稿系统账号 Peng Chao / hngmpengchao@gmail.com；未存储密码。；2026-12-13 作者口径更正：Han Xueping / xuepinghan118@gmail.com，原 Peng Chao 记录保留为历史投稿账号名</td>
-<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">&nbsp;</td>
-<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">&nbsp;</td>
-<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">4</td>
 </tr>
 
 <tr bgcolor="#f2f2f2" style="background-color:#f2f2f2;">
@@ -487,6 +478,15 @@
 <td bgcolor="#ffd9ec" style="background-color:#ffd9ec; vertical-align: top;">&nbsp;</td>
 <td bgcolor="#ffd9ec" style="background-color:#ffd9ec; vertical-align: top;">&nbsp;</td>
 <td bgcolor="#ffd9ec" style="background-color:#ffd9ec; vertical-align: top;">0</td>
+</tr>
+
+<tr bgcolor="#fff8d9" style="background-color:#fff8d9;">
+<td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top; white-space: nowrap;">&#128993;</td>
+<td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">基于注意力机制与跨模态特征融合的痴呆早期检测多模态情绪分析</td>
+<td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">Computers in Biology and Medicine (Rejected: CIBM-D-26-00934) → Biomedical Signal Processing and Control (Rejected: BSPC-D-26-07670) → Frontiers in Neurology (Rejected: 1901990) → Frontiers in Aging Neuroscience (Rejected: 1852729; user confirmation 2026-08-10) → Brain Informatics (Submitted: 6a6317f2-6ae3-4254-90be-00b0ad92baad; 2026-12-13)</td><td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">Springer Nature 投稿系统（submission.springernature.com）；期刊：Brain Informatics（SpringerOpen）；Submission ID：6a6317f2-6ae3-4254-90be-00b0ad92baad（v.1）；Article type：Research；评审模式：Single anonymous（单盲）；投稿时间：2026-12-13 23:46 Asia/Shanghai（确认邮件 15:46:03 +0000）；当前状态：Submission received → Technical check in progress；确认邮件：do-not-reply@springernature.com，主题 &quot;Track the status of your manuscript&quot;，Gmail messageId 1a270152c565f98b（另有 nidhi.bafna@springernature.com 的 started-a-submission 邮件 messageId 1a26cf0fe1b6ec8e）；详情页：https://submission.springernature.com/submission-details/6a6317f2-6ae3-4254-90be-00b0ad92baad；APC：GBP 840 / USD 1140 / EUR 940（个人承担，投稿时已同意）；投稿版本：manuscript_brain_informatics.tex / .pdf（Springer Nature sn-jnl 模板 + sn-mathphys-num.bst，摘要 202 词，72 条参考文献，13 图，0 overfull、0 undefined），仓库 commit 0a13ae7；论文仓库：https://github.com/WENQUAN0816/paper-2-Multimodal-Emotion-Analysis-Early-Detection-Dementia-Attention-Cross-Modal-Feature-Fusion；证据：仓库 kingtou_brain_informatics_20261213/ 下 confirmation_20261213.png、submission_record.md；未存储密码、cookie、token 或会话。</td>
+<td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">投稿系统：Springer Nature（submission.springernature.com / idp.springernature.com）；登录标识：xuepinghan118@gmail.com（Springer Nature 账号无独立用户名，该邮箱已关联 Google，本次通过 Google 单点登录进入）；注册邮箱：xuepinghan118@gmail.com；系统个人信息姓名：xueping han（系统显示 &quot;Dear Dr xueping&quot;，Title=Dr.）；ORCID：未绑定（本次投稿未填写 ORCID）；稿件作者：Han Xueping（单作者、通讯作者，xuepinghan118@gmail.com）；作者一致性：系统账号、系统个人信息与稿件作者为同一人同一邮箱，无不一致；密码：见 Notion 密码合集 → Springer Nature，未在本仓库存储。</td>
+<td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">&nbsp;</td>
+<td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">4</td>
 </tr>
 
 <tr bgcolor="#fff8d9" style="background-color:#fff8d9;">
