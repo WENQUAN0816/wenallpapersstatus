@@ -49,14 +49,22 @@
     "status": "待投稿",
     "journalTrack": "Buildings (Rejected: buildings-4326137) → Buildings (Rejected: buildings-4326224) → Land (Rejected: land-4335735) → Frontiers in Environmental Science (Rejected: 1889154; decision email 2026-09-18 17:53:29 Asia/Shanghai)",
     "submissionSystemInfo": "Frontiers in Environmental Science；稿号/Submission ID：1889154；2026-10-04 核对后状态：待投稿。2026-09-18 17:53:29 Asia/Shanghai 收到 Frontiers in Environmental Science / Social-Ecological Urban Systems 拒稿邮件（Gmail messageId 1a0b3ef8be92a2b3），明确 cannot be accepted for publication。邮件未给具体原因，指引在 Review Forum 查看 decision comments；本次未访问论坛，不把未读意见编造为原因。邮件未显示数值稿号，凭完整英文题名及期刊对应现有稿件 1889154，Review Forum UUID 为 5248aa80-61c3-4fbf-88e8-f60adb0b91e3。此前 2026-08-10 用户确认拒稿保留为历史；本次补充正式决定邮件时间。未发现该决定之后有效新投稿确认。 历史门户与账户资料（保留原验证时间，不表示本次已重新核验门户）：Frontiers submission portal / My Frontiers / Frontiers in Environmental Science；稿号 1889154；2026-05-23 18:13 Asia/Shanghai 收到正式投稿确认。2026-08-10 05:08:42 +08:00 用户明确确认该稿已被拒绝；正式决定邮件时间和拒稿原因未提供。未发现之后有效新投稿确认，当前回到待投稿；论文仓库状态提交 641d795ae3bcc7424d8fcb1ac52f1c9b72c7ebc1；用户名/显示名 Quan Wen；注册邮箱 wenquan@student.usm.my；ORCID 0009-0005-3975-8104；未存储密码。",
-    "updatedAt": "2026-10-04"
+    "updatedAt": "2026-12-13",
+    "authors": "Xuejia Zhu；Quan Wen（通讯作者）；Suebsiri Saelee",
+    "correspondingAuthors": [
+      "Quan Wen"
+    ]
   },
   "从空间符号到社会实践：适老文化主题建筑空间意义建构的动态框架": {
     "statusDot": "⚪",
     "status": "待投稿",
     "journalTrack": "Buildings (Rejected: ID unavailable; user confirmation 2026-08-10 05:08:42 +08:00)",
     "submissionSystemInfo": "MDPI SuSy / Buildings；英文题名 From Spatial Symbols to Social Practice: A Dynamic Framework for Meaning Construction in Age-Friendly Culturally Themed Architectural Spaces。2026-08-10 05:08:42 +08:00 用户明确确认该稿已被拒绝；正式 Manuscript ID、决定邮件时间和拒稿原因未提供。论文仓库此前只有 Buildings 投稿包及 2026-05-14 暂无同题名正式邮件证据的核查记录；未发现拒稿之后有效新投稿确认，当前回到待投稿。论文仓库状态提交 2da059471092752909d807dd8b0bce257cf694a7；未存储密码。",
-    "updatedAt": "2026-08-10"
+    "updatedAt": "2026-12-13",
+    "authors": "Xuejia Zhu；Quan Wen（通讯作者）；Suebsiri Saelee",
+    "correspondingAuthors": [
+      "Quan Wen"
+    ]
   },
   "智慧养老系统中智能情绪监测与干预的双通道注意力机制": {
     "statusDot": "💖",
@@ -109,16 +117,17 @@
     "updatedAt": "2026-11-15"
   },
   "基于注意力机制与跨模态特征融合的痴呆早期检测多模态情绪分析": {
-    "statusDot": "⚪",
-    "status": "待投稿",
-    "journalTrack": "Computers in Biology and Medicine (Rejected: CIBM-D-26-00934) → Biomedical Signal Processing and Control (Rejected: BSPC-D-26-07670) → Frontiers in Neurology (Rejected: 1901990) → Frontiers in Aging Neuroscience (Rejected: 1852729; user confirmation 2026-08-10)",
-    "submissionSystemInfo": "Frontiers submission portal / My Frontiers；Frontiers in Neurology 稿号 1901990 于 2026-06-08 20:26 Asia/Shanghai 收到 cannot be accepted 决定（Gmail messageId 19ea732c9f55b293）；同题稿 Frontiers in Aging Neuroscience 稿号 1852729 于 2026-06-08 20:31 Asia/Shanghai 收到 source data/code/original images/ethics approval 原件及英文译文请求，截止 2026-06-24（Gmail messageId 19ea737369baf8cb）。投稿系统账号 Peng Chao / hngmpengchao@gmail.com；未存储密码。；2026-12-13 作者口径更正：Han Xueping / xuepinghan118@gmail.com，原 Peng Chao 记录保留为历史投稿账号名",
-    "updatedAt": "2026-08-10",
+    "statusDot": "🟡",
+    "status": "内审中",
+    "journalTrack": "Computers in Biology and Medicine (Rejected: CIBM-D-26-00934) → Biomedical Signal Processing and Control (Rejected: BSPC-D-26-07670) → Frontiers in Neurology (Rejected: 1901990) → Frontiers in Aging Neuroscience (Rejected: 1852729; user confirmation 2026-08-10) → Brain Informatics (Submitted: 6a6317f2-6ae3-4254-90be-00b0ad92baad; 2026-12-13)",
+    "submissionSystemInfo": "Springer Nature 投稿系统（submission.springernature.com）；期刊：Brain Informatics（SpringerOpen）；Submission ID：6a6317f2-6ae3-4254-90be-00b0ad92baad（v.1）；Article type：Research；评审模式：Single anonymous（单盲）；投稿时间：2026-12-13 23:46 Asia/Shanghai（确认邮件 15:46:03 +0000）；当前状态：Submission received → Technical check in progress；确认邮件：do-not-reply@springernature.com，主题 \"Track the status of your manuscript\"，Gmail messageId 1a270152c565f98b（另有 nidhi.bafna@springernature.com 的 started-a-submission 邮件 messageId 1a26cf0fe1b6ec8e）；详情页：https://submission.springernature.com/submission-details/6a6317f2-6ae3-4254-90be-00b0ad92baad；APC：GBP 840 / USD 1140 / EUR 940（个人承担，投稿时已同意）；投稿版本：manuscript_brain_informatics.tex / .pdf（Springer Nature sn-jnl 模板 + sn-mathphys-num.bst，摘要 202 词，72 条参考文献，13 图，0 overfull、0 undefined），仓库 commit 0a13ae7；论文仓库：https://github.com/WENQUAN0816/paper-2-Multimodal-Emotion-Analysis-Early-Detection-Dementia-Attention-Cross-Modal-Feature-Fusion；证据：仓库 kingtou_brain_informatics_20261213/ 下 confirmation_20261213.png、submission_record.md；未存储密码、cookie、token 或会话。",
+    "updatedAt": "2026-12-13",
     "authors": "Han Xueping",
     "correspondingAuthors": [
       "Han Xueping"
     ],
-    "recommendedJournals": "Brain Informatics；Computer Methods in Biomechanics and Biomedical Engineering: Imaging and Visualization；Biomedical Engineering - Applications, Basis and Communications"
+    "recommendedJournals": "Brain Informatics；Computer Methods in Biomechanics and Biomedical Engineering: Imaging and Visualization；Biomedical Engineering - Applications, Basis and Communications",
+    "loginInfo": "投稿系统：Springer Nature（submission.springernature.com / idp.springernature.com）；登录标识：xuepinghan118@gmail.com（Springer Nature 账号无独立用户名，该邮箱已关联 Google，本次通过 Google 单点登录进入）；注册邮箱：xuepinghan118@gmail.com；系统个人信息姓名：xueping han（系统显示 \"Dear Dr xueping\"，Title=Dr.）；ORCID：未绑定（本次投稿未填写 ORCID）；稿件作者：Han Xueping（单作者、通讯作者，xuepinghan118@gmail.com）；作者一致性：系统账号、系统个人信息与稿件作者为同一人同一邮箱，无不一致；密码：见 Notion 密码合集 → Springer Nature，未在本仓库存储。"
   },
   "用于粮仓全年能源管理的双模式辐射制冷与太阳能供热屋面板系统": {
     "statusDot": "✅",
@@ -373,7 +382,11 @@
     "status": "待投稿",
     "journalTrack": "Frontiers in Psychology (Rejected: 1871456; 2026-07-28 15:58 Asia/Shanghai)",
     "submissionSystemInfo": "Frontiers submission portal / Frontiers in Psychology；稿号 1871456；英文题名 Meaning Construction and Older Adults' Place Attachment in Heritage Districts: A Structural Equation Modeling Framework。2026-07-28 15:58 Asia/Shanghai，Outlook 投稿专用文件夹中的 Decision on your manuscript 明确稿件 cannot be accepted for publication；邮件带红色类别。按题名和稿号复核 Outlook、Gmail 与腾讯企业邮箱，未发现决定之后有效新投稿确认；当前回到待投稿。未存储密码。",
-    "updatedAt": "2026-08-10"
+    "updatedAt": "2026-12-13",
+    "authors": "Xuejia Zhu；Quan Wen（通讯作者）；Suebsiri Saelee",
+    "correspondingAuthors": [
+      "Quan Wen"
+    ]
   },
   "面向居家适老环境评估的室内点云语义分割可迁移深度学习网络": {
     "statusDot": "⚪",

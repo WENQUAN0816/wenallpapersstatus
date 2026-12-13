@@ -374,32 +374,32 @@
     "apc": ""
   },
   {
-    "statusDot": "⚪",
-    "status": "待投稿",
-    "statusOrder": 0,
+    "statusDot": "🟡",
+    "status": "内审中",
+    "statusOrder": 2,
     "title": "基于注意力机制与跨模态特征融合的痴呆早期检测多模态情绪分析",
-    "journalTrack": "Computers in Biology and Medicine (Rejected: CIBM-D-26-00934) → Biomedical Signal Processing and Control (Rejected: BSPC-D-26-07670) → Frontiers in Neurology (Rejected: 1901990) → Frontiers in Aging Neuroscience (Rejected: 1852729; user confirmation 2026-08-10)",
-    "submissionSystemInfo": "Frontiers submission portal / My Frontiers；Frontiers in Neurology 稿号 1901990 于 2026-06-08 20:26 Asia/Shanghai 收到 cannot be accepted 决定（Gmail messageId 19ea732c9f55b293）；同题稿 Frontiers in Aging Neuroscience 稿号 1852729 于 2026-06-08 20:31 Asia/Shanghai 收到 source data/code/original images/ethics approval 原件及英文译文请求，截止 2026-06-24（Gmail messageId 19ea737369baf8cb）。投稿系统账号 Peng Chao / hngmpengchao@gmail.com；未存储密码。；2026-12-13 作者口径更正：Han Xueping / xuepinghan118@gmail.com，原 Peng Chao 记录保留为历史投稿账号名",
-    "loginInfo": "",
+    "journalTrack": "Computers in Biology and Medicine (Rejected: CIBM-D-26-00934) → Biomedical Signal Processing and Control (Rejected: BSPC-D-26-07670) → Frontiers in Neurology (Rejected: 1901990) → Frontiers in Aging Neuroscience (Rejected: 1852729; user confirmation 2026-08-10) → Brain Informatics (Submitted: 6a6317f2-6ae3-4254-90be-00b0ad92baad; 2026-12-13)",
+    "submissionSystemInfo": "Springer Nature 投稿系统（submission.springernature.com）；期刊：Brain Informatics（SpringerOpen）；Submission ID：6a6317f2-6ae3-4254-90be-00b0ad92baad（v.1）；Article type：Research；评审模式：Single anonymous（单盲）；投稿时间：2026-12-13 23:46 Asia/Shanghai（确认邮件 15:46:03 +0000）；当前状态：Submission received → Technical check in progress；确认邮件：do-not-reply@springernature.com，主题 \"Track the status of your manuscript\"，Gmail messageId 1a270152c565f98b（另有 nidhi.bafna@springernature.com 的 started-a-submission 邮件 messageId 1a26cf0fe1b6ec8e）；详情页：https://submission.springernature.com/submission-details/6a6317f2-6ae3-4254-90be-00b0ad92baad；APC：GBP 840 / USD 1140 / EUR 940（个人承担，投稿时已同意）；投稿版本：manuscript_brain_informatics.tex / .pdf（Springer Nature sn-jnl 模板 + sn-mathphys-num.bst，摘要 202 词，72 条参考文献，13 图，0 overfull、0 undefined），仓库 commit 0a13ae7；论文仓库：https://github.com/WENQUAN0816/paper-2-Multimodal-Emotion-Analysis-Early-Detection-Dementia-Attention-Cross-Modal-Feature-Fusion；证据：仓库 kingtou_brain_informatics_20261213/ 下 confirmation_20261213.png、submission_record.md；未存储密码、cookie、token 或会话。",
+    "loginInfo": "投稿系统：Springer Nature（submission.springernature.com / idp.springernature.com）；登录标识：xuepinghan118@gmail.com（Springer Nature 账号无独立用户名，该邮箱已关联 Google，本次通过 Google 单点登录进入）；注册邮箱：xuepinghan118@gmail.com；系统个人信息姓名：xueping han（系统显示 \"Dear Dr xueping\"，Title=Dr.）；ORCID：未绑定（本次投稿未填写 ORCID）；稿件作者：Han Xueping（单作者、通讯作者，xuepinghan118@gmail.com）；作者一致性：系统账号、系统个人信息与稿件作者为同一人同一邮箱，无不一致；密码：见 Notion 密码合集 → Springer Nature，未在本仓库存储。",
     "codexCode": "",
     "rejectionIndex": 4,
-    "bg": "#f2f2f2",
-    "updatedAt": "2026-08-10",
-    "currentJournal": "",
+    "bg": "#fff8d9",
+    "updatedAt": "2026-12-13",
+    "currentJournal": "Brain Informatics",
     "similarity": "8.6%",
     "qualityRisk": "",
-    "casXr": "",
+    "casXr": "XR大2小2/3",
     "cas": "",
     "xr": "",
     "jcr": "",
     "impactFactor": "",
-    "indexType": "",
+    "indexType": "ESCI+EI",
     "recommendedJournals": "Brain Informatics；Computer Methods in Biomechanics and Biomedical Engineering: Imaging and Visualization；Biomedical Engineering - Applications, Basis and Communications",
     "authors": "Han Xueping",
     "correspondingAuthors": [
       "Han Xueping"
     ],
-    "situation": "待投稿。英文题名为 “Multimodal Emotion Analysis for Early Dementia Detection with Attention Mechanisms and Cross-Modal Feature Fusion”。2026-06-08 20:26 Asia/Shanghai 收到 Frontiers in Neurology 稿号 1901990 decision cannot be accepted（Gmail messageId 19ea732c9f55b293）。同题稿 Frontiers in Aging Neuroscience 稿号 1852729 于 2026-06-08 20:31 Asia/Shanghai 收到数据/材料请求（Gmail messageId 19ea737369baf8cb），要求 source data、code/script、original images（如适用）、ethics approval 原件及英文译文，截止 2026-06-24。2026-08-10 03:42:40 +08:00，用户明确指示所有目前在投且论文作者为 Peng Chao 的稿件一律按被拒稿处理；据此将 1852729 记录为已拒稿并回到待投稿。该状态依据为用户明确确认，正式决定邮件时间和拒稿原因未提供。\n\n2026-12-13 更正：作者由 Peng Chao 更正为 Han Xueping（单作者，通讯 xuepinghan118@gmail.com）。推荐期刊已重选为 Ei Compendex 收录、且无 SCIE/SSCI 收录的期刊。历史投稿（Sensors/IEEE Access/Frontiers 等）按当时 Peng Chao 口径留档，不再作为本次投稿基础。",
+    "situation": "内审中。2026-12-13 通过 Springer Nature 投稿系统提交至 Brain Informatics（SpringerOpen），Submission ID 6a6317f2-6ae3-4254-90be-00b0ad92baad（v.1），Article type Research，评审模式单盲。门户状态 Submission received → Technical check in progress。该刊为 Ei Compendex + Scopus + ESCI 收录，ESCI 在计算机人工智能与神经科学两类均为 Q1，CiteScore 12.7，年发文量 55 篇（2026，OpenAlex），APC GBP 840 / USD 1140 / EUR 940。投稿前处理：由原 Frontiers 模板转换为 Springer Nature 官方 sn-jnl 模板（sn-mathphys-num.bst 数字引用），摘要 202 词符合期刊 150–250 词要求，72 条参考文献，13 个图 PDF 全部随包上传，本地编译 0 overfull、0 undefined；因单盲评审，正文保留单位名称不做匿名处理。系统内声明：同意支付 APC；无竞争利益；未在他处发表或同时在投；已确认作者资格政策；无第三方版权材料；数据按合理要求提供（受隐私与伦理限制）；有基金——Henan Provincial Federation of Social Sciences and Henan Provincial Economic Group Federation Research Project，Grant ID SKL2022608（与正文 Funding 段一致）；已拒绝 Research Square In Review 预印本发布。作者已由历史 Peng Chao 更正为 Han Xueping（2026-12-13），历史 2026-06 Frontiers in Neurology 1901990 与 Frontiers in Aging Neuroscience 1852729 的拒稿与补料请求保留在 journalTrack 作历史，未重复投往任何已拒期刊。",
     "plagiarism": false,
     "impactSort": -1,
     "apc": ""
@@ -540,7 +540,7 @@
     "codexCode": "",
     "rejectionIndex": 1,
     "bg": "#f2f2f2",
-    "updatedAt": "2026-08-10",
+    "updatedAt": "2026-12-13",
     "currentJournal": "",
     "similarity": "0.8%",
     "qualityRisk": "",
@@ -551,11 +551,11 @@
     "impactFactor": "",
     "indexType": "",
     "recommendedJournals": "",
-    "authors": "Xuejia Zhu；Suebsiri Saelee",
+    "authors": "Xuejia Zhu；Quan Wen（通讯作者）；Suebsiri Saelee",
     "correspondingAuthors": [
-      "Suebsiri Saelee"
+      "Quan Wen"
     ],
-    "situation": "待投稿。英文题名为 “Meaning Construction and Older Adults' Place Attachment in Heritage Districts: A Structural Equation Modeling Framework”。Frontiers in Psychology 稿号 1871456。2026-07-28 15:58 Asia/Shanghai，Outlook 投稿专用文件夹中的 Decision on your manuscript 明确稿件 cannot be accepted for publication，邮件带红色类别。Outlook 题名检索只有 2026-05-03 投稿、2026-05-05 编辑分配和本次拒稿；Gmail 与腾讯企业邮箱未见更晚有效投稿确认，当前回到待投稿。论文仓库状态提交 14f931866ab1f1e1c5f68fe0f54e56fbb3a8c051。",
+    "situation": "2026-12-13 用户裁决署名与基金：第一作者 Xuejia Zhu，第二作者兼唯一通讯作者 Quan Wen（USM + 河南工贸双机构），第三作者 Suebsiri Saelee（不再通讯）。此前仓库根 tex 为两作者、而 submission_packages 内投稿版为三作者且 Saelee+Wen 双通讯，两处冲突现按用户裁决统一；历史投稿包保持原样以保留 2026-05 实际投稿证据。Funding 挂河南省教育厅人文社会科学研究项目青年项目“黄河国家文化公园文化遗产价值重构与活化路径研究”，不写批准号。本稿仍无数据、无系数（6 条假设均为待检验）。逆向项目：E:\\NX\\1213ZX2遗产街区地方依恋SEMNX数据。 历史：待投稿。英文题名为 “Meaning Construction and Older Adults' Place Attachment in Heritage Districts: A Structural Equation Modeling Framework”。Frontiers in Psychology 稿号 1871456。2026-07-28 15:58 Asia/Shanghai，Outlook 投稿专用文件夹中的 Decision on your manuscript 明确稿件 cannot be accepted for publication，邮件带红色类别。Outlook 题名检索只有 2026-05-03 投稿、2026-05-05 编辑分配和本次拒稿；Gmail 与腾讯企业邮箱未见更晚有效投稿确认，当前回到待投稿。论文仓库状态提交 14f931866ab1f1e1c5f68fe0f54e56fbb3a8c051。",
     "plagiarism": false,
     "impactSort": -1,
     "apc": ""
@@ -635,7 +635,7 @@
     "codexCode": "",
     "rejectionIndex": 4,
     "bg": "#f2f2f2",
-    "updatedAt": "2026-10-04",
+    "updatedAt": "2026-12-13",
     "currentJournal": "",
     "similarity": "0.8%",
     "qualityRisk": "",
@@ -646,11 +646,11 @@
     "impactFactor": "",
     "indexType": "",
     "recommendedJournals": "",
-    "authors": "Xuejia Zhu；Suebsiri Saelee",
+    "authors": "Xuejia Zhu；Quan Wen（通讯作者）；Suebsiri Saelee",
     "correspondingAuthors": [
-      "Suebsiri Saelee"
+      "Quan Wen"
     ],
-    "situation": "待投稿。Kingcha 2026-10-04 Gmail 审计；英文题名：“Resident Support Mechanisms for Smart Age-Friendly Retrofitting in Historic Communities: Environmental Governance, Place Attachment, and Technology Acceptance”。2026-09-18 17:53:29 Asia/Shanghai 收到 Frontiers in Environmental Science / Social-Ecological Urban Systems 拒稿邮件（Gmail messageId 1a0b3ef8be92a2b3），明确 cannot be accepted for publication。邮件未给具体原因，指引在 Review Forum 查看 decision comments；本次未访问论坛，不把未读意见编造为原因。邮件未显示数值稿号，凭完整英文题名及期刊对应现有稿件 1889154，Review Forum UUID 为 5248aa80-61c3-4fbf-88e8-f60adb0b91e3。此前 2026-08-10 用户确认拒稿保留为历史；本次补充正式决定邮件时间。未发现该决定之后有效新投稿确认。 历史记录（以下为此前状态，不表示当前状态）：待投稿。英文题名为 “Resident Support Mechanisms for Smart Age-Friendly Retrofitting in Historic Communities: Environmental Governance, Place Attachment, and Technology Acceptance”。此前 Buildings buildings-4326137、Buildings buildings-4326224 与 Land land-4335735 均已 Declined/Rejected；2026-05-23 18:13 Asia/Shanghai 收到 Frontiers in Environmental Science 投稿确认，稿号 1889154。2026-08-10 05:08:42 +08:00，用户明确确认该 Frontiers 稿件已被拒绝；本次确认作为当前状态证据，正式决定邮件时间和拒稿原因未提供。未发现拒稿之后有效新投稿确认，当前回到待投稿。论文仓库状态提交 641d795ae3bcc7424d8fcb1ac52f1c9b72c7ebc1。",
+    "situation": "2026-12-13 用户裁决署名与基金：作者顺序由 Zhu、Saelee（通讯）、Wen 调整为 Zhu、Wen（唯一通讯）、Saelee；Wen 增设河南工贸第二机构；Funding 由“no external funding”改为挂河南省教育厅人文社会科学研究项目青年项目“黄河国家文化公园文化遗产价值重构与活化路径研究”，与在审稿 1871578 同一措辞、不写批准号。同时修正投稿元数据滞后项：图数 5→3、表数 1→2、词数 2,358→4,319、贡献声明“Both authors”→三作者；摘要与贡献陈述的初投残留措辞仍需在下次投稿前从 manuscript.tex 重新导出。_submission_package/revision_20260718/revision_metadata.txt 未改动，因其为 2026-07-18 实际重投证据。逆向项目：E:\\NX\\1213ZX5历史社区适老化改造支持NX数据。 历史：待投稿。Kingcha 2026-10-04 Gmail 审计；英文题名：“Resident Support Mechanisms for Smart Age-Friendly Retrofitting in Historic Communities: Environmental Governance, Place Attachment, and Technology Acceptance”。2026-09-18 17:53:29 Asia/Shanghai 收到 Frontiers in Environmental Science / Social-Ecological Urban Systems 拒稿邮件（Gmail messageId 1a0b3ef8be92a2b3），明确 cannot be accepted for publication。邮件未给具体原因，指引在 Review Forum 查看 decision comments；本次未访问论坛，不把未读意见编造为原因。邮件未显示数值稿号，凭完整英文题名及期刊对应现有稿件 1889154，Review Forum UUID 为 5248aa80-61c3-4fbf-88e8-f60adb0b91e3。此前 2026-08-10 用户确认拒稿保留为历史；本次补充正式决定邮件时间。未发现该决定之后有效新投稿确认。 历史记录（以下为此前状态，不表示当前状态）：待投稿。英文题名为 “Resident Support Mechanisms for Smart Age-Friendly Retrofitting in Historic Communities: Environmental Governance, Place Attachment, and Technology Acceptance”。此前 Buildings buildings-4326137、Buildings buildings-4326224 与 Land land-4335735 均已 Declined/Rejected；2026-05-23 18:13 Asia/Shanghai 收到 Frontiers in Environmental Science 投稿确认，稿号 1889154。2026-08-10 05:08:42 +08:00，用户明确确认该 Frontiers 稿件已被拒绝；本次确认作为当前状态证据，正式决定邮件时间和拒稿原因未提供。未发现拒稿之后有效新投稿确认，当前回到待投稿。论文仓库状态提交 641d795ae3bcc7424d8fcb1ac52f1c9b72c7ebc1。",
     "plagiarism": false,
     "impactSort": -1,
     "apc": ""
@@ -666,7 +666,7 @@
     "codexCode": "",
     "rejectionIndex": 1,
     "bg": "#f2f2f2",
-    "updatedAt": "2026-08-10",
+    "updatedAt": "2026-12-13",
     "currentJournal": "",
     "similarity": "0.1%",
     "qualityRisk": "",
@@ -677,11 +677,11 @@
     "impactFactor": "",
     "indexType": "",
     "recommendedJournals": "",
-    "authors": "Xuejia Zhu；Suebsiri Saelee",
+    "authors": "Xuejia Zhu；Quan Wen（通讯作者）；Suebsiri Saelee",
     "correspondingAuthors": [
-      "Suebsiri Saelee"
+      "Quan Wen"
     ],
-    "situation": "待投稿。英文题名为 “From Spatial Symbols to Social Practice: A Dynamic Framework for Meaning Construction in Age-Friendly Culturally Themed Architectural Spaces”。论文仓库记录 2026-05-03 已准备 Buildings 本地投稿包，2026-05-14 Gmail 核查当时未找到同题名正式邮件证据。2026-08-10 05:08:42 +08:00，用户明确确认该稿已被拒绝；本次确认作为当前状态证据，正式 Buildings Manuscript ID、决定邮件时间和拒稿原因未提供。未发现拒稿之后有效新投稿确认，当前回到待投稿。论文仓库状态提交 2da059471092752909d807dd8b0bce257cf694a7。",
+    "situation": "2026-12-13 用户裁决署名与基金：第一作者 Xuejia Zhu，第二作者兼唯一通讯作者 Quan Wen（USM + 河南工贸双机构），第三作者 Suebsiri Saelee（不再通讯）。原稿此前为 Zhu、Saelee 两作者、Saelee 单通讯，现已改写 manuscript.tex、title_page 与 cover_letter 并重新编译。Funding 挂河南省教育厅人文社会科学研究项目青年项目“黄河国家文化公园文化遗产价值重构与活化路径研究”，与在审稿 1871578 同一措辞、同样不写批准号。本稿仍为纯概念框架稿，论文未报告任何数据、系数或样本量。逆向项目：E:\\NX\\1213ZX1从空间符号到社会实践NX数据。 历史：待投稿。英文题名为 “From Spatial Symbols to Social Practice: A Dynamic Framework for Meaning Construction in Age-Friendly Culturally Themed Architectural Spaces”。论文仓库记录 2026-05-03 已准备 Buildings 本地投稿包，2026-05-14 Gmail 核查当时未找到同题名正式邮件证据。2026-08-10 05:08:42 +08:00，用户明确确认该稿已被拒绝；本次确认作为当前状态证据，正式 Buildings Manuscript ID、决定邮件时间和拒稿原因未提供。未发现拒稿之后有效新投稿确认，当前回到待投稿。论文仓库状态提交 2da059471092752909d807dd8b0bce257cf694a7。",
     "plagiarism": false,
     "impactSort": -1,
     "apc": ""
@@ -2089,7 +2089,7 @@
     "cas": "",
     "xr": "",
     "jcr": "Q1",
-    "impactFactor": "4.5",
+    "impactFactor": "3.8",
     "indexType": "SCIE&SSCI",
     "recommendedJournals": "",
     "authors": "Quan Wen；Mazran Ismail；Muhammad Hafeez Abdul Nasir；Yanting Wu",
@@ -2100,7 +2100,7 @@
     ],
     "situation": "已接受。英文题名为 “An Older HIV-Infected Individual-Centric Framework for Age-Friendly Living Environment Assessment in China: Integrating Topic Modeling, Delphi Consensus, and Hierarchical Needs Analysis”。Submission ID c4ee9984-966a-4c9f-a548-2341676a77aa。2026-08-04 02:00 Asia/Shanghai，腾讯企业邮箱正式接受邮件写明 manuscript has been accepted for publication in BMC Geriatrics；Gmail Spam 有同一接受决定。2026-08-06 Gmail 收到 proofs，并有签署 publishing agreement 的邮件；DOI 为 10.1186/s12877-026-08090-6。论文仓库已同步接受状态，commit 15d95c34785ed70bc4a0144e93fc0bd1a6ab794d。",
     "plagiarism": false,
-    "impactSort": 4.5,
+    "impactSort": 3.8,
     "apc": "原价 EUR 2,340.90 ≈ ¥17,261｜自付 是 ¥17,261｜USM 补助 已申请 RM 8,000（¥13,058）"
   },
   {
@@ -2184,7 +2184,7 @@
     "cas": "",
     "xr": "",
     "jcr": "Q1",
-    "impactFactor": "4.1",
+    "impactFactor": "3.4",
     "indexType": "SCIE&SSCI",
     "recommendedJournals": "",
     "authors": "Quan Wen；Yanting Wu；Frontiers portal 名单如前；最终 LaTeX 不一致：Quan Wen、Dr. Mazran Ismail、Dr. Muhammad Hafeez Abdul Nasir、Yanting Wu，前三位为通讯作者，portal 作者同步请求待处理",
@@ -2193,7 +2193,7 @@
     ],
     "situation": "已接受。Frontiers in Public Health / Aging and Public Health 稿号 1873646，最终英文题名为 “Literature-derived criteria and expert-perceived influence structure for age-friendly living environments among older adults living with HIV in China: a text-mining, fuzzy Delphi, and fuzzy DEMATEL study”。2026-05-06 正式投稿；2026-07-10 06:31 Review Forum 显示 Version 2 提交成功。Version 2 删除因果表述和不受支持的 affiliation-based regional EWM，替换不受支持引用，补充完整 43 项 FDM 表与敏感性分析，并按标准零对角线重算 FDEMATEL。2026-07-16 15:09:11 Asia/Shanghai 收到正式录用邮件 “Fantastic news: your article has been accepted”（Gmail messageId 19f69c222aea8e1c），确认稿件已接受并进入 production；同日收到 Frontiers invoice，2026-07-18 已发送 authorship change form 签名请求。Frontiers portal 当前作者为 Quan Wen（corresponding）、Yanting Wu（non-corresponding）；最终 LaTeX 作者为 Quan Wen、Dr. Mazran Ismail、Dr. Muhammad Hafeez Abdul Nasir、Yanting Wu，前三位为通讯作者，portal 同步仍待处理。最终修订记录在论文仓库 commit 1acc520，录用状态记录在 commit 3dfda39。",
     "plagiarism": false,
-    "impactSort": 4.1,
+    "impactSort": 3.4,
     "apc": "原价 CHF 2,047.50 ≈ ¥16,294｜自付 否（他人付款）｜未申请补助"
   },
   {
@@ -2280,7 +2280,7 @@
     "cas": "",
     "xr": "",
     "jcr": "Q1",
-    "impactFactor": "4.5",
+    "impactFactor": "3.8",
     "indexType": "SCIE&SSCI",
     "recommendedJournals": "",
     "authors": "Quan Wen；Dr. Mazran Ismail；Dr. Muhammad Hafeez Abdul Nasir",
@@ -2291,7 +2291,7 @@
     ],
     "situation": "",
     "plagiarism": false,
-    "impactSort": 4.5,
+    "impactSort": 3.8,
     "apc": "原价 EUR 2,259.90 ≈ ¥16,664｜自付 是 ¥16,664｜USM 补助 已申请 RM 8,000（¥13,058）"
   },
   {
@@ -2313,7 +2313,7 @@
     "cas": "",
     "xr": "",
     "jcr": "Q1",
-    "impactFactor": "2.4",
+    "impactFactor": "2.0",
     "indexType": "SSCI",
     "recommendedJournals": "",
     "authors": "Wenjing Xu；Dr. Mazran Ismail；Syafizal Shahruddin；Wen Quan；Yingrui Li",
@@ -2322,7 +2322,7 @@
     ],
     "situation": "",
     "plagiarism": false,
-    "impactSort": 2.4,
+    "impactSort": 2.0,
     "apc": "官网价 USD 2,400 ≈ ¥16,013（无付款记录）"
   },
   {
