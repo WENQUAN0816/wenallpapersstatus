@@ -57,15 +57,16 @@
     "currentJournal": "Sustainability"
   },
   "从空间符号到社会实践：适老文化主题建筑空间意义建构的动态框架": {
-    "statusDot": "⚪",
-    "status": "待投稿",
-    "journalTrack": "Buildings (Rejected: ID unavailable; user confirmation 2026-08-10 05:08:42 +08:00)",
-    "submissionSystemInfo": "MDPI SuSy / Buildings；英文题名 From Spatial Symbols to Social Practice: A Dynamic Framework for Meaning Construction in Age-Friendly Culturally Themed Architectural Spaces。2026-08-10 05:08:42 +08:00 用户明确确认该稿已被拒绝；正式 Manuscript ID、决定邮件时间和拒稿原因未提供。论文仓库此前只有 Buildings 投稿包及 2026-05-14 暂无同题名正式邮件证据的核查记录；未发现拒稿之后有效新投稿确认，当前回到待投稿。论文仓库状态提交 2da059471092752909d807dd8b0bce257cf694a7；未存储密码。",
-    "updatedAt": "2026-12-13",
-    "authors": "Xuejia Zhu；Quan Wen（通讯作者）；Suebsiri Saelee",
+    "statusDot": "🟡",
+    "status": "内审中",
+    "journalTrack": "Buildings (Rejected: ID unavailable; user confirmation 2026-08-10 05:08:42 +08:00) -> SAGE Open (ScholarOne draft ready 2026-12-14 02:02 +08:00; not yet submitted)",
+    "submissionSystemInfo": "ScholarOne Manuscripts / SAGE Open（https://mc.manuscriptcentral.com/sageopen）；英文题名：From Spatial Symbols to Social Practice: A Dynamic Framework for Meaning Construction in Age-Friendly Culturally Themed Architectural Spaces；2026-12-14 02:02 +08:00 Steps 1-5 已保存、Step 6 Review 已核验、服务器 proof 已生成并下载留档（proof_S1_20261214.pdf），稿号未分配（proof 显示 Draft），停在最终 Submit 前；上传 8 文件（manuscript.tex 双盲匿名版主文 + sagej.cls + 5×600dpi PNG 图 + title_page_sage.docx），基金=Education Department of Henan Province（无批准号）；APC 知悉已勾选（$2400 与官方一致）；双盲期刊：完整署名版 manuscript_sage.tex 留仓库未上传；证据 submission_record.md / confirmation_20261214.png / review_page_20261214.pdf；论文仓库提交 b4ece84fcc897e98e10c332e0dd86a6d7c7ab950；登录账号 wenquan6328@gmail.com（见 Notion 密码合集）；未存储密码。",
+    "updatedAt": "2026-12-14",
+    "authors": "Xuejia Zhu；Quan Wen（唯一通讯作者）；Suebsiri Saelee",
     "correspondingAuthors": [
       "Quan Wen"
-    ]
+    ],
+    "currentJournal": "SAGE Open"
   },
   "智慧养老系统中智能情绪监测与干预的双通道注意力机制": {
     "statusDot": "💖",
