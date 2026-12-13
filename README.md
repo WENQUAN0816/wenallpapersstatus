@@ -1,6 +1,6 @@
 # 全部论文投稿状态
 
-> **最后更新：** 2026-12-13
+> **最后更新：** 2026-12-14
 
 > 前端显示仅保留中文内容；期刊名称保持英文；GitHub 仓库链接不在前端表格显示。
 
@@ -36,9 +36,9 @@
 <td valign="top" width="34%">
 <table width="100%">
 <tr><th>状态</th><th>数量</th></tr>
-<tr bgcolor="#f2f2f2" style="background-color:#f2f2f2;"><td>&#9898; 待投稿</td><td>42</td></tr>
+<tr bgcolor="#f2f2f2" style="background-color:#f2f2f2;"><td>&#9898; 待投稿</td><td>41</td></tr>
 <tr bgcolor="#ffd9ec" style="background-color:#ffd9ec;"><td>&#128150; 需修订</td><td>2</td></tr>
-<tr bgcolor="#fff8d9" style="background-color:#fff8d9;"><td>&#128993; 内审中</td><td>14</td></tr>
+<tr bgcolor="#fff8d9" style="background-color:#fff8d9;"><td>&#128993; 内审中</td><td>15</td></tr>
 <tr bgcolor="#e8f9ee" style="background-color:#e8f9ee;"><td>&#128994; 外审中</td><td>2</td></tr>
 <tr bgcolor="#dbeafe" style="background-color:#dbeafe;"><td>&#9989; 已接受</td><td>15</td></tr>
 <tr><td><strong>合计</strong></td><td><strong>75</strong></td></tr>
@@ -190,15 +190,6 @@
 <td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">&nbsp;</td>
 <td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">&nbsp;</td>
 <td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">4</td>
-</tr>
-
-<tr bgcolor="#f2f2f2" style="background-color:#f2f2f2;">
-<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top; white-space: nowrap;">&#9898;</td>
-<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">灵活半监督元学习少样本居家安全评估网络</td>
-<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">Sensors (Rejected: sensors-4282374) → IEEE Access (Rejected: Access-2026-26733; user confirmation 2026-08-10)</td><td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">IEEE Author Portal / IEEE Access / Research Exchange (Atypon ReX)；稿号：Access-2026-26733；投稿系统用户名/显示名：Peng Chao；注册邮箱：wenquan632@gmail.com；ORCID：已绑定（系统显示 My ORCID iD 菜单项）；投稿系统作者（与 LaTeX 一致）：Peng Chao；核对时间：2026-06-05；来源：IEEE Author Portal 页面右上角用户名 Peng + 所有提交记录显示 by Peng Chao；未存储密码。；2026-12-13 作者口径更正：Han Xueping / xuepinghan118@gmail.com，原 Peng Chao 记录保留为历史投稿账号名</td>
-<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">&nbsp;</td>
-<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">&nbsp;</td>
-<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">2</td>
 </tr>
 
 <tr bgcolor="#f2f2f2" style="background-color:#f2f2f2;">
@@ -478,6 +469,15 @@
 <td bgcolor="#ffd9ec" style="background-color:#ffd9ec; vertical-align: top;">&nbsp;</td>
 <td bgcolor="#ffd9ec" style="background-color:#ffd9ec; vertical-align: top;">&nbsp;</td>
 <td bgcolor="#ffd9ec" style="background-color:#ffd9ec; vertical-align: top;">0</td>
+</tr>
+
+<tr bgcolor="#fff8d9" style="background-color:#fff8d9;">
+<td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top; white-space: nowrap;">&#128993;</td>
+<td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">灵活半监督元学习少样本居家安全评估网络</td>
+<td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">Sensors (Rejected: sensors-4282374) → IEEE Access (Rejected: Access-2026-26733; user confirmation 2026-08-10) → Neural Computing and Applications (Submitted: NCAA-S-26-10093; 2026-12-14)</td><td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">Editorial Manager（https://www.editorialmanager.com/ncaa/）；期刊：Neural Computing and Applications（Springer）；稿号：NCAA-S-26-10093；Article type：Original Article；评审模式：双盲（double-blind）；投稿系统用户名：xuepinghan118；注册邮箱：xuepinghan118@gmail.com；ORCID：未绑定（选择 Proceed without ORCID）；投稿系统作者（与 LaTeX 一致）：Xueping Han（单作者、通讯作者），Henan Vocational and Technical College, Zhengzhou 450046, Henan, CHINA；无不一致；账号注册时间：2026-12-13 16:18 UTC（欢迎邮件 messageId 1a27032ebcd8a12e）；作者批准 PDF 时间：2026-12-14 01:39 Asia/Shanghai（页面 &quot;Thank you for approving&quot;）；系统状态：Submissions Being Processed (1)，Incomplete Submissions (0)，Submissions Waiting for Author&#39;s Approval (0)；PDF 生成邮件：em@editorialmanager.com &quot;NCAA: Your PDF Has Been Built&quot;，2026-12-13 17:34:31 +0000（messageId 1a27078785f905d7）；上传文件：title_page_nca.pdf（Title Page，含作者身份）+ manuscript_nca.pdf（Blinded Manuscript，26 页）；LaTeX 源码 zip 因本刊仅允许 6 类 item type、.tex/.bbl/.bib/.cls/.bst 无法归类，已移除，源码保留在论文仓库；基金：**无**——勾选 FundingInfoNotAvailable，正文与 title page 均为 &quot;The author did not receive support from any organization for the submitted work&quot;，此前误填的 SKL2022608 条目已删除；投稿版本：manuscript_nca.tex / .pdf（Springer Nature sn-jnl 模板 + sn-mathphys-num.bst），仓库 commit f7ff933；论文仓库：https://github.com/WENQUAN0816/paper-50-Semi-Supervised-Meta-Learning-Few-Shot-Home-Safety-Assessment（目录 kingtou_nca_20261213/，含 confirmation_20261214.png）；密码见 Notion 密码合集 → www.editorialmanager.com/ncaa，未存储于本仓库。</td>
+<td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">投稿系统：Editorial Manager（Aries），https://www.editorialmanager.com/ncaa/；用户名：xuepinghan118；注册邮箱：xuepinghan118@gmail.com；系统个人信息姓名：Prof. Xueping Han，Position=Professor，Institution=Henan Vocational and Technical College，City=Zhengzhou，State=Henan，Postal=450046，Country=CHINA；ORCID：未绑定；密码：见 Notion 密码合集 → www.editorialmanager.com/ncaa；2026-12-13 由 DSH 新建注册（该刊此前无账号）。</td>
+<td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">&nbsp;</td>
+<td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">2</td>
 </tr>
 
 <tr bgcolor="#fff8d9" style="background-color:#fff8d9;">
