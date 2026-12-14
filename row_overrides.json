@@ -386,15 +386,17 @@
     "updatedAt": "2026-08-10"
   },
   "遗产街区中老年人的意义建构与地方依恋：结构方程模型框架": {
-    "statusDot": "⚪",
-    "status": "待投稿",
-    "journalTrack": "Frontiers in Psychology (Rejected: 1871456; 2026-07-28 15:58 Asia/Shanghai)",
-    "submissionSystemInfo": "Frontiers submission portal / Frontiers in Psychology；稿号 1871456；英文题名 Meaning Construction and Older Adults' Place Attachment in Heritage Districts: A Structural Equation Modeling Framework。2026-07-28 15:58 Asia/Shanghai，Outlook 投稿专用文件夹中的 Decision on your manuscript 明确稿件 cannot be accepted for publication；邮件带红色类别。按题名和稿号复核 Outlook、Gmail 与腾讯企业邮箱，未发现决定之后有效新投稿确认；当前回到待投稿。未存储密码。",
-    "updatedAt": "2026-12-13",
-    "authors": "Xuejia Zhu；Quan Wen（通讯作者）；Suebsiri Saelee",
+    "statusDot": "🟡",
+    "status": "内审中",
+    "journalTrack": "Frontiers in Psychology (Rejected: 1871456; 2026-07-28 15:58 Asia/Shanghai) -> PLOS ONE (Submitted 2026-12-15 02:00 +08:00, ID PONE-D-26-63385)",
+    "submissionSystemInfo": "Editorial Manager / PLOS ONE（https://www.editorialmanager.com/pone/）；英文题名：Meaning construction and older adults' place attachment in heritage districts: a structural equation modeling framework；稿号 PONE-D-26-63385（投稿前草稿号 PONE-S-26-83216，docid 1011729）；2026-12-15 02:00:34 +08:00（Asia/Shanghai）正式提交；门户 Submissions Being Processed for Author 状态原文 Manuscript Submitted to Journal，Initial Date Submitted Dec 14 2026 1:00PM（美东渲染，同一时刻）；收稿确认邮件 Gmail messageId 1a275b6a9ae24d6c，主题 Submission Confirmation for PONE-D-26-63385 - [EMID:cb1d789d6f8b6cd1]，服务端 2026-12-14 18:00:34 UTC = 2026-12-15 02:00:34 +08:00；上传 7 文件（cover_letter.pdf=Cover Letter、manuscript_plos_submission.pdf=Manuscript 10 页无内嵌图、Fig1-5.tif=Figure）；Article Type=Research Article；Section=Social and Behavioral Sciences；Subsections=Art and Architecture/Gerontology/Urban studies；作者序 Xuejia Zhu → Quan Wen（唯一通讯，ORCID 0009-0005-3975-8104）→ Suebsiri Saelee；基金=Education Department of Henan Province（无批准号）；APC 报价 $2,477 USD 已确认但未付款（接受后开票）；证据 confirmation_submitted_20261215.png / submission_package_20261214/em_generated_PONE-D-26-63385.pdf；论文仓库提交 9f4ce63（main，local=origin=ls-remote）；登录账号 QUAN WEN / wenquan6328@gmail.com（见 Notion 密码合集）；未存储密码。",
+    "updatedAt": "2026-12-15",
+    "authors": "Xuejia Zhu；Quan Wen（唯一通讯作者）；Suebsiri Saelee",
     "correspondingAuthors": [
       "Quan Wen"
-    ]
+    ],
+    "loginInfo": "2026-12-15 02:00:34 +08:00（Asia/Shanghai）：PLOS ONE（Editorial Manager）正式提交完成，稿号 PONE-D-26-63385。提交前核对：期刊 pone（非其他刊）、标题与 Z2 一致、作者序 Zhu → Wen（唯一通讯，ORCID 0009-0005-3975-8104）→ Saelee、7 个文件（Manuscript 10 页无内嵌图 + 5 个 600dpi TIFF 图 + cover letter）、Funding=Education Department of Henan Province 无批准号、EM 生成 PDF 22 页已阅（6 元数据 + 1 cover letter + 10 正文行号 1-341 + 5 图页，References [1]-[33]）。门户状态 Manuscript Submitted to Journal；收稿确认邮件已收到（Gmail 1a275b6a9ae24d6c）。坑1：Additional Information 页需二次 Proceed 才把 section 状态由 missing 翻成 Completed；坑2：Publication Charges 页的 apcViewed 门槛必须打开 APC 报价并点 I agree to pay the publication fee（仅费用确认，未填任何付款资料）。待用户手工事项：① 在 EM 账户内正式关联/认证 ORCID 0009-0005-3975-8104（PLOS ONE 要求通讯作者有认证 ORCID，编辑部不能代填）；② APC $2,477 USD 接受后开票再付；③ technical check 结果等邮件，PLOS 节假日 2026-12-21 至 2027-01-04 处理延迟。历史：Frontiers in Psychology 稿号 1871456，2026-07-28 拒稿。论文仓库提交 9f4ce63（main，local=origin）。",
+    "currentJournal": "PLOS ONE"
   },
   "面向居家适老环境评估的室内点云语义分割可迁移深度学习网络": {
     "statusDot": "⚪",
