@@ -1220,7 +1220,7 @@
     "correspondingAuthors": [
       "Xueping Han"
     ],
-    "situation": "待投稿。2026-12-13 投 MDPI Algorithms（algorithms-4806350，Evolutionary Algorithms and Machine Learning section），2026-12-14 04:14 CET 收到桌面拒稿（Declined for Publication，邮件 messageId 1a2728baf7b1bb8a）：未送外审，理由是选题学科匹配与新颖性不满足该刊标准，编辑明确说明拒稿不反映工作质量。投稿前后无任何外审记录；APC 确认邮件（1800 CHF）已到但因拒稿不产生费用，无需支付。累计轨迹：Software: Practice and Experience（3978540，2026-09-15 拒）→ Algorithms（4806350，2026-12-14 桌面拒）。下一步需重新选刊（用户此前要求 EI 收录、年发文量>500），Algorithms 的拒稿段已记入 journalTrack，不会重复投往该刊。",
+    "situation": "待投稿。2026-12-13 投 MDPI Algorithms（algorithms-4806350，Evolutionary Algorithms and Machine Learning section），2026-12-14 04:14 CET 收到桌面拒稿（Declined for Publication，邮件 messageId 1a2728baf7b1bb8a）：未送外审，理由是选题学科匹配与新颖性不满足该刊标准，编辑明确说明拒稿不反映工作质量。投稿前后无任何外审记录；APC 确认邮件（1800 CHF）已到但因拒稿不产生费用，无需支付。累计轨迹：Software: Practice and Experience（3978540，2026-09-15 拒）→ Algorithms（4806350，2026-12-14 桌面拒）。下一步需重新选刊（用户此前要求 EI 收录、年发文量>500），Algorithms 的拒稿段已记入 journalTrack，不会重复投往该刊。 【2026-12-15 已按用户选择改投 Neural Computing and Applications，仅完成模板转换、尚未提交】用户要求「只要 EI、不要 SCIE/SSCI」：把本地 EI 名录 1391 条减去 cas2025 + xr2026 的 SCIE/SSCI 名单得 765 条 EI-only，再叠加既有「年发文量>500」条件，唯一满足者是 Neural Computing and Applications（2025 年 826 篇，Scilit 显示 Scopus + Ei Compendex，无 SCIE/SSCI）。已完成：article 类 → Springer Nature sn-jnl + sn-mathphys-num.bst；双盲匿名（Anonymous Author，身份只在 title_page_nca）；正文 18 页、0 overfull、0 undefined、21 条参考文献、摘要 243 词，PDF 内 0 处 Xueping/Henan/Zhengzhou/xuepinghan118。投稿包在仓库 kingtou_nca_20261215/，commit 44283b2。cover letter 已如实申报 Algorithms 4806350 桌面拒稿。尚未提交：等用户确认后再走 Editorial Manager 上传 → Build PDF → Approve。",
     "plagiarism": false,
     "impactSort": -1,
     "apc": ""
@@ -1369,7 +1369,7 @@
     "cas": "",
     "xr": "",
     "jcr": "Q1",
-    "impactFactor": "2.4",
+    "impactFactor": "2.0",
     "indexType": "SSCI",
     "recommendedJournals": "",
     "authors": "Xuejia Zhu；Quan Wen（唯一通讯作者）；Suebsiri Saelee",
@@ -1378,7 +1378,7 @@
     ],
     "situation": "Submitted to Journal（内审中）— SAGE Open（ScholarOne Manuscripts）— 稿号 SO-26-17771 — 2026-12-14 04:08:18 +08:00（Asia/Shanghai）— repo commit 1325682。提交事实：2026-12-14 04:08:18 +08:00 在 ScholarOne Step 6 点击最终 Submit 并确认，门户确认页原文「Thank you for your submission / Submitted to: Sage Open / Manuscript ID: SO-26-17771 / Authors: Zhu, Xuejia; WEN, QUAN; Saelee, Suebsiri」，Date Submitted 显示 13-Dec-2026（门户美东日期，与 04:08 +08:00 同一时刻）；Author Dashboard → Submitted Manuscripts 状态原文 Initial Checklist（ADM: Editorial Office, SAGE Open）。邮件证据：Gmail messageId 1a27105094ef9d26（threadId 同），发件人 Sage Open <onbehalfof@manuscriptcentral.com>，主题「Sage Open  SO-26-17771」，服务端时间 Sun, 13 Dec 2026 20:08:04 +0000 = 2026-12-14 04:08:04 +08:00，收件人 zhuxuejia652@gmail.com / wenquan6328@gmail.com / S0648792945@gmail.com，正文「Your manuscript entitled \"From Spatial Symbols to Social Practice…\" has been successfully submitted online and is presently being given full consideration for publication in Sage Open.」+「Your manuscript ID is SO-26-17771.」提交前门禁核对：期刊=sageopen、题名与 Z1 一致、作者顺序 Zhu→WEN→Saelee（Wen 唯一通讯）、8 文件且 Main Document 排第一、Funding=Education Department of Henan Province（无批准号）、服务器 10 页 proof 已阅（Anonymous×4、无泄漏、图1-5与32条参考文献齐全）。确认页截图：论文仓库 confirmation_submitted_20261214.png（full page，2026-12-14 04:08:18 +08:00 抓取），另有 confirmation_page_20261214.json、dashboard_submitted_status_20261214.png、pre_submit_step6_20261214.png。期刊信息：SAGE Open，SSCI/ESCI 综合社科 OA 刊，Double anonymized 双盲审稿，APC $2400（与官方指南一致）。待用户手工事项：① 在 ScholarOne 账户内正式关联 ORCID 0009-0005-3975-8104（门户邮件明确要求作者本人操作，编辑部不能代填）；② 决定账户邮箱 wenquan6328@gmail.com 与 title page 通讯邮箱 wenquan@student.usm.my 的取舍。历史：Buildings 2026-08-10 用户确认拒稿；2026-05-03 曾准备 Buildings 本地投稿包。本稿为纯概念框架稿，未报告任何实证数据；逆向项目 E:\\NX\\1213ZX1从空间符号到社会实践NX数据 未被打开/引用/写入。论文仓库提交 1325682226c4b08ab7828acd09e142bb643066f7（main，local=origin=ls-remote）。",
     "plagiarism": false,
-    "impactSort": 2.4,
+    "impactSort": 2.0,
     "apc": "官网价 USD 2,400 ≈ ¥16,013（无付款记录）"
   },
   {
@@ -2089,7 +2089,7 @@
     "cas": "",
     "xr": "",
     "jcr": "Q1",
-    "impactFactor": "4.5",
+    "impactFactor": "3.8",
     "indexType": "SCIE&SSCI",
     "recommendedJournals": "",
     "authors": "Quan Wen；Mazran Ismail；Muhammad Hafeez Abdul Nasir；Yanting Wu",
@@ -2100,7 +2100,7 @@
     ],
     "situation": "已接受。英文题名为 “An Older HIV-Infected Individual-Centric Framework for Age-Friendly Living Environment Assessment in China: Integrating Topic Modeling, Delphi Consensus, and Hierarchical Needs Analysis”。Submission ID c4ee9984-966a-4c9f-a548-2341676a77aa。2026-08-04 02:00 Asia/Shanghai，腾讯企业邮箱正式接受邮件写明 manuscript has been accepted for publication in BMC Geriatrics；Gmail Spam 有同一接受决定。2026-08-06 Gmail 收到 proofs，并有签署 publishing agreement 的邮件；DOI 为 10.1186/s12877-026-08090-6。论文仓库已同步接受状态，commit 15d95c34785ed70bc4a0144e93fc0bd1a6ab794d。",
     "plagiarism": false,
-    "impactSort": 4.5,
+    "impactSort": 3.8,
     "apc": "原价 EUR 2,340.90 ≈ ¥17,261｜自付 是 ¥17,261｜USM 补助 已申请 RM 8,000（¥13,058）"
   },
   {
@@ -2184,7 +2184,7 @@
     "cas": "",
     "xr": "",
     "jcr": "Q1",
-    "impactFactor": "4.1",
+    "impactFactor": "3.4",
     "indexType": "SCIE&SSCI",
     "recommendedJournals": "",
     "authors": "Quan Wen；Yanting Wu；Frontiers portal 名单如前；最终 LaTeX 不一致：Quan Wen、Dr. Mazran Ismail、Dr. Muhammad Hafeez Abdul Nasir、Yanting Wu，前三位为通讯作者，portal 作者同步请求待处理",
@@ -2193,7 +2193,7 @@
     ],
     "situation": "已接受。Frontiers in Public Health / Aging and Public Health 稿号 1873646，最终英文题名为 “Literature-derived criteria and expert-perceived influence structure for age-friendly living environments among older adults living with HIV in China: a text-mining, fuzzy Delphi, and fuzzy DEMATEL study”。2026-05-06 正式投稿；2026-07-10 06:31 Review Forum 显示 Version 2 提交成功。Version 2 删除因果表述和不受支持的 affiliation-based regional EWM，替换不受支持引用，补充完整 43 项 FDM 表与敏感性分析，并按标准零对角线重算 FDEMATEL。2026-07-16 15:09:11 Asia/Shanghai 收到正式录用邮件 “Fantastic news: your article has been accepted”（Gmail messageId 19f69c222aea8e1c），确认稿件已接受并进入 production；同日收到 Frontiers invoice，2026-07-18 已发送 authorship change form 签名请求。Frontiers portal 当前作者为 Quan Wen（corresponding）、Yanting Wu（non-corresponding）；最终 LaTeX 作者为 Quan Wen、Dr. Mazran Ismail、Dr. Muhammad Hafeez Abdul Nasir、Yanting Wu，前三位为通讯作者，portal 同步仍待处理。最终修订记录在论文仓库 commit 1acc520，录用状态记录在 commit 3dfda39。",
     "plagiarism": false,
-    "impactSort": 4.1,
+    "impactSort": 3.4,
     "apc": "原价 CHF 2,047.50 ≈ ¥16,294｜自付 否（他人付款）｜未申请补助"
   },
   {
@@ -2280,7 +2280,7 @@
     "cas": "",
     "xr": "",
     "jcr": "Q1",
-    "impactFactor": "4.5",
+    "impactFactor": "3.8",
     "indexType": "SCIE&SSCI",
     "recommendedJournals": "",
     "authors": "Quan Wen；Dr. Mazran Ismail；Dr. Muhammad Hafeez Abdul Nasir",
@@ -2291,7 +2291,7 @@
     ],
     "situation": "",
     "plagiarism": false,
-    "impactSort": 4.5,
+    "impactSort": 3.8,
     "apc": "原价 EUR 2,259.90 ≈ ¥16,664｜自付 是 ¥16,664｜USM 补助 已申请 RM 8,000（¥13,058）"
   },
   {
@@ -2313,7 +2313,7 @@
     "cas": "",
     "xr": "",
     "jcr": "Q1",
-    "impactFactor": "2.4",
+    "impactFactor": "2.0",
     "indexType": "SSCI",
     "recommendedJournals": "",
     "authors": "Wenjing Xu；Dr. Mazran Ismail；Syafizal Shahruddin；Wen Quan；Yingrui Li",
@@ -2322,7 +2322,7 @@
     ],
     "situation": "",
     "plagiarism": false,
-    "impactSort": 2.4,
+    "impactSort": 2.0,
     "apc": "官网价 USD 2,400 ≈ ¥16,013（无付款记录）"
   },
   {
