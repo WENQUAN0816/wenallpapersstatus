@@ -38,9 +38,9 @@
 <td valign="top" width="34%">
 <table width="100%">
 <tr><th>状态</th><th>数量</th></tr>
-<tr bgcolor="#f2f2f2" style="background-color:#f2f2f2;"><td>&#9898; 待投稿</td><td>40</td></tr>
+<tr bgcolor="#f2f2f2" style="background-color:#f2f2f2;"><td>&#9898; 待投稿</td><td>39</td></tr>
 <tr bgcolor="#ffd9ec" style="background-color:#ffd9ec;"><td>&#128150; 需修订</td><td>3</td></tr>
-<tr bgcolor="#fff8d9" style="background-color:#fff8d9;"><td>&#128993; 内审中</td><td>15</td></tr>
+<tr bgcolor="#fff8d9" style="background-color:#fff8d9;"><td>&#128993; 内审中</td><td>16</td></tr>
 <tr bgcolor="#e8f9ee" style="background-color:#e8f9ee;"><td>&#128994; 外审中</td><td>2</td></tr>
 <tr bgcolor="#dbeafe" style="background-color:#dbeafe;"><td>&#9989; 已接受</td><td>15</td></tr>
 <tr><td><strong>合计</strong></td><td><strong>75</strong></td></tr>
@@ -210,15 +210,6 @@
 <td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">&nbsp;</td>
 <td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">&nbsp;</td>
 <td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">1</td>
-</tr>
-
-<tr bgcolor="#fff8d9" style="background-color:#fff8d9;">
-<td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top; white-space: nowrap;">&#128993;</td>
-<td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">遗产街区中老年人的意义建构与地方依恋：结构方程模型框架</td>
-<td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">Frontiers in Psychology (Rejected: 1871456; 2026-07-28 15:58 Asia/Shanghai) --&gt; PLOS ONE (Submitted 2026-12-15 02:00 +08:00, ID PONE-D-26-63385)</td><td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">Editorial Manager / PLOS ONE（https://www.editorialmanager.com/pone/）；英文题名：Meaning construction and older adults' place attachment in heritage districts: a structural equation modeling framework；稿号 PONE-D-26-63385（投稿前草稿号 PONE-S-26-83216，docid 1011729）；2026-12-15 02:00:34 +08:00（Asia/Shanghai）正式提交；门户 Submissions Being Processed for Author 状态原文 Manuscript Submitted to Journal，Initial Date Submitted Dec 14 2026 1:00PM（美东渲染，同一时刻）；收稿确认邮件 Gmail messageId 1a275b6a9ae24d6c，主题 Submission Confirmation for PONE-D-26-63385 - [EMID:cb1d789d6f8b6cd1]，服务端 2026-12-14 18:00:34 UTC = 2026-12-15 02:00:34 +08:00；上传 7 文件（cover_letter.pdf=Cover Letter、manuscript_plos_submission.pdf=Manuscript 10 页无内嵌图、Fig1-5.tif=Figure）；Article Type=Research Article；Section=Social and Behavioral Sciences；Subsections=Art and Architecture/Gerontology/Urban studies；作者序 Xuejia Zhu → Quan Wen（唯一通讯，ORCID 0009-0005-3975-8104）→ Suebsiri Saelee；基金=Education Department of Henan Province（无批准号）；APC 报价 $2,477 USD 已确认但未付款（接受后开票）；证据 confirmation_submitted_20261215.png / submission_package_20261214/em_generated_PONE-D-26-63385.pdf；论文仓库提交 9f4ce63（main，local=origin=ls-remote）；登录账号 QUAN WEN / wenquan6328@gmail.com（见 Notion 密码合集）；未存储密码。</td>
-<td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">2026-12-15 02:00:34 +08:00（Asia/Shanghai）：PLOS ONE（Editorial Manager）正式提交完成，稿号 PONE-D-26-63385。提交前核对：期刊 pone（非其他刊）、标题与 Z2 一致、作者序 Zhu → Wen（唯一通讯，ORCID 0009-0005-3975-8104）→ Saelee、7 个文件（Manuscript 10 页无内嵌图 + 5 个 600dpi TIFF 图 + cover letter）、Funding=Education Department of Henan Province 无批准号、EM 生成 PDF 22 页已阅（6 元数据 + 1 cover letter + 10 正文行号 1-341 + 5 图页，References [1]-[33]）。门户状态 Manuscript Submitted to Journal；收稿确认邮件已收到（Gmail 1a275b6a9ae24d6c）。坑1：Additional Information 页需二次 Proceed 才把 section 状态由 missing 翻成 Completed；坑2：Publication Charges 页的 apcViewed 门槛必须打开 APC 报价并点 I agree to pay the publication fee（仅费用确认，未填任何付款资料）。待用户手工事项：① 在 EM 账户内正式关联/认证 ORCID 0009-0005-3975-8104（PLOS ONE 要求通讯作者有认证 ORCID，编辑部不能代填）；② APC $2,477 USD 接受后开票再付；③ technical check 结果等邮件，PLOS 节假日 2026-12-21 至 2027-01-04 处理延迟。历史：Frontiers in Psychology 稿号 1871456，2026-07-28 拒稿。论文仓库提交 9f4ce63（main，local=origin）。</td>
-<td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">&nbsp;</td>
-<td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">1</td>
 </tr>
 
 <tr bgcolor="#f2f2f2" style="background-color:#f2f2f2;">
@@ -471,6 +462,15 @@
 <td bgcolor="#ffd9ec" style="background-color:#ffd9ec; vertical-align: top;">投稿系统：Editorial Manager（Aries），https://www.editorialmanager.com/ncaa/；用户名：xuepinghan118；注册邮箱：xuepinghan118@gmail.com；系统个人信息姓名：Prof. Xueping Han，Position=Professor，Institution=Henan Vocational and Technical College，City=Zhengzhou，State=Henan，Postal=450046，Country=CHINA；ORCID：未绑定；密码：见 Notion 密码合集 → www.editorialmanager.com/ncaa；2026-12-13 由 DSH 新建注册（该刊此前无账号）。</td>
 <td bgcolor="#ffd9ec" style="background-color:#ffd9ec; vertical-align: top;">&nbsp;</td>
 <td bgcolor="#ffd9ec" style="background-color:#ffd9ec; vertical-align: top;">2</td>
+</tr>
+
+<tr bgcolor="#fff8d9" style="background-color:#fff8d9;">
+<td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top; white-space: nowrap;">&#128993;</td>
+<td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">遗产街区中老年人的意义建构与地方依恋：结构方程模型框架</td>
+<td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">Frontiers in Psychology (Rejected: 1871456; 2026-07-28 15:58 Asia/Shanghai) -&gt; PLOS ONE (Submitted 2026-12-15 02:00 +08:00, ID PONE-D-26-63385)</td><td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">Editorial Manager / PLOS ONE（https://www.editorialmanager.com/pone/）；英文题名：Meaning construction and older adults&#39; place attachment in heritage districts: a structural equation modeling framework；稿号 PONE-D-26-63385（投稿前草稿号 PONE-S-26-83216，docid 1011729）；2026-12-15 02:00:34 +08:00（Asia/Shanghai）正式提交；门户 Submissions Being Processed for Author 状态原文 Manuscript Submitted to Journal，Initial Date Submitted Dec 14 2026 1:00PM（美东渲染，同一时刻）；收稿确认邮件 Gmail messageId 1a275b6a9ae24d6c，主题 Submission Confirmation for PONE-D-26-63385 - [EMID:cb1d789d6f8b6cd1]，服务端 2026-12-14 18:00:34 UTC = 2026-12-15 02:00:34 +08:00；上传 7 文件（cover_letter.pdf=Cover Letter、manuscript_plos_submission.pdf=Manuscript 10 页无内嵌图、Fig1-5.tif=Figure）；Article Type=Research Article；Section=Social and Behavioral Sciences；Subsections=Art and Architecture/Gerontology/Urban studies；作者序 Xuejia Zhu → Quan Wen（唯一通讯，ORCID 0009-0005-3975-8104）→ Suebsiri Saelee；基金=Education Department of Henan Province（无批准号）；APC 报价 $2,477 USD 已确认但未付款（接受后开票）；证据 confirmation_submitted_20261215.png / submission_package_20261214/em_generated_PONE-D-26-63385.pdf；论文仓库提交 9f4ce63（main，local=origin=ls-remote）；登录账号 QUAN WEN / wenquan6328@gmail.com（见 Notion 密码合集）；未存储密码。</td>
+<td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">2026-12-15 02:00:34 +08:00（Asia/Shanghai）：PLOS ONE（Editorial Manager）正式提交完成，稿号 PONE-D-26-63385。提交前核对：期刊 pone（非其他刊）、标题与 Z2 一致、作者序 Zhu → Wen（唯一通讯，ORCID 0009-0005-3975-8104）→ Saelee、7 个文件（Manuscript 10 页无内嵌图 + 5 个 600dpi TIFF 图 + cover letter）、Funding=Education Department of Henan Province 无批准号、EM 生成 PDF 22 页已阅（6 元数据 + 1 cover letter + 10 正文行号 1-341 + 5 图页，References [1]-[33]）。门户状态 Manuscript Submitted to Journal；收稿确认邮件已收到（Gmail 1a275b6a9ae24d6c）。坑1：Additional Information 页需二次 Proceed 才把 section 状态由 missing 翻成 Completed；坑2：Publication Charges 页的 apcViewed 门槛必须打开 APC 报价并点 I agree to pay the publication fee（仅费用确认，未填任何付款资料）。待用户手工事项：① 在 EM 账户内正式关联/认证 ORCID 0009-0005-3975-8104（PLOS ONE 要求通讯作者有认证 ORCID，编辑部不能代填）；② APC $2,477 USD 接受后开票再付；③ technical check 结果等邮件，PLOS 节假日 2026-12-21 至 2027-01-04 处理延迟。历史：Frontiers in Psychology 稿号 1871456，2026-07-28 拒稿。论文仓库提交 9f4ce63（main，local=origin）。</td>
+<td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">&nbsp;</td>
+<td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">1</td>
 </tr>
 
 <tr bgcolor="#fff8d9" style="background-color:#fff8d9;">
