@@ -43,8 +43,8 @@
 <table width="100%">
 <tr><th>状态</th><th>数量</th></tr>
 <tr bgcolor="#f2f2f2" style="background-color:#f2f2f2;"><td>&#9898; 待投稿</td><td>36</td></tr>
-<tr bgcolor="#ffd9ec" style="background-color:#ffd9ec;"><td>&#128150; 需修订</td><td>2</td></tr>
-<tr bgcolor="#fff8d9" style="background-color:#fff8d9;"><td>&#128993; 内审中</td><td>18</td></tr>
+<tr bgcolor="#ffd9ec" style="background-color:#ffd9ec;"><td>&#128150; 需修订</td><td>1</td></tr>
+<tr bgcolor="#fff8d9" style="background-color:#fff8d9;"><td>&#128993; 内审中</td><td>19</td></tr>
 <tr bgcolor="#e8f9ee" style="background-color:#e8f9ee;"><td>&#128994; 外审中</td><td>2</td></tr>
 <tr bgcolor="#dbeafe" style="background-color:#dbeafe;"><td>&#9989; 已接受</td><td>15</td></tr>
 <tr><td><strong>合计</strong></td><td><strong>73</strong></td></tr>
@@ -415,20 +415,20 @@
 
 <tr bgcolor="#ffd9ec" style="background-color:#ffd9ec;">
 <td bgcolor="#ffd9ec" style="background-color:#ffd9ec; vertical-align: top; white-space: nowrap;">&#128150;</td>
-<td bgcolor="#ffd9ec" style="background-color:#ffd9ec; vertical-align: top;">智慧养老系统中智能情绪监测与干预的双通道注意力机制</td>
-<td bgcolor="#ffd9ec" style="background-color:#ffd9ec; vertical-align: top;">Biomedical Signal Processing and Control (Major revision requested: BSPC-D-26-02864; due 2026-12-15, extension approved 2026-11-02)</td><td bgcolor="#ffd9ec" style="background-color:#ffd9ec; vertical-align: top;">Elsevier Editorial Manager / Biomedical Signal Processing and Control；稿号 BSPC-D-26-02864；Submitted 2026-02-22。2026-08-29 22:52:32 +08:00 收到 major revision 决定，原修回截止 2026-11-02。2026-11-02 00:54 +08:00 作者经 Elsevier Researcher Support（工单 261101-013382）申请延期至 2026-12-15；2026-11-02 03:42 +08:00 收到 Researcher Support（Nitukumari Behra）回复，明确延期申请已批准，Editorial Manager 中的修回截止日已更新为 2026-12-15。用户名 QWen-449；核对时间 2026-12-07；未存储密码。</td>
-<td bgcolor="#ffd9ec" style="background-color:#ffd9ec; vertical-align: top;">&nbsp;</td>
-<td bgcolor="#ffd9ec" style="background-color:#ffd9ec; vertical-align: top;">&nbsp;</td>
-<td bgcolor="#ffd9ec" style="background-color:#ffd9ec; vertical-align: top;">0</td>
-</tr>
-
-<tr bgcolor="#ffd9ec" style="background-color:#ffd9ec;">
-<td bgcolor="#ffd9ec" style="background-color:#ffd9ec; vertical-align: top; white-space: nowrap;">&#128150;</td>
 <td bgcolor="#ffd9ec" style="background-color:#ffd9ec; vertical-align: top;">基于三维点云特征与 SHAP 可解释集成学习的老年住宅环境跌倒风险空间预测</td>
 <td bgcolor="#ffd9ec" style="background-color:#ffd9ec; vertical-align: top;">Egyptian Informatics Journal (Minor revision requested: EGIJ-D-26-00407R1; due 2026-12-23)</td><td bgcolor="#ffd9ec" style="background-color:#ffd9ec; vertical-align: top;">Editorial Manager / Egyptian Informatics Journal；稿号：EGIJ-D-26-00407R1（原稿 EGIJ-D-26-00407）；R1 修订稿确认时间：2026-05-20 14:27 Asia/Shanghai；R1 审稿决定：2026-11-23 16:19 Asia/Shanghai（USM Outlook，Editor-in-Chief Reda El-Khoribi）要求 minor revision，修回截止 2026-12-23；当前文件夹：Submissions Needing Revision；用户名：QUAN WEN；右上角显示名：WEN QUAN；投稿系统注册邮箱：wenquan@student.usm.my；ORCID：已绑定 0009-0005-3975-8104；核对时间：2026-12-07；未存储密码。</td>
 <td bgcolor="#ffd9ec" style="background-color:#ffd9ec; vertical-align: top;">&nbsp;</td>
 <td bgcolor="#ffd9ec" style="background-color:#ffd9ec; vertical-align: top;">&nbsp;</td>
 <td bgcolor="#ffd9ec" style="background-color:#ffd9ec; vertical-align: top;">0</td>
+</tr>
+
+<tr bgcolor="#fff8d9" style="background-color:#fff8d9;">
+<td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top; white-space: nowrap;">&#128993;</td>
+<td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">智慧养老系统中智能情绪监测与干预的双通道注意力机制</td>
+<td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">Biomedical Signal Processing and Control (Major revision requested: BSPC-D-26-02864; R1 revised submission received 2026-12-15, With Editor)</td><td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">Elsevier Editorial Manager / Biomedical Signal Processing and Control（https://www.editorialmanager.com/bspc/）；初投稿号 BSPC-D-26-02864（2026-02-22），R1 修订稿号 BSPC-D-26-02864R1（2026-12-15 23:09 +08:00 完成 Approve，门户状态 Revisions Being Processed / &quot;With Editor&quot;，确认页截图 evidence_approve_confirmation_20261215.png、evidence_witheditor_20261215.png 存于 paper-5 仓库 revision_R1/）。2026-08-29 22:52:32 +08:00 major revision 决定；原截止 2026-11-02，经 Elsevier Researcher Support 工单 261101-013382 延期获批至 2026-12-15。R1 上传文件：manuscript_corrected.tex+10图+elsarticle-num.bst（门户解包，unmarked source）、manuscript_marked.pdf（marked up）、response_letter.pdf、cover_letter.pdf、highlights.pdf、declaration.tex（carry-over）；EM 生成合并 PDF 67 页已下载核验（无 ??、无旧 16-head/1024/45%/p&lt;0.001 残留）。核对时间 2026-12-15；未存储密码。</td>
+<td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">投稿系统：Elsevier Editorial Manager / BSPC；用户名：QWen-449；投稿系统注册邮箱（Update My Information 页实测）：wenquan@student.usm.my；系统个人信息：Quan Wen（firstname Quan / lastname Wen），Institution=Universiti Sains Malaysia，无 Title/Degree 填写；ORCID：未绑定（Update My Information 页 orcid 字段为空、orcidAuthenticated=False，仅有 Fetch/Register 按钮）；系统作者列表：Quan Wen（corresponding）→ Yanting Wu → Mazran Ismail → Muhammad Hafeez Abdul Nasir，与 LaTeX（title_page / manuscript \author 顺序）一致，无需差异标注。注意：同一期刊下另存在 SSO 身份 QUAN WEN / wenquan6328@gmail.com 的独立 EM 账户（无修订记录），勿混淆。QWen-449 密码不在 Notion 密码合集与本地清单中，历次均由用户手动登录（EM 连错 5 次锁号，勿猜测）。核对时间 2026-12-15。</td>
+<td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">&nbsp;</td>
+<td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">0</td>
 </tr>
 
 <tr bgcolor="#fff8d9" style="background-color:#fff8d9;">

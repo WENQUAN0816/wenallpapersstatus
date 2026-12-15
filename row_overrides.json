@@ -72,11 +72,12 @@
     "loginInfo": "2026-12-14 04:08:18 +08:00（Asia/Shanghai）：SAGE Open（ScholarOne Manuscripts）正式提交完成，稿号 SO-26-17771。提交前最后一次门禁核对全部通过：期刊为 sageopen（非其他刊）、Manuscript Title 与 Z1 一致、作者顺序 Zhu, Xuejia → WEN, QUAN → Saelee, Suebsiri（Wen 为登录/投稿作者、唯一通讯）、文件清单正好 8 个且 manuscript.tex 排第一（Main Document）、Funding=Education Department of Henan Province 无批准号、服务器 10 页 proof 已阅（Anonymous×4、无署名泄漏、图1-5与32条参考文献齐全）。门户状态 Initial Checklist；收稿确认邮件已收到（Gmail 1a27105094ef9d26）。期刊信息：SAGE Open，SSCI/ESCI 综合社科 OA 刊，Double anonymized 双盲审稿，APC $2400（与官方指南一致）。待用户手工事项：① 在 ScholarOne 账户内用「Associate your existing ORCID ID」正式关联 ORCID 0009-0005-3975-8104（编辑部明确表示不能代填）；② 决定 ScholarOne 账户邮箱（wenquan6328@gmail.com）与 title page 通讯邮箱（wenquan@student.usm.my）的取舍，如需改用 USM 邮箱请在账户内修改并通知编辑部引用 SO-26-17771。2026-12-13 用户裁决署名与基金：第一作者 Xuejia Zhu，第二作者兼唯一通讯 Quan Wen（USM SHBP + 河南工贸双机构），第三作者 Suebsiri Saelee。Funding=河南省教育厅人文社会科学研究项目青年项目（黄河国家文化公园文化遗产价值重构与活化路径研究），无批准号。本稿为纯概念框架稿，未报告任何实证数据；逆向项目 E:\\NX\\1213ZX1从空间符号到社会实践NX数据 未被打开/引用/写入。历史：Buildings 2026-08-10 用户确认拒稿；2026-05-03 曾准备 Buildings 本地投稿包。论文仓库提交 1325682226c4b08ab7828acd09e142bb643066f7（main，local=origin）。"
   },
   "智慧养老系统中智能情绪监测与干预的双通道注意力机制": {
-    "statusDot": "💖",
-    "status": "需修订",
-    "journalTrack": "Biomedical Signal Processing and Control (Major revision requested: BSPC-D-26-02864; due 2026-12-15, extension approved 2026-11-02)",
-    "submissionSystemInfo": "Elsevier Editorial Manager / Biomedical Signal Processing and Control；稿号 BSPC-D-26-02864；Submitted 2026-02-22。2026-08-29 22:52:32 +08:00 收到 major revision 决定，原修回截止 2026-11-02。2026-11-02 00:54 +08:00 作者经 Elsevier Researcher Support（工单 261101-013382）申请延期至 2026-12-15；2026-11-02 03:42 +08:00 收到 Researcher Support（Nitukumari Behra）回复，明确延期申请已批准，Editorial Manager 中的修回截止日已更新为 2026-12-15。用户名 QWen-449；核对时间 2026-12-07；未存储密码。",
-    "updatedAt": "2026-11-02"
+    "statusDot": "🟡",
+    "status": "内审中",
+    "journalTrack": "Biomedical Signal Processing and Control (Major revision requested: BSPC-D-26-02864; R1 revised submission received 2026-12-15, With Editor)",
+    "submissionSystemInfo": "Elsevier Editorial Manager / Biomedical Signal Processing and Control（https://www.editorialmanager.com/bspc/）；初投稿号 BSPC-D-26-02864（2026-02-22），R1 修订稿号 BSPC-D-26-02864R1（2026-12-15 23:09 +08:00 完成 Approve，门户状态 Revisions Being Processed / \"With Editor\"，确认页截图 evidence_approve_confirmation_20261215.png、evidence_witheditor_20261215.png 存于 paper-5 仓库 revision_R1/）。2026-08-29 22:52:32 +08:00 major revision 决定；原截止 2026-11-02，经 Elsevier Researcher Support 工单 261101-013382 延期获批至 2026-12-15。R1 上传文件：manuscript_corrected.tex+10图+elsarticle-num.bst（门户解包，unmarked source）、manuscript_marked.pdf（marked up）、response_letter.pdf、cover_letter.pdf、highlights.pdf、declaration.tex（carry-over）；EM 生成合并 PDF 67 页已下载核验（无 ??、无旧 16-head/1024/45%/p<0.001 残留）。核对时间 2026-12-15；未存储密码。",
+    "updatedAt": "2026-12-15",
+    "loginInfo": "投稿系统：Elsevier Editorial Manager / BSPC；用户名：QWen-449；投稿系统注册邮箱（Update My Information 页实测）：wenquan@student.usm.my；系统个人信息：Quan Wen（firstname Quan / lastname Wen），Institution=Universiti Sains Malaysia，无 Title/Degree 填写；ORCID：未绑定（Update My Information 页 orcid 字段为空、orcidAuthenticated=False，仅有 Fetch/Register 按钮）；系统作者列表：Quan Wen（corresponding）→ Yanting Wu → Mazran Ismail → Muhammad Hafeez Abdul Nasir，与 LaTeX（title_page / manuscript \\author 顺序）一致，无需差异标注。注意：同一期刊下另存在 SSO 身份 QUAN WEN / wenquan6328@gmail.com 的独立 EM 账户（无修订记录），勿混淆。QWen-449 密码不在 Notion 密码合集与本地清单中，历次均由用户手动登录（EM 连错 5 次锁号，勿猜测）。核对时间 2026-12-15。"
   },
   "中国老龄化背景下农村学校改造养老设施的公平导向服务就绪框架": {
     "statusDot": "⚪",
