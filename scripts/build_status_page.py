@@ -792,6 +792,16 @@ def render(rows):
         f'<article class="stat-card" style="--accent:#f97316"><span class="dot">📉</span><div><strong>{_yuan(apc_net) or "—"}</strong><span>扣除补助后净付出</span></div></article>',
     ]) if (apc_paid or apc_claim) else ""
     apc_note = apc_extras_note()
+    hidden_reasons = (parse_visibility_overrides().get("hideReasons") or {})
+    removed_note = ""
+    if hidden_reasons:
+        items = "；".join(
+            f'{html.escape(title)}（{html.escape(reason)}）' for title, reason in hidden_reasons.items()
+        )
+        removed_note = (
+            '<p class="removed-note">已从本面板移除（不计入统计、不显示在总表）：'
+            f'{items}</p>'
+        )
     return f"""<!doctype html>
 <html lang="zh-CN">
 <head>
@@ -826,6 +836,7 @@ def render(rows):
     .legend-panel td:last-child {{ text-align:right; font-size:20px; font-weight:800; }}
     .risk-note {{ margin:0 0 18px; padding:10px 12px; border:1px solid #ef4444; border-radius:6px; background:#fff1f2; color:#991b1b; font-size:13px; font-weight:700; }}
     .apc-note {{ margin:-8px 0 16px; color:var(--muted); font-size:12px; }}
+    .removed-note {{ margin:0 0 14px; padding:10px 12px; border:1px solid #cbd5e1; border-radius:6px; background:#f1f5f9; color:#334155; font-size:13px; font-weight:700; }}
     .controls {{ display:flex; flex-wrap:wrap; gap:10px; align-items:center; margin:0 0 12px; }}
     .controls button {{ border:1px solid var(--line); background:#fff; color:var(--text); border-radius:6px; padding:8px 10px; cursor:pointer; font-weight:700; }}
     .controls button.active {{ border-color:#2563eb; color:#1d4ed8; background:#eff6ff; }}
@@ -880,6 +891,7 @@ def render(rows):
       {apc_cards}
     </section>
     <p class="apc-note">{apc_note}</p>
+    {removed_note}
     <section class="dashboard">
       <div class="panel chart-panel"><img src="status_bar_chart.svg" alt="论文状态统计饼图"></div>
       <aside class="panel legend-panel"><h2>颜色图例</h2><table><tbody>{legend_rows}</tbody></table></aside>

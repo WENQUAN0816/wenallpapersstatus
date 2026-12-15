@@ -26,6 +26,8 @@
 
 > **质量风险标识：** `⚠ 低质量高风险` 使用独立红色标识，表示编辑决定或版本审计显示存在严重原创性或文本重叠风险；该标识不计入投稿状态统计。
 > **学术不端标识：** 整行红色 + `🚫 IEEE Access 判定剽窃` 表示该稿被 IEEE Access 认定 Level Two plagiarism（学术不端/抄袭，最终决定 2026-11-06，稿号 Access-2026-21292）；该行固定标红，不随投稿状态颜色变化，也不计入投稿状态统计。
+> **已移出面板：** 《相变材料赋能的多层粮仓自适应多温区控制：实验与数值结合研究》（英文题名 Adaptive Multi-Zone Temperature Control for Multi-Story Grain Warehouses Enabled by Phase-Change Materials: A Combined Experimental and Numerical Study）已于 2026-12-15 由用户确认移交刘瑞丽（Ruili Liu）独著，故从本面板总表与状态统计中删除，不再由本面板跟踪投稿；历史轨迹（Applied Energy APEN-D-26-04841 拒稿 → Applied Thermal Engineering ATE-D-26-03583 拒稿 → Physics of Fluids POF26-AR-07216，2026-05-12 01:36 Asia/Shanghai 以超出期刊范围为由拒稿）仅保留在 paper-33 仓库与 situation_overrides.json 归档中。
+
 
 
 
@@ -38,12 +40,12 @@
 <td valign="top" width="34%">
 <table width="100%">
 <tr><th>状态</th><th>数量</th></tr>
-<tr bgcolor="#f2f2f2" style="background-color:#f2f2f2;"><td>&#9898; 待投稿</td><td>38</td></tr>
+<tr bgcolor="#f2f2f2" style="background-color:#f2f2f2;"><td>&#9898; 待投稿</td><td>37</td></tr>
 <tr bgcolor="#ffd9ec" style="background-color:#ffd9ec;"><td>&#128150; 需修订</td><td>2</td></tr>
 <tr bgcolor="#fff8d9" style="background-color:#fff8d9;"><td>&#128993; 内审中</td><td>18</td></tr>
 <tr bgcolor="#e8f9ee" style="background-color:#e8f9ee;"><td>&#128994; 外审中</td><td>2</td></tr>
 <tr bgcolor="#dbeafe" style="background-color:#dbeafe;"><td>&#9989; 已接受</td><td>15</td></tr>
-<tr><td><strong>合计</strong></td><td><strong>75</strong></td></tr>
+<tr><td><strong>合计</strong></td><td><strong>74</strong></td></tr>
 </table>
 </td>
 <td valign="top" width="66%">
@@ -386,16 +388,6 @@
 <td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">&nbsp;</td>
 <td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">&nbsp;</td>
 <td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">1</td>
-</tr>
-
-<tr bgcolor="#f2f2f2" style="background-color:#f2f2f2;">
-<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top; white-space: nowrap;">&#9898;</td>
-<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">相变材料赋能的多层粮仓自适应多温区控制：实验与数值结合研究</td>
-<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">Applied Energy (Rejected: APEN-D-26-04841) → Applied Thermal Engineering (Rejected: ATE-D-26-03583) → Physics of Fluids (Rejected: POF26-AR-07216; 2026-05-12 01:36 +08:00)</td>
-<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">AIP Publishing PeerX / Physics of Fluids；https://pof.peerx-press.org/cgi-bin/main.plex；用户名 wenquan@hngm.edu.cn；稿号 POF26-AR-07216（ms_id 2118694）；2026-05-06 02:27（EDT）提交；决定信 2026-05-11 13:36 EDT = 2026-05-12 01:36 Asia/Shanghai，Current Stage “Decision Sent to Author”；核对时间 2026-11-15；来源 Author Tasks → Post Decision Manuscripts → Check Status。门户时间均按美东时区显示。未存储密码。</td>
-<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">&nbsp;</td>
-<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">&nbsp;</td>
-<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">3</td>
 </tr>
 
 <tr bgcolor="#f2f2f2" style="background-color:#f2f2f2;">
