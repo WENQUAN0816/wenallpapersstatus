@@ -628,38 +628,6 @@
     "statusDot": "⚪",
     "status": "待投稿",
     "statusOrder": 0,
-    "title": "基于多模态特征学习的依赖感知三维场景图生成：用于自动化居家适老环境评估",
-    "journalTrack": "Automation in Construction (Rejected: manuscript ID unavailable; portal Completed - Reject 2026-03-18) → Image and Vision Computing (Sent back to author: manuscript ID unavailable; portal 2026-03-22) → IEEE Access (Rejected: Access-2026-21292; 2026-11-06 IEEE final finding = Level Two plagiarism, barred from all further submission) → Applied Sciences (Declined: applsci-4392887) → Signal, Image and Video Processing (Rejected: 60472379-226c-46de-a7e7-3be3cdb878a4; user confirmation 2026-08-10)",
-    "submissionSystemInfo": "🚫 IEEE Access 判定剽窃（Access-2026-21292，2026-11-06 最终决定）。IEEE Author Portal / Research Exchange（Atypon ReX）；稿号 Access-2026-21292；2026-05-13 IEEE Access 主编 Prof. Mehrdad Saif 学术不端投诉函：指本稿复用 Ke, Shengnan 等 “Dependency-aware indoor 3D scene graph prediction via multimodal feature learning”, Automation in Construction 183 (2026) 106817 的文本达 41%，依 PSPB Operations Manual 8.2.4 立案，同时拒稿（Gmail messageId 19e22f402532c17b）；作者 2026-05-13 回函承认文本重合与引用不足（19e23409cd8979b2），IEEE 出版编辑 2026-05-14 回函称将复核（19e29188dd5aeb40）。2026-11-06 IEEE 最终认定 Level Two plagiarism（二级抄袭）：四年内禁止在 IEEE 出版物发表、八年内禁止担任 IEEE 编辑职务、三十日内向主编与原文作者书面道歉，期限内完成作者教育课程可缩短发表禁令；本稿从未发表，Xplore 无违规声明页。另一投稿：Springer Nature SNAPP / Signal, Image and Video Processing，Submission ID 60472379-226c-46de-a7e7-3be3cdb878a4，RSID rs-10071502；2026-06-18 01:05 Asia/Shanghai 收到 receipt（Gmail Spam），01:10 收到 Research Square tracking，当时为 Technical Check；2026-08-10 用户确认已拒。投稿系统账号 chao Peng / hngmpengchao@gmail.com；上传包 paper21_sivp_source_20260617.zip，SHA256 0DFDEDD238F5EF781D7FC044A393E2C50311F40B660AAC71587F6CA4F7464AB5；未存储密码、cookie 或浏览器会话。",
-    "loginInfo": "",
-    "codexCode": "",
-    "rejectionIndex": 5,
-    "bg": "#dc2626",
-    "updatedAt": "2026-11-15",
-    "currentJournal": "",
-    "similarity": "10.6%",
-    "qualityRisk": "IEEE Access 判定剽窃",
-    "casXr": "",
-    "cas": "",
-    "xr": "",
-    "jcr": "",
-    "impactFactor": "",
-    "indexType": "",
-    "recommendedJournals": "Applied Sciences；Pattern Recognition；Image and Vision Computing；IEEE Access",
-    "authors": "Quan Wen；Mazran Ismail；Muhammad Hafeez Abdul Nasir（投稿账号：Peng Chao / hngmpengchao@gmail.com；账号与稿件作者不一致）",
-    "correspondingAuthors": [
-      "Quan Wen",
-      "Mazran Ismail"
-    ],
-    "situation": "待投稿；【IEEE Access 已判定学术不端（剽窃），该稿禁止再投任何期刊】英文题名 “Dependency-Aware 3D Scene Graph Generation for Automated Age-Friendly Home Environment Assessment via Multimodal Feature Learning”。2026-05-13 IEEE Access 主编 Prof. Mehrdad Saif 来函（Gmail messageId 19e22f402532c17b）：指本稿复用 Ke, Shengnan 等 “Dependency-aware indoor 3D scene graph prediction via multimodal feature learning”, Automation in Construction 183 (2026) 106817 的文本达 41%，依 PSPB Operations Manual 8.2.4 启动学术不端调查，同时拒稿。作者 2026-05-13 回函承认 Introduction / Related Work / Method 存在实质性文本重合、引用不足（messageId 19e23409cd8979b2）；IEEE 出版编辑 2026-05-14 回函称将复核（messageId 19e29188dd5aeb40）。2026-11-06 IEEE 作出最终认定：Level Two plagiarism（二级抄袭），来源同上 Ke et al. 2026；处理为四年内禁止在 IEEE 出版物发表、八年内禁止担任 IEEE 编辑职务、三十日内向主编与原文作者书面道歉，期限内完成作者教育课程可缩短发表禁令。本稿投稿阶段即被拒、从未发表，Xplore 上无违规声明页；认定仅针对本稿，不影响其他论文。作者 2026-11-07 08:52:32 +08:00 已向通讯作者群发说明（messageId 1a1b37e2bba9d5d8；发给 hafeznasir@usm.my 的一封被 USM 服务器退信）。此前轨迹：Automation in Construction 2026-03-18 Completed - Reject、Image and Vision Computing 2026-03-22 Sent Back to Author（门户快照未给稿号）、Applied Sciences applsci-4392887 Declined、Signal, Image and Video Processing 60472379-226c-46de-a7e7-3be3cdb878a4 已拒（2026-08-10 用户确认）。现状：永久停投，仪表盘该行整行标红。原记录：待投稿。英文题名为 “Dependency-Aware 3D Scene Graph Generation for Automated Age-Friendly Home Environment Assessment via Multimodal Feature Learning”。用户提供的 Elsevier Author Dashboard 快照显示同题稿在 Automation in Construction 于 2026-03-18 为 Completed - Reject，在 Image and Vision Computing 于 2026-03-22 为 Sent Back to Author，快照未给出这两站稿号。后续 IEEE Access 稿号 Access-2026-21292 已拒稿，Applied Sciences 稿号 applsci-4392887 已 Declined。2026-06-18 01:05 Asia/Shanghai 收到 Signal, Image and Video Processing / Springer Nature receipt（Submission ID 60472379-226c-46de-a7e7-3be3cdb878a4，Gmail Spam），01:10 收到 Research Square tracking（RSID rs-10071502），当时进入 Technical Check。2026-08-10 用户明确确认该稿已被拒绝；正式 SIVP 决定邮件时间和拒稿原因未提供。论文仓库在 2026-06-18 后没有更晚有效提交记录，当前回到待投稿。投稿系统账号为 chao Peng / hngmpengchao@gmail.com，账号与稿件作者 Quan Wen、Mazran Ismail、Muhammad Hafeez Abdul Nasir 不一致。论文仓库状态提交 be3d25c620af9f6104548706b8b99727dda72c1d。",
-    "plagiarism": true,
-    "impactSort": -1,
-    "apc": ""
-  },
-  {
-    "statusDot": "⚪",
-    "status": "待投稿",
-    "statusOrder": 0,
     "title": "使用基于深度学习的情绪分析评估并优化老年照护政策实施：一项多源研究",
     "journalTrack": "Computers in Human Behavior (Rejected: CHB-D-26-01370; 2026-02-28) → Health Research Policy and Systems (Rejected / removed from system: bc00141f-041e-406b-9d38-f40639bccb68; 2026-04-14) → Social Science & Medicine (Rejected: SSM-D-26-04252; local preview ID SSM-S-26-05321; 2026-05-07)",
     "submissionSystemInfo": "Elsevier Editorial Manager / Social Science & Medicine；正式邮件稿号 SSM-D-26-04252；本地 Editorial Manager 预览文件使用 SSM-S-26-05321。2026-05-07 编辑直接拒稿并建议由 Elsevier Article Transfer Service 考虑 Health Policy and Technology；该建议未形成有效新投稿。2026-08-10 用户再次确认拒稿；论文仓库状态提交 7b7397360a583401e94b2a18acd70a4d595c2604；未存储密码、cookie 或浏览器会话。",
@@ -1338,7 +1306,7 @@
     "cas": "",
     "xr": "",
     "jcr": "Q1",
-    "impactFactor": "2.4",
+    "impactFactor": "2.0",
     "indexType": "SSCI",
     "recommendedJournals": "",
     "authors": "Xuejia Zhu；Quan Wen（唯一通讯作者）；Suebsiri Saelee",
@@ -1347,7 +1315,7 @@
     ],
     "situation": "Submitted to Journal（内审中）— SAGE Open（ScholarOne Manuscripts）— 稿号 SO-26-17771 — 2026-12-14 04:08:18 +08:00（Asia/Shanghai）— repo commit 1325682。提交事实：2026-12-14 04:08:18 +08:00 在 ScholarOne Step 6 点击最终 Submit 并确认，门户确认页原文「Thank you for your submission / Submitted to: Sage Open / Manuscript ID: SO-26-17771 / Authors: Zhu, Xuejia; WEN, QUAN; Saelee, Suebsiri」，Date Submitted 显示 13-Dec-2026（门户美东日期，与 04:08 +08:00 同一时刻）；Author Dashboard → Submitted Manuscripts 状态原文 Initial Checklist（ADM: Editorial Office, SAGE Open）。邮件证据：Gmail messageId 1a27105094ef9d26（threadId 同），发件人 Sage Open <onbehalfof@manuscriptcentral.com>，主题「Sage Open  SO-26-17771」，服务端时间 Sun, 13 Dec 2026 20:08:04 +0000 = 2026-12-14 04:08:04 +08:00，收件人 zhuxuejia652@gmail.com / wenquan6328@gmail.com / S0648792945@gmail.com，正文「Your manuscript entitled \"From Spatial Symbols to Social Practice…\" has been successfully submitted online and is presently being given full consideration for publication in Sage Open.」+「Your manuscript ID is SO-26-17771.」提交前门禁核对：期刊=sageopen、题名与 Z1 一致、作者顺序 Zhu→WEN→Saelee（Wen 唯一通讯）、8 文件且 Main Document 排第一、Funding=Education Department of Henan Province（无批准号）、服务器 10 页 proof 已阅（Anonymous×4、无泄漏、图1-5与32条参考文献齐全）。确认页截图：论文仓库 confirmation_submitted_20261214.png（full page，2026-12-14 04:08:18 +08:00 抓取），另有 confirmation_page_20261214.json、dashboard_submitted_status_20261214.png、pre_submit_step6_20261214.png。期刊信息：SAGE Open，SSCI/ESCI 综合社科 OA 刊，Double anonymized 双盲审稿，APC $2400（与官方指南一致）。待用户手工事项：① 在 ScholarOne 账户内正式关联 ORCID 0009-0005-3975-8104（门户邮件明确要求作者本人操作，编辑部不能代填）；② 决定账户邮箱 wenquan6328@gmail.com 与 title page 通讯邮箱 wenquan@student.usm.my 的取舍。历史：Buildings 2026-08-10 用户确认拒稿；2026-05-03 曾准备 Buildings 本地投稿包。本稿为纯概念框架稿，未报告任何实证数据；逆向项目 E:\\NX\\1213ZX1从空间符号到社会实践NX数据 未被打开/引用/写入。论文仓库提交 1325682226c4b08ab7828acd09e142bb643066f7（main，local=origin=ls-remote）。",
     "plagiarism": false,
-    "impactSort": 2.4,
+    "impactSort": 2.0,
     "apc": "官网价 USD 2,400 ≈ ¥16,013（无付款记录）"
   },
   {
@@ -2058,7 +2026,7 @@
     "cas": "",
     "xr": "",
     "jcr": "Q1",
-    "impactFactor": "4.5",
+    "impactFactor": "3.8",
     "indexType": "SCIE&SSCI",
     "recommendedJournals": "",
     "authors": "Quan Wen；Mazran Ismail；Muhammad Hafeez Abdul Nasir；Yanting Wu",
@@ -2069,7 +2037,7 @@
     ],
     "situation": "已接受。英文题名为 “An Older HIV-Infected Individual-Centric Framework for Age-Friendly Living Environment Assessment in China: Integrating Topic Modeling, Delphi Consensus, and Hierarchical Needs Analysis”。Submission ID c4ee9984-966a-4c9f-a548-2341676a77aa。2026-08-04 02:00 Asia/Shanghai，腾讯企业邮箱正式接受邮件写明 manuscript has been accepted for publication in BMC Geriatrics；Gmail Spam 有同一接受决定。2026-08-06 Gmail 收到 proofs，并有签署 publishing agreement 的邮件；DOI 为 10.1186/s12877-026-08090-6。论文仓库已同步接受状态，commit 15d95c34785ed70bc4a0144e93fc0bd1a6ab794d。",
     "plagiarism": false,
-    "impactSort": 4.5,
+    "impactSort": 3.8,
     "apc": "原价 EUR 2,340.90 ≈ ¥17,261｜自付 是 ¥17,261｜USM 补助 已申请 RM 8,000（¥13,058）"
   },
   {
@@ -2153,7 +2121,7 @@
     "cas": "",
     "xr": "",
     "jcr": "Q1",
-    "impactFactor": "4.1",
+    "impactFactor": "3.4",
     "indexType": "SCIE&SSCI",
     "recommendedJournals": "",
     "authors": "Quan Wen；Yanting Wu；Frontiers portal 名单如前；最终 LaTeX 不一致：Quan Wen、Dr. Mazran Ismail、Dr. Muhammad Hafeez Abdul Nasir、Yanting Wu，前三位为通讯作者，portal 作者同步请求待处理",
@@ -2162,7 +2130,7 @@
     ],
     "situation": "已接受。Frontiers in Public Health / Aging and Public Health 稿号 1873646，最终英文题名为 “Literature-derived criteria and expert-perceived influence structure for age-friendly living environments among older adults living with HIV in China: a text-mining, fuzzy Delphi, and fuzzy DEMATEL study”。2026-05-06 正式投稿；2026-07-10 06:31 Review Forum 显示 Version 2 提交成功。Version 2 删除因果表述和不受支持的 affiliation-based regional EWM，替换不受支持引用，补充完整 43 项 FDM 表与敏感性分析，并按标准零对角线重算 FDEMATEL。2026-07-16 15:09:11 Asia/Shanghai 收到正式录用邮件 “Fantastic news: your article has been accepted”（Gmail messageId 19f69c222aea8e1c），确认稿件已接受并进入 production；同日收到 Frontiers invoice，2026-07-18 已发送 authorship change form 签名请求。Frontiers portal 当前作者为 Quan Wen（corresponding）、Yanting Wu（non-corresponding）；最终 LaTeX 作者为 Quan Wen、Dr. Mazran Ismail、Dr. Muhammad Hafeez Abdul Nasir、Yanting Wu，前三位为通讯作者，portal 同步仍待处理。最终修订记录在论文仓库 commit 1acc520，录用状态记录在 commit 3dfda39。",
     "plagiarism": false,
-    "impactSort": 4.1,
+    "impactSort": 3.4,
     "apc": "原价 CHF 2,047.50 ≈ ¥16,294｜自付 否（他人付款）｜未申请补助"
   },
   {
@@ -2249,7 +2217,7 @@
     "cas": "",
     "xr": "",
     "jcr": "Q1",
-    "impactFactor": "4.5",
+    "impactFactor": "3.8",
     "indexType": "SCIE&SSCI",
     "recommendedJournals": "",
     "authors": "Quan Wen；Dr. Mazran Ismail；Dr. Muhammad Hafeez Abdul Nasir",
@@ -2260,7 +2228,7 @@
     ],
     "situation": "",
     "plagiarism": false,
-    "impactSort": 4.5,
+    "impactSort": 3.8,
     "apc": "原价 EUR 2,259.90 ≈ ¥16,664｜自付 是 ¥16,664｜USM 补助 已申请 RM 8,000（¥13,058）"
   },
   {
@@ -2282,7 +2250,7 @@
     "cas": "",
     "xr": "",
     "jcr": "Q1",
-    "impactFactor": "2.4",
+    "impactFactor": "2.0",
     "indexType": "SSCI",
     "recommendedJournals": "",
     "authors": "Wenjing Xu；Dr. Mazran Ismail；Syafizal Shahruddin；Wen Quan；Yingrui Li",
@@ -2291,7 +2259,7 @@
     ],
     "situation": "",
     "plagiarism": false,
-    "impactSort": 2.4,
+    "impactSort": 2.0,
     "apc": "官网价 USD 2,400 ≈ ¥16,013（无付款记录）"
   },
   {

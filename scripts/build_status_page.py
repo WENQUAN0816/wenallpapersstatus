@@ -897,7 +897,7 @@ def render(rows):
       <aside class="panel legend-panel"><h2>颜色图例</h2><table><tbody>{legend_rows}</tbody></table></aside>
     </section>
     <p class="risk-note"><span class="quality-risk-high">⚠ 低质量高风险</span> 表示编辑决定或版本审计显示存在严重原创性或文本重叠风险。</p>
-    <p class="plagiarism-banner">🚫 整行红色 + 「IEEE Access 判定剽窃」：该稿已被 IEEE Access 认定 Level Two plagiarism（学术不端/抄袭，2026-11-06 最终决定），禁止再投任何期刊。</p>
+    <p class="plagiarism-banner">🚫 「IEEE Access 判定剽窃」：整行红色 + 该标识表示稿件已被 IEEE Access 认定 Level Two plagiarism（学术不端/抄袭，2026-11-06 最终决定），禁止再投任何期刊。相关稿件（《基于多模态特征学习的依赖感知三维场景图生成：用于自动化居家适老环境评估》，Access-2026-21292）已于 2026-12-15 按要求从总表删除，认定记录见 quality_risk_overrides.json 与 paper-21 仓库。</p>
     <section class="panel table-panel">
       <h2>全部论文状态总表</h2>
       <div class="controls">

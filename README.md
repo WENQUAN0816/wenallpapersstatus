@@ -25,8 +25,10 @@
 </table>
 
 > **质量风险标识：** `⚠ 低质量高风险` 使用独立红色标识，表示编辑决定或版本审计显示存在严重原创性或文本重叠风险；该标识不计入投稿状态统计。
-> **学术不端标识：** 整行红色 + `🚫 IEEE Access 判定剽窃` 表示该稿被 IEEE Access 认定 Level Two plagiarism（学术不端/抄袭，最终决定 2026-11-06，稿号 Access-2026-21292）；该行固定标红，不随投稿状态颜色变化，也不计入投稿状态统计。
+> **学术不端标识：** 整行红色 + `🚫 IEEE Access 判定剽窃` 表示稿件被 IEEE Access 认定 Level Two plagiarism（学术不端/抄袭，最终决定 2026-11-06，稿号 Access-2026-21292）；该行固定标红，不随投稿状态颜色变化，也不计入投稿状态统计。该稿（《基于多模态特征学习的依赖感知三维场景图生成：用于自动化居家适老环境评估》）已于 2026-12-15 按要求从总表删除，认定记录见 quality_risk_overrides.json 与 paper-21 仓库。
 > **已移出面板：** 《相变材料赋能的多层粮仓自适应多温区控制：实验与数值结合研究》（英文题名 Adaptive Multi-Zone Temperature Control for Multi-Story Grain Warehouses Enabled by Phase-Change Materials: A Combined Experimental and Numerical Study）已于 2026-12-15 由用户确认移交刘瑞丽（Ruili Liu）独著，故从本面板总表与状态统计中删除，不再由本面板跟踪投稿；历史轨迹（Applied Energy APEN-D-26-04841 拒稿 → Applied Thermal Engineering ATE-D-26-03583 拒稿 → Physics of Fluids POF26-AR-07216，2026-05-12 01:36 Asia/Shanghai 以超出期刊范围为由拒稿）仅保留在 paper-33 仓库与 situation_overrides.json 归档中。
+> **已移出面板：** 《基于多模态特征学习的依赖感知三维场景图生成：用于自动化居家适老环境评估》（英文题名 Dependency-Aware 3D Scene Graph Generation for Automated Age-Friendly Home Environment Assessment via Multimodal Feature Learning）已于 2026-12-15 按用户要求从本面板删除，不再计入状态统计与总表展示；该稿的 IEEE Access Level Two plagiarism 认定（Access-2026-21292，2026-11-06 最终决定，禁止再投任何期刊）与完整投稿轨迹（Automation in Construction → Image and Vision Computing → IEEE Access → Applied Sciences → Signal, Image and Video Processing）仅保留在 paper-21 仓库及 quality_risk_overrides.json / situation_overrides.json 归档中。
+
 
 
 
@@ -40,12 +42,12 @@
 <td valign="top" width="34%">
 <table width="100%">
 <tr><th>状态</th><th>数量</th></tr>
-<tr bgcolor="#f2f2f2" style="background-color:#f2f2f2;"><td>&#9898; 待投稿</td><td>37</td></tr>
+<tr bgcolor="#f2f2f2" style="background-color:#f2f2f2;"><td>&#9898; 待投稿</td><td>36</td></tr>
 <tr bgcolor="#ffd9ec" style="background-color:#ffd9ec;"><td>&#128150; 需修订</td><td>2</td></tr>
 <tr bgcolor="#fff8d9" style="background-color:#fff8d9;"><td>&#128993; 内审中</td><td>18</td></tr>
 <tr bgcolor="#e8f9ee" style="background-color:#e8f9ee;"><td>&#128994; 外审中</td><td>2</td></tr>
 <tr bgcolor="#dbeafe" style="background-color:#dbeafe;"><td>&#9989; 已接受</td><td>15</td></tr>
-<tr><td><strong>合计</strong></td><td><strong>74</strong></td></tr>
+<tr><td><strong>合计</strong></td><td><strong>73</strong></td></tr>
 </table>
 </td>
 <td valign="top" width="66%">
@@ -257,15 +259,6 @@
 <td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">&nbsp;</td>
 <td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">&nbsp;</td>
 <td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">2</td>
-</tr>
-
-<tr bgcolor="#dc2626" style="background-color:#dc2626;">
-<td bgcolor="#dc2626" style="background-color:#dc2626; vertical-align: top; white-space: nowrap;">&#9898;</td>
-<td bgcolor="#dc2626" style="background-color:#dc2626; vertical-align: top;">基于多模态特征学习的依赖感知三维场景图生成：用于自动化居家适老环境评估</td>
-<td bgcolor="#dc2626" style="background-color:#dc2626; vertical-align: top;">Automation in Construction (Rejected: manuscript ID unavailable; portal Completed - Reject 2026-03-18) → Image and Vision Computing (Sent back to author: manuscript ID unavailable; portal 2026-03-22) → IEEE Access (Rejected: Access-2026-21292; 2026-11-06 IEEE final finding = Level Two plagiarism, barred from all further submission) → Applied Sciences (Declined: applsci-4392887) → Signal, Image and Video Processing (Rejected: 60472379-226c-46de-a7e7-3be3cdb878a4; user confirmation 2026-08-10)</td><td bgcolor="#dc2626" style="background-color:#dc2626; vertical-align: top;">&#128683; IEEE Access 判定剽窃（Access-2026-21292，2026-11-06 最终决定）。IEEE Author Portal / Research Exchange（Atypon ReX）；稿号 Access-2026-21292；2026-05-13 主编 Mehrdad Saif 学术不端投诉函（Ke et al., Automation in Construction 183 (2026) 106817，41% 文本）；2026-11-06 IEEE 最终认定 Level Two plagiarism：四年禁止在 IEEE 发表、八年禁止 IEEE 编辑职务、三十日内书面道歉；本稿从未发表，无 Xplore 违规声明页。另一投稿：Springer Nature SNAPP / Signal, Image and Video Processing，Submission ID 60472379-226c-46de-a7e7-3be3cdb878a4，RSID rs-10071502；2026-06-18 01:05 Asia/Shanghai 收到 receipt（Gmail Spam），01:10 收到 Research Square tracking，当时为 Technical Check；2026-08-10 用户确认已拒。投稿系统账号 chao Peng / hngmpengchao@gmail.com；上传包 paper21_sivp_source_20260617.zip，SHA256 0DFDEDD238F5EF781D7FC044A393E2C50311F40B660AAC71587F6CA4F7464AB5；未存储密码、cookie 或浏览器会话。</td>
-<td bgcolor="#dc2626" style="background-color:#dc2626; vertical-align: top;">&nbsp;</td>
-<td bgcolor="#dc2626" style="background-color:#dc2626; vertical-align: top;">&nbsp;</td>
-<td bgcolor="#dc2626" style="background-color:#dc2626; vertical-align: top;">5</td>
 </tr>
 
 <tr bgcolor="#f2f2f2" style="background-color:#f2f2f2;">
