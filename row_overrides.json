@@ -236,17 +236,17 @@
     "updatedAt": "2026-08-15"
   },
   "灵活半监督元学习少样本居家安全评估网络": {
-    "statusDot": "💖",
-    "status": "需修订",
-    "journalTrack": "Sensors (Rejected: sensors-4282374) → IEEE Access (Rejected: Access-2026-26733; user confirmation 2026-08-10) → Neural Computing and Applications (Submitted: NCAA-S-26-10093; 2026-12-14; Sent Back: NCAA-D-26-08061; 2026-12-14)",
-    "submissionSystemInfo": "【投稿系统账号】用户名：xuepinghan118；注册邮箱（投稿系统个人信息）：xuepinghan118@gmail.com；ORCID：未绑定；系统作者：Xueping Han；与 LaTeX 作者：一致。Editorial Manager（https://www.editorialmanager.com/ncaa/）；期刊：Neural Computing and Applications（Springer）；稿号：NCAA-D-26-08061（系统内部 docId 90589）；Article type：Original Article；评审模式：双盲（double-blind）；投稿系统用户名：xuepinghan118；注册邮箱：xuepinghan118@gmail.com；ORCID：未绑定（选择 Proceed without ORCID）；投稿系统作者（与 LaTeX 一致）：Xueping Han（单作者、通讯作者），Henan Vocational and Technical College, Zhengzhou 450046, Henan, CHINA；账号注册时间：2026-12-13 16:18 UTC（欢迎邮件 messageId 1a27032ebcd8a12e）；作者批准 PDF：2026-12-14 01:39 Asia/Shanghai；**2026-12-14 02:27 UTC 编辑部退回（Sent Back）**，邮件 messageId 1a2726084aa70814，主题 \"NCAA-D-26-08061 - Manuscript Sent Back\"，退稿理由两点：① title page 未按投稿步骤标注通讯作者（*/✉）；② 通讯作者必须使用机构邮箱投稿，需在 \"Update My Information\" 中把个人信息邮箱改为机构邮箱并删除个人邮箱，同时在稿件中也改为机构邮箱——编辑部明确不处理用个人邮箱投稿的稿件；基金：无（FundingInfoNotAvailable 已勾选）；投稿版本：manuscript_nca.tex / .pdf（sn-jnl 模板），仓库 commit 3085b7f；论文仓库：https://github.com/WENQUAN0816/paper-50-Semi-Supervised-Meta-Learning-Few-Shot-Home-Safety-Assessment；密码见 Notion 密码合集 → www.editorialmanager.com/ncaa。",
-    "updatedAt": "2026-12-14",
+    "statusDot": "🟡",
+    "status": "内审中",
+    "journalTrack": "Sensors (Rejected: sensors-4282374) → IEEE Access (Rejected: Access-2026-26733; user confirmation 2026-08-10) → Neural Computing and Applications (Submitted: NCAA-S-26-10093; 2026-12-14; Sent Back: NCAA-D-26-08061; 2026-12-14; Withdrawn: 2026-12-15) → Information (Submitted: information-4813087; 2026-12-15)",
+    "submissionSystemInfo": "【投稿系统账号】用户名：xuepinghan118@gmail.com（SuSy 无独立用户名，以邮箱登录）；注册邮箱（投稿系统个人信息）：xuepinghan118@gmail.com；ORCID：未绑定；系统作者：Xueping Han；与 LaTeX 作者：一致。",
+    "updatedAt": "2026-12-15",
     "authors": "Han Xueping",
     "correspondingAuthors": [
       "Han Xueping"
     ],
     "recommendedJournals": "Neural Computing and Applications；Journal of Ambient Intelligence and Humanized Computing；International Journal of Cognitive Computing in Engineering",
-    "currentJournal": "Neural Computing and Applications",
+    "currentJournal": "Information",
     "indexType": "EI",
     "loginInfo": "投稿系统：Editorial Manager（Aries），https://www.editorialmanager.com/ncaa/；用户名：xuepinghan118；注册邮箱：xuepinghan118@gmail.com；系统个人信息姓名：Prof. Xueping Han，Position=Professor，Institution=Henan Vocational and Technical College，City=Zhengzhou，State=Henan，Postal=450046，Country=CHINA；ORCID：未绑定；密码：见 Notion 密码合集 → www.editorialmanager.com/ncaa；2026-12-13 由 DSH 新建注册（该刊此前无账号）。"
   },
@@ -531,12 +531,12 @@
   "用于自动代码审查评论生成的上下文与结构特征融合混合 Transformer-MLP 模型": {
     "loginInfo": "用户名：xuepinghan118@gmail.com（SuSy 无独立用户名，以邮箱登录）；注册邮箱：xuepinghan118@gmail.com；ORCID：未绑定；系统个人信息作者：Xueping Han。投稿系统：MDPI SuSy（https://susy.mdpi.com/）；投稿系统用户名/登录标识：xuepinghan118@gmail.com（SuSy 无独立用户名，以邮箱登录，页面右上角显示同一邮箱）；投稿系统注册邮箱（Primary Email）：xuepinghan118@gmail.com；投稿系统个人信息：Xueping Han，Title=Prof.，Affiliation=Henan Vocational and Technical College，Country=China，Time Zone=UTC+08:00；ORCID：未绑定（Profile 页 ORCID 栏显示 “Create or connect your ORCID iD”，五篇投稿作者记录 ORCID 字段均为空）；稿件作者：Xueping Han（单作者、通讯作者，xuepinghan118@gmail.com）；作者一致性：投稿系统账号 / 系统个人信息 / 稿件作者为同一人同一邮箱，无不一致；密码：见 Notion 密码合集 → MDPI，未在本仓库存储。",
     "codexCode": "01a01717-398a-70c3-b411-f1736601a234",
-    "statusDot": "⚪",
-    "status": "待投稿",
-    "journalTrack": "Software: Practice and Experience (Rejected: 3978540; 2026-09-15) → Algorithms (Declined: algorithms-4806350; 2026-12-14)",
-    "submissionSystemInfo": "【投稿系统账号】用户名：xuepinghan118@gmail.com（SuSy 无独立用户名，以邮箱登录）；注册邮箱（投稿系统个人信息）：xuepinghan118@gmail.com；ORCID：未绑定；系统作者：Xueping Han；与 LaTeX 作者：一致。MDPI SuSy；期刊：Algorithms；Section：Evolutionary Algorithms and Machine Learning；稿号：algorithms-4806350；Article type：Article；投稿时间：2026-12-13 04:36 Asia/Shanghai；确认邮件：algorithms@mdpi.com → xuepinghan118@gmail.com；**2026-12-14 04:14 CET 桌面拒稿（Declined for Publication）**，邮件 messageId 1a2728baf7b1bb8a，拒稿理由为选题新颖性/学科匹配不满足，未送外审（desk rejection，编辑明确“不代表工作质量”）；此前 APC 确认邮件（1a27265f1b62e38e，03:33 CET）已列 1800 CHF，但因拒稿不产生费用；投稿版本：manuscript_mdpi.tex / .pdf（mdpi.cls），仓库 commit 487dfdd；论文仓库：https://github.com/WENQUAN0816/han-Semantic-Feature-Fusion；密码见 Notion 密码合集 → MDPI (susy.mdpi.com)。",
-    "currentJournal": "",
-    "updatedAt": "2026-12-14",
+    "statusDot": "🟡",
+    "status": "内审中",
+    "journalTrack": "Software: Practice and Experience (Rejected: 3978540; 2026-09-15) → Algorithms (Declined: algorithms-4806350; 2026-12-14) → Computers (Submitted: computers-4813039; 2026-12-15)",
+    "submissionSystemInfo": "【投稿系统账号】用户名：xuepinghan118@gmail.com（SuSy 无独立用户名，以邮箱登录）；注册邮箱（投稿系统个人信息）：xuepinghan118@gmail.com；ORCID：未绑定；系统作者：Xueping Han；与 LaTeX 作者：一致。",
+    "currentJournal": "Computers",
+    "updatedAt": "2026-12-15",
     "authors": "Xueping Han",
     "correspondingAuthors": [
       "Xueping Han"
