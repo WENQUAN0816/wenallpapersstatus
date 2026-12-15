@@ -248,7 +248,7 @@
     "recommendedJournals": "Neural Computing and Applications；Journal of Ambient Intelligence and Humanized Computing；International Journal of Cognitive Computing in Engineering",
     "currentJournal": "Information",
     "indexType": "EI",
-    "loginInfo": "投稿系统：Editorial Manager（Aries），https://www.editorialmanager.com/ncaa/；用户名：xuepinghan118；注册邮箱：xuepinghan118@gmail.com；系统个人信息姓名：Prof. Xueping Han，Position=Professor，Institution=Henan Vocational and Technical College，City=Zhengzhou，State=Henan，Postal=450046，Country=CHINA；ORCID：未绑定；密码：见 Notion 密码合集 → www.editorialmanager.com/ncaa；2026-12-13 由 DSH 新建注册（该刊此前无账号）。"
+    "loginInfo": "投稿系统：MDPI SuSy（https://susy.mdpi.com/）；登录标识 / 注册邮箱：xuepinghan118@gmail.com（SuSy 无独立用户名，以邮箱登录，页面右上角显示同一邮箱）；系统个人信息：Xueping Han，Title=Prof.，Affiliation=Henan Vocational and Technical College，City=Zhengzhou，Country=China，Time Zone=UTC+08:00；ORCID：未绑定；密码：见 Notion 密码合集 → susy.mdpi.com / auth.mdpi.com。【历史】Neural Computing and Applications 曾使用 Editorial Manager（Aries，https://www.editorialmanager.com/ncaa/），用户名 xuepinghan118，密码见 Notion 密码合集 → www.editorialmanager.com/ncaa，2026-12-13 由 DSH 新建注册；因要求通讯作者机构邮箱，2026-12-15 已删除该投稿（NCAA-S-26-10093 / NCAA-D-26-08061），该刊账号不再使用。"
   },
   "轻量级 Transformer：面向资源受限老年智能家居边缘 IoT 入侵检测的知识蒸馏与区块链协同": {
     "statusDot": "🟡",
@@ -529,7 +529,7 @@
     "updatedAt": "2026-10-04"
   },
   "用于自动代码审查评论生成的上下文与结构特征融合混合 Transformer-MLP 模型": {
-    "loginInfo": "用户名：xuepinghan118@gmail.com（SuSy 无独立用户名，以邮箱登录）；注册邮箱：xuepinghan118@gmail.com；ORCID：未绑定；系统个人信息作者：Xueping Han。投稿系统：MDPI SuSy（https://susy.mdpi.com/）；投稿系统用户名/登录标识：xuepinghan118@gmail.com（SuSy 无独立用户名，以邮箱登录，页面右上角显示同一邮箱）；投稿系统注册邮箱（Primary Email）：xuepinghan118@gmail.com；投稿系统个人信息：Xueping Han，Title=Prof.，Affiliation=Henan Vocational and Technical College，Country=China，Time Zone=UTC+08:00；ORCID：未绑定（Profile 页 ORCID 栏显示 “Create or connect your ORCID iD”，五篇投稿作者记录 ORCID 字段均为空）；稿件作者：Xueping Han（单作者、通讯作者，xuepinghan118@gmail.com）；作者一致性：投稿系统账号 / 系统个人信息 / 稿件作者为同一人同一邮箱，无不一致；密码：见 Notion 密码合集 → MDPI，未在本仓库存储。",
+    "loginInfo": "用户名：xuepinghan118@gmail.com（SuSy 无独立用户名，以邮箱登录）；注册邮箱：xuepinghan118@gmail.com；ORCID：未绑定；系统个人信息作者：Xueping Han。投稿系统：MDPI SuSy（https://susy.mdpi.com/）；投稿系统用户名/登录标识：xuepinghan118@gmail.com（SuSy 无独立用户名，以邮箱登录，页面右上角显示同一邮箱）；投稿系统注册邮箱（Primary Email）：xuepinghan118@gmail.com；投稿系统个人信息：Xueping Han，Title=Prof.，Affiliation=Henan Vocational and Technical College，Country=China，Time Zone=UTC+08:00；ORCID：未绑定（Profile 页 ORCID 栏显示 “Create or connect your ORCID iD”，五篇投稿作者记录 ORCID 字段均为空）；稿件作者：Xueping Han（单作者、通讯作者，xuepinghan118@gmail.com）；作者一致性：投稿系统账号 / 系统个人信息 / 稿件作者为同一人同一邮箱，无不一致；密码：见 Notion 密码合集 → MDPI，未在本仓库存储。2026-12-15 19:35:31（Asia/Shanghai）投稿 Computers，稿号 computers-4813039（前次为 Algorithms algorithms-4806350，2026-12-14 桌面拒稿）。",
     "codexCode": "01a01717-398a-70c3-b411-f1736601a234",
     "statusDot": "🟡",
     "status": "内审中",
