@@ -241,9 +241,9 @@
     "journalTrack": "Sensors (Rejected: sensors-4282374) → IEEE Access (Rejected: Access-2026-26733; user confirmation 2026-08-10) → Neural Computing and Applications (Submitted: NCAA-S-26-10093; 2026-12-14; Sent Back: NCAA-D-26-08061; 2026-12-14; Withdrawn: 2026-12-15) → Information (Submitted: information-4813087; 2026-12-15)",
     "submissionSystemInfo": "【投稿系统账号】用户名：xuepinghan118@gmail.com（SuSy 无独立用户名，以邮箱登录）；注册邮箱（投稿系统个人信息）：xuepinghan118@gmail.com；ORCID：未绑定；系统作者：Xueping Han；与 LaTeX 作者：一致。",
     "updatedAt": "2026-12-15",
-    "authors": "Han Xueping",
+    "authors": "Xueping Han（投稿系统 SuSy 作者；已投 LaTeX 同为 Xueping Han，单作者兼通讯，一致。注：旧根目录 elsarticle 版曾列 Quan Wen／Mazran Ismail／Muhammad Hafeez Abdul Nasir，为 2026-12-13 作者更正前的 EAAI 口径，2026-12-15 已归档为 manuscript_elsarticle_eaai_20261213.tex，非当前投稿版，故不在作者栏采用）",
     "correspondingAuthors": [
-      "Han Xueping"
+      "Xueping Han"
     ],
     "recommendedJournals": "Neural Computing and Applications；Journal of Ambient Intelligence and Humanized Computing；International Journal of Cognitive Computing in Engineering",
     "currentJournal": "Information",
@@ -537,7 +537,7 @@
     "submissionSystemInfo": "【投稿系统账号】用户名：xuepinghan118@gmail.com（SuSy 无独立用户名，以邮箱登录）；注册邮箱（投稿系统个人信息）：xuepinghan118@gmail.com；ORCID：未绑定；系统作者：Xueping Han；与 LaTeX 作者：一致。",
     "currentJournal": "Computers",
     "updatedAt": "2026-12-15",
-    "authors": "Xueping Han",
+    "authors": "Xueping Han（投稿系统 SuSy 作者；LaTeX 同为 Xueping Han，单作者兼通讯，一致）",
     "correspondingAuthors": [
       "Xueping Han"
     ]
