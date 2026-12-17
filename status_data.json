@@ -1194,7 +1194,7 @@
       "Xueping Han"
     ],
     "madeBy": "",
-    "situation": "【2026-12-15 已投 Computers，稿号 computers-4813039，内审中】Algorithms 桌面拒稿（algorithms-4806350，2026-12-14）后，按用户硬条件「只要 EI（Ei Compendex）、不要 SCIE、不要 SSCI」重新选刊：本地 EI 名录 1391 条减去 cas2025 + xr2026 的 SCIE/SSCI 名单得 765 条 EI-only；叠加「年发文量 > 500」后唯一满足者是 Neural Computing and Applications（2025 年 826 篇），但该刊编辑部要求通讯作者使用机构邮箱，韩雪平名下无任何机构邮箱，故放弃，改投接受 Gmail 的 MDPI。已按官方 MDPI LaTeX 包（APA 变体）重排：13 页、0 overfull、0 undefined、21 条参考文献、摘要 170 词。Section: AI-Driven Innovations；Article；APC 1800 CHF（接受时才产生）。提交时间 2026-12-15 19:35:31（Asia/Shanghai），确认邮件 computers@mdpi.com（Gmail 1a2797c8b86164db），门户状态 Pending review。cover letter 与投稿系统均如实申报前次投稿 Algorithms algorithms-4806350。Funding：无（SKL2022608 不得出现）。SuSy 账号 xuepinghan118@gmail.com，ORCID 未绑定，系统作者与 LaTeX 作者一致。「Use of GenAI」一栏由作者本人在门户勾选为 No（提交后回读 gen_ai_val=0），agent 未代填。遗留：SIMILARITY_REMEDIATION.md 中三项 Needs author confirmation（图 2/3/5/7 图注与图面不符、自建 GitHub-CR 数据集可得性、人工评估方案）未处理，外审会看到。仓库：han-Semantic-Feature-Fusion，commit 5fff01c。",
+    "situation": "【2026-12-15 已投 Computers，稿号 computers-4813039，内审中】Algorithms 桌面拒稿（algorithms-4806350，2026-12-14）后，按用户硬条件「只要 EI（Ei Compendex）、不要 SCIE、不要 SSCI」重新选刊：本地 EI 名录 1391 条减去 cas2025 + xr2026 的 SCIE/SSCI 名单得 765 条 EI-only；叠加「年发文量 > 500」后唯一满足者是 Neural Computing and Applications（2025 年 826 篇），但该刊编辑部要求通讯作者使用机构邮箱，韩雪平名下无任何机构邮箱，故放弃，改投接受 Gmail 的 MDPI。已按官方 MDPI LaTeX 包（APA 变体）重排：13 页、0 overfull、0 undefined、21 条参考文献、摘要 170 词。Section: AI-Driven Innovations；Article；APC 1800 CHF（接受时才产生）。提交时间 2026-12-15 19:35:31（Asia/Shanghai），确认邮件 computers@mdpi.com（Gmail 1a2797c8b86164db），门户状态 Pending review。cover letter 与投稿系统均如实申报前次投稿 Algorithms algorithms-4806350。Funding：无（SKL2022608 不得出现）。SuSy 账号 xuepinghan118@gmail.com，ORCID 未绑定，系统作者与 LaTeX 作者一致。「Use of GenAI」一栏由作者本人在门户勾选为 No（提交后回读 gen_ai_val=0），agent 未代填。遗留：SIMILARITY_REMEDIATION.md 中三项 Needs author confirmation（图 2/3/5/7 图注与图面不符、自建 GitHub-CR 数据集可得性、人工评估方案）未处理，外审会看到。仓库：han-Semantic-Feature-Fusion，commit 5fff01c。 【2026-12-16 Computers 桌面拒稿，稿号已终结】编辑部邮件（Computers Editorial Office <computers@mdpi.com>，2026-12-16 04:16:29 +0100（= 2026-12-16 11:16 Asia/Shanghai），Gmail messageId 1a27cda01c39a2f0）：「We regret to inform you that we will not be processing your submission further. Submissions sent for peer-review are selected based on discipline, novelty and general significance, in addition to the usual criteria for publication in scholarly journals. Therefore, our decision does not necessarily reflect the quality of your work.」——未送同行评审即拒稿，不产生 APC。稿号 computers-4813039 终结，该刊不再重复投。状态回落「待投稿」，需另选 EI 刊（用户硬条件：只要 Ei Compendex，不要 SCIE、不要 SSCI）。",
     "plagiarism": false,
     "impactSort": -1,
     "apc": ""
@@ -1226,7 +1226,7 @@
       "Xueping Han"
     ],
     "madeBy": "",
-    "situation": "内审中。2026-12-13 通过 MDPI SuSy 投稿门户提交，稿号 computers-4806346，目标期刊 Computers（Section: AI-Driven Innovations，Article type: Article）。该刊为 Ei Compendex、Scopus、ESCI 收录，不在 SCIE/SSCI。投稿前完成：迁移至 MDPI 官方 LaTeX 模板（Definitions/mdpi.cls + mdpi.bst），摘要压缩至 200 词以内，补齐 Author Contributions / Funding / Institutional Review / Informed Consent / Data Availability / Conflicts of Interest 六项声明；五个投稿包均在空白临时目录独立编译通过（0 error、0 undefined reference、0 overfull）。投稿系统账号：xuepinghan118@gmail.com（注册邮箱同），个人信息 Xueping Han / Prof. / Henan Vocational and Technical College / China / UTC+08:00；ORCID 未绑定；系统账号与稿件作者一致，无不一致项。系统内申报：无潜在利益冲突；未使用 GenAI 撰写正文、数据或图表（仅语言与格式辅助，按 MDPI 政策无需声明）；未在他处发表；同意摘要对期刊 Reviewer Board 可见；不参加开放同行评审；无基金资助；无备选期刊；Data Availability = The raw data supporting the conclusions of this article will be made available by the authors on request（与正文声明一致，Minimal dataset 已随稿上传图/表源数据）。推荐审稿人留空（MDPI 选填项）。历史被拒记录保留在 journalTrack，本次未重复投往任何已拒期刊。",
+    "situation": "内审中。2026-12-13 通过 MDPI SuSy 投稿门户提交，稿号 computers-4806346，目标期刊 Computers（Section: AI-Driven Innovations，Article type: Article）。该刊为 Ei Compendex、Scopus、ESCI 收录，不在 SCIE/SSCI。投稿前完成：迁移至 MDPI 官方 LaTeX 模板（Definitions/mdpi.cls + mdpi.bst），摘要压缩至 200 词以内，补齐 Author Contributions / Funding / Institutional Review / Informed Consent / Data Availability / Conflicts of Interest 六项声明；五个投稿包均在空白临时目录独立编译通过（0 error、0 undefined reference、0 overfull）。投稿系统账号：xuepinghan118@gmail.com（注册邮箱同），个人信息 Xueping Han / Prof. / Henan Vocational and Technical College / China / UTC+08:00；ORCID 未绑定；系统账号与稿件作者一致，无不一致项。系统内申报：无潜在利益冲突；未使用 GenAI 撰写正文、数据或图表（仅语言与格式辅助，按 MDPI 政策无需声明）；未在他处发表；同意摘要对期刊 Reviewer Board 可见；不参加开放同行评审；无基金资助；无备选期刊；Data Availability = The raw data supporting the conclusions of this article will be made available by the authors on request（与正文声明一致，Minimal dataset 已随稿上传图/表源数据）。推荐审稿人留空（MDPI 选填项）。历史被拒记录保留在 journalTrack，本次未重复投往任何已拒期刊。 【2026-12-16 Computers 桌面拒稿，稿号已终结】编辑部邮件（Computers Editorial Office <computers@mdpi.com>，2026-12-16 00:03:08 +0100（= 2026-12-16 07:03 Asia/Shanghai），Gmail messageId 1a27bf20daafa50a）：「We regret to inform you that we will not be processing your submission further. Submissions sent for peer-review are selected based on discipline, novelty and general significance, in addition to the usual criteria for publication in scholarly journals. Therefore, our decision does not necessarily reflect the quality of your work.」——未送同行评审即拒稿，不产生 APC。稿号 computers-4806346 终结，该刊不再重复投。状态回落「待投稿」，需另选 EI 刊（用户硬条件：只要 Ei Compendex，不要 SCIE、不要 SSCI）。",
     "plagiarism": false,
     "impactSort": -1,
     "apc": ""
@@ -1258,7 +1258,7 @@
       "Xueping Han"
     ],
     "madeBy": "",
-    "situation": "内审中。2026-12-13 通过 MDPI SuSy 投稿门户提交，稿号 information-4806328，目标期刊 Information（Section: Artificial Intelligence，Article type: Article）。该刊为 Ei Compendex、Scopus、ESCI 收录，不在 SCIE/SSCI。投稿前完成：迁移至 MDPI 官方 LaTeX 模板（Definitions/mdpi.cls + mdpi.bst），摘要压缩至 200 词以内，补齐 Author Contributions / Funding / Institutional Review / Informed Consent / Data Availability / Conflicts of Interest 六项声明；五个投稿包均在空白临时目录独立编译通过（0 error、0 undefined reference、0 overfull）。投稿系统账号：xuepinghan118@gmail.com（注册邮箱同），个人信息 Xueping Han / Prof. / Henan Vocational and Technical College / China / UTC+08:00；ORCID 未绑定；系统账号与稿件作者一致，无不一致项。系统内申报：无潜在利益冲突；未使用 GenAI 撰写正文、数据或图表（仅语言与格式辅助，按 MDPI 政策无需声明）；未在他处发表；同意摘要对期刊 Reviewer Board 可见；不参加开放同行评审；无基金资助；无备选期刊；Data Availability = The raw data supporting the conclusions of this article will be made available by the authors on request（与正文声明一致，Minimal dataset 已随稿上传图/表源数据）。推荐审稿人留空（MDPI 选填项）。历史被拒记录保留在 journalTrack，本次未重复投往任何已拒期刊。",
+    "situation": "内审中。2026-12-13 通过 MDPI SuSy 投稿门户提交，稿号 information-4806328，目标期刊 Information（Section: Artificial Intelligence，Article type: Article）。该刊为 Ei Compendex、Scopus、ESCI 收录，不在 SCIE/SSCI。投稿前完成：迁移至 MDPI 官方 LaTeX 模板（Definitions/mdpi.cls + mdpi.bst），摘要压缩至 200 词以内，补齐 Author Contributions / Funding / Institutional Review / Informed Consent / Data Availability / Conflicts of Interest 六项声明；五个投稿包均在空白临时目录独立编译通过（0 error、0 undefined reference、0 overfull）。投稿系统账号：xuepinghan118@gmail.com（注册邮箱同），个人信息 Xueping Han / Prof. / Henan Vocational and Technical College / China / UTC+08:00；ORCID 未绑定；系统账号与稿件作者一致，无不一致项。系统内申报：无潜在利益冲突；未使用 GenAI 撰写正文、数据或图表（仅语言与格式辅助，按 MDPI 政策无需声明）；未在他处发表；同意摘要对期刊 Reviewer Board 可见；不参加开放同行评审；无基金资助；无备选期刊；Data Availability = The raw data supporting the conclusions of this article will be made available by the authors on request（与正文声明一致，Minimal dataset 已随稿上传图/表源数据）。推荐审稿人留空（MDPI 选填项）。历史被拒记录保留在 journalTrack，本次未重复投往任何已拒期刊。 【2026-12-16 Information 桌面拒稿，稿号已终结】编辑部邮件（Information Editorial Office <information@mdpi.com>，2026-12-16 00:00:52 +0100（= 2026-12-16 07:00 Asia/Shanghai），Gmail messageId 1a27beffc36d98a1）：「We regret to inform you that we will not be processing your submission further. Submissions sent for peer-review are selected based on discipline, novelty and general significance, in addition to the usual criteria for publication in scholarly journals. Therefore, our decision does not necessarily reflect the quality of your work.」——未送同行评审即拒稿，不产生 APC。稿号 information-4806328 终结，该刊不再重复投。状态回落「待投稿」，需另选 EI 刊（用户硬条件：只要 Ei Compendex，不要 SCIE、不要 SSCI）。",
     "plagiarism": false,
     "impactSort": -1,
     "apc": ""
@@ -1290,7 +1290,7 @@
       "Xueping Han"
     ],
     "madeBy": "",
-    "situation": "内审中。2026-12-13 通过 MDPI SuSy 投稿门户提交，稿号 computers-4806348，目标期刊 Computers（Section: AI-Driven Innovations，Article type: Article）。该刊为 Ei Compendex、Scopus、ESCI 收录，不在 SCIE/SSCI。投稿前完成：迁移至 MDPI 官方 LaTeX 模板（Definitions/mdpi.cls + mdpi.bst），摘要压缩至 200 词以内，补齐 Author Contributions / Funding / Institutional Review / Informed Consent / Data Availability / Conflicts of Interest 六项声明；五个投稿包均在空白临时目录独立编译通过（0 error、0 undefined reference、0 overfull）。投稿系统账号：xuepinghan118@gmail.com（注册邮箱同），个人信息 Xueping Han / Prof. / Henan Vocational and Technical College / China / UTC+08:00；ORCID 未绑定；系统账号与稿件作者一致，无不一致项。系统内申报：无潜在利益冲突；未使用 GenAI 撰写正文、数据或图表（仅语言与格式辅助，按 MDPI 政策无需声明）；未在他处发表；同意摘要对期刊 Reviewer Board 可见；不参加开放同行评审；无基金资助；无备选期刊；Data Availability = The raw data supporting the conclusions of this article will be made available by the authors on request（与正文声明一致，Minimal dataset 已随稿上传图/表源数据）。推荐审稿人留空（MDPI 选填项）。历史被拒记录保留在 journalTrack，本次未重复投往任何已拒期刊。",
+    "situation": "内审中。2026-12-13 通过 MDPI SuSy 投稿门户提交，稿号 computers-4806348，目标期刊 Computers（Section: AI-Driven Innovations，Article type: Article）。该刊为 Ei Compendex、Scopus、ESCI 收录，不在 SCIE/SSCI。投稿前完成：迁移至 MDPI 官方 LaTeX 模板（Definitions/mdpi.cls + mdpi.bst），摘要压缩至 200 词以内，补齐 Author Contributions / Funding / Institutional Review / Informed Consent / Data Availability / Conflicts of Interest 六项声明；五个投稿包均在空白临时目录独立编译通过（0 error、0 undefined reference、0 overfull）。投稿系统账号：xuepinghan118@gmail.com（注册邮箱同），个人信息 Xueping Han / Prof. / Henan Vocational and Technical College / China / UTC+08:00；ORCID 未绑定；系统账号与稿件作者一致，无不一致项。系统内申报：无潜在利益冲突；未使用 GenAI 撰写正文、数据或图表（仅语言与格式辅助，按 MDPI 政策无需声明）；未在他处发表；同意摘要对期刊 Reviewer Board 可见；不参加开放同行评审；无基金资助；无备选期刊；Data Availability = The raw data supporting the conclusions of this article will be made available by the authors on request（与正文声明一致，Minimal dataset 已随稿上传图/表源数据）。推荐审稿人留空（MDPI 选填项）。历史被拒记录保留在 journalTrack，本次未重复投往任何已拒期刊。 【2026-12-16 Computers 桌面拒稿，稿号已终结】编辑部邮件（Computers Editorial Office <computers@mdpi.com>，2026-12-16 00:03:07 +0100（= 2026-12-16 07:03 Asia/Shanghai），Gmail messageId 1a27bf2093045b76）：「We regret to inform you that we will not be processing your submission further. Submissions sent for peer-review are selected based on discipline, novelty and general significance, in addition to the usual criteria for publication in scholarly journals. Therefore, our decision does not necessarily reflect the quality of your work.」——未送同行评审即拒稿，不产生 APC。稿号 computers-4806348 终结，该刊不再重复投。状态回落「待投稿」，需另选 EI 刊（用户硬条件：只要 Ei Compendex，不要 SCIE、不要 SSCI）。",
     "plagiarism": false,
     "impactSort": -1,
     "apc": ""
@@ -1507,7 +1507,7 @@
     "cas": "",
     "xr": "",
     "jcr": "Q1",
-    "impactFactor": "2.4",
+    "impactFactor": "2.0",
     "indexType": "SSCI",
     "recommendedJournals": "",
     "authors": "Xuejia Zhu；Quan Wen（唯一通讯作者）；Suebsiri Saelee",
@@ -1517,7 +1517,7 @@
     "madeBy": "",
     "situation": "Submitted to Journal（内审中）— SAGE Open（ScholarOne Manuscripts）— 稿号 SO-26-17771 — 2026-12-14 04:08:18 +08:00（Asia/Shanghai）— repo commit 1325682。提交事实：2026-12-14 04:08:18 +08:00 在 ScholarOne Step 6 点击最终 Submit 并确认，门户确认页原文「Thank you for your submission / Submitted to: Sage Open / Manuscript ID: SO-26-17771 / Authors: Zhu, Xuejia; WEN, QUAN; Saelee, Suebsiri」，Date Submitted 显示 13-Dec-2026（门户美东日期，与 04:08 +08:00 同一时刻）；Author Dashboard → Submitted Manuscripts 状态原文 Initial Checklist（ADM: Editorial Office, SAGE Open）。邮件证据：Gmail messageId 1a27105094ef9d26（threadId 同），发件人 Sage Open <onbehalfof@manuscriptcentral.com>，主题「Sage Open  SO-26-17771」，服务端时间 Sun, 13 Dec 2026 20:08:04 +0000 = 2026-12-14 04:08:04 +08:00，收件人 zhuxuejia652@gmail.com / wenquan6328@gmail.com / S0648792945@gmail.com，正文「Your manuscript entitled \"From Spatial Symbols to Social Practice…\" has been successfully submitted online and is presently being given full consideration for publication in Sage Open.」+「Your manuscript ID is SO-26-17771.」提交前门禁核对：期刊=sageopen、题名与 Z1 一致、作者顺序 Zhu→WEN→Saelee（Wen 唯一通讯）、8 文件且 Main Document 排第一、Funding=Education Department of Henan Province（无批准号）、服务器 10 页 proof 已阅（Anonymous×4、无泄漏、图1-5与32条参考文献齐全）。确认页截图：论文仓库 confirmation_submitted_20261214.png（full page，2026-12-14 04:08:18 +08:00 抓取），另有 confirmation_page_20261214.json、dashboard_submitted_status_20261214.png、pre_submit_step6_20261214.png。期刊信息：SAGE Open，SSCI/ESCI 综合社科 OA 刊，Double anonymized 双盲审稿，APC $2400（与官方指南一致）。待用户手工事项：① 在 ScholarOne 账户内正式关联 ORCID 0009-0005-3975-8104（门户邮件明确要求作者本人操作，编辑部不能代填）；② 决定账户邮箱 wenquan6328@gmail.com 与 title page 通讯邮箱 wenquan@student.usm.my 的取舍。历史：Buildings 2026-08-10 用户确认拒稿；2026-05-03 曾准备 Buildings 本地投稿包。本稿为纯概念框架稿，未报告任何实证数据；逆向项目 E:\\NX\\1213ZX1从空间符号到社会实践NX数据 未被打开/引用/写入。论文仓库提交 1325682226c4b08ab7828acd09e142bb643066f7（main，local=origin=ls-remote）。",
     "plagiarism": false,
-    "impactSort": 2.4,
+    "impactSort": 2.0,
     "apc": "官网价 USD 2,400 ≈ ¥16,013（无付款记录）"
   },
   {
@@ -2090,7 +2090,7 @@
     "cas": "",
     "xr": "",
     "jcr": "Q1",
-    "impactFactor": "4.5",
+    "impactFactor": "3.8",
     "indexType": "SCIE&SSCI",
     "recommendedJournals": "",
     "authors": "Quan Wen；Mazran Ismail；Muhammad Hafeez Abdul Nasir；Yanting Wu",
@@ -2102,7 +2102,7 @@
     "madeBy": "",
     "situation": "已接受。英文题名为 “An Older HIV-Infected Individual-Centric Framework for Age-Friendly Living Environment Assessment in China: Integrating Topic Modeling, Delphi Consensus, and Hierarchical Needs Analysis”。Submission ID c4ee9984-966a-4c9f-a548-2341676a77aa。2026-08-04 02:00 Asia/Shanghai，腾讯企业邮箱正式接受邮件写明 manuscript has been accepted for publication in BMC Geriatrics；Gmail Spam 有同一接受决定。2026-08-06 Gmail 收到 proofs，并有签署 publishing agreement 的邮件；DOI 为 10.1186/s12877-026-08090-6。论文仓库已同步接受状态，commit 15d95c34785ed70bc4a0144e93fc0bd1a6ab794d。",
     "plagiarism": false,
-    "impactSort": 4.5,
+    "impactSort": 3.8,
     "apc": "原价 EUR 2,340.90 ≈ ¥17,261｜自付 是 ¥17,261｜USM 补助 已申请 RM 8,000（¥13,058）"
   },
   {
@@ -2188,7 +2188,7 @@
     "cas": "",
     "xr": "",
     "jcr": "Q1",
-    "impactFactor": "4.1",
+    "impactFactor": "3.4",
     "indexType": "SCIE&SSCI",
     "recommendedJournals": "",
     "authors": "Quan Wen；Yanting Wu；Frontiers portal 名单如前；最终 LaTeX 不一致：Quan Wen、Dr. Mazran Ismail、Dr. Muhammad Hafeez Abdul Nasir、Yanting Wu，前三位为通讯作者，portal 作者同步请求待处理",
@@ -2198,7 +2198,7 @@
     "madeBy": "",
     "situation": "已接受。Frontiers in Public Health / Aging and Public Health 稿号 1873646，最终英文题名为 “Literature-derived criteria and expert-perceived influence structure for age-friendly living environments among older adults living with HIV in China: a text-mining, fuzzy Delphi, and fuzzy DEMATEL study”。2026-05-06 正式投稿；2026-07-10 06:31 Review Forum 显示 Version 2 提交成功。Version 2 删除因果表述和不受支持的 affiliation-based regional EWM，替换不受支持引用，补充完整 43 项 FDM 表与敏感性分析，并按标准零对角线重算 FDEMATEL。2026-07-16 15:09:11 Asia/Shanghai 收到正式录用邮件 “Fantastic news: your article has been accepted”（Gmail messageId 19f69c222aea8e1c），确认稿件已接受并进入 production；同日收到 Frontiers invoice，2026-07-18 已发送 authorship change form 签名请求。Frontiers portal 当前作者为 Quan Wen（corresponding）、Yanting Wu（non-corresponding）；最终 LaTeX 作者为 Quan Wen、Dr. Mazran Ismail、Dr. Muhammad Hafeez Abdul Nasir、Yanting Wu，前三位为通讯作者，portal 同步仍待处理。最终修订记录在论文仓库 commit 1acc520，录用状态记录在 commit 3dfda39。",
     "plagiarism": false,
-    "impactSort": 4.1,
+    "impactSort": 3.4,
     "apc": "原价 CHF 2,047.50 ≈ ¥16,294｜自付 否（他人付款）｜未申请补助"
   },
   {
@@ -2287,7 +2287,7 @@
     "cas": "",
     "xr": "",
     "jcr": "Q1",
-    "impactFactor": "4.5",
+    "impactFactor": "3.8",
     "indexType": "SCIE&SSCI",
     "recommendedJournals": "",
     "authors": "Quan Wen；Dr. Mazran Ismail；Dr. Muhammad Hafeez Abdul Nasir",
@@ -2299,7 +2299,7 @@
     "madeBy": "",
     "situation": "",
     "plagiarism": false,
-    "impactSort": 4.5,
+    "impactSort": 3.8,
     "apc": "原价 EUR 2,259.90 ≈ ¥16,664｜自付 是 ¥16,664｜USM 补助 已申请 RM 8,000（¥13,058）"
   },
   {
@@ -2321,7 +2321,7 @@
     "cas": "",
     "xr": "",
     "jcr": "Q1",
-    "impactFactor": "2.4",
+    "impactFactor": "2.0",
     "indexType": "SSCI",
     "recommendedJournals": "",
     "authors": "Wenjing Xu；Dr. Mazran Ismail；Syafizal Shahruddin；Wen Quan；Yingrui Li",
@@ -2331,7 +2331,7 @@
     "madeBy": "",
     "situation": "",
     "plagiarism": false,
-    "impactSort": 2.4,
+    "impactSort": 2.0,
     "apc": "官网价 USD 2,400 ≈ ¥16,013（无付款记录）"
   },
   {
