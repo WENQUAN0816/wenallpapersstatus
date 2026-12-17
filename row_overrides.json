@@ -310,9 +310,11 @@
   "面向老年人的15分钟城市：健康与适老城市化的操作框架": {
     "statusDot": "⚪",
     "status": "待投稿",
-    "journalTrack": "Scientific Reports (Rejected: 18f592ab-282a-47fb-91c9-3bd372a0da53)",
-    "submissionSystemInfo": "Springer Nature / Scientific Reports；Submission ID：18f592ab-282a-47fb-91c9-3bd372a0da53；2026-06-23 21:38:42 Asia/Shanghai 收到 Scientific Reports 拒稿决定（Gmail messageId 19ef4b47b69a9f68），编辑认为数据限制使结论无法充分成立，并指出 scientific rigour / validity concerns；2026-06-24 21:27:42 Asia/Shanghai Research Square 通知该稿 no longer undergoing peer review at Scientific Reports（Gmail messageId 19ef9d0c7f5b11c9，RSID rs-8878196）。未发现此后有效新投稿确认；当前待投稿。未存储密码。",
-    "updatedAt": "2026-06-24"
+    "journalTrack": "Scientific Reports (Rejected: 18f592ab-282a-47fb-91c9-3bd372a0da53) → Cities (Elsevier; in preparation, rebuilt manuscript 2026-12-17, not yet submitted)",
+    "submissionSystemInfo": "尚未投稿。2026-12-17 完成 S6 写稿（学术狐狸 indicator-pipeline 全流程重做）；目标期刊 Cities（Elsevier）；manuscript 30 页；未存储密码。论文仓库：https://github.com/WENQUAN0816/paper-75-Operationalising-15-Minute-City-Older-Adults-Indicator-Framework",
+    "updatedAt": "2026-12-17",
+    "madeBy": "学术狐狸",
+    "currentJournal": "Cities"
   },
   "多模态情绪特征可视化映射与智能交互设计": {
     "statusDot": "✅",
@@ -621,7 +623,8 @@
     "correspondingAuthors": [
       "Quan Wen",
       "Mazran Ismail"
-    ]
+    ],
+    "madeBy": "学术狐狸"
   },
   "马来西亚城市社区适老化改造加权指标框架：系统综述、两轮结构化评分与层次分析": {
     "statusDot": "⚪",
@@ -636,7 +639,8 @@
       "Quan Wen",
       "Mazran Ismail",
       "Muhammad Hafeez Abdul Nasir"
-    ]
+    ],
+    "madeBy": "学术狐狸"
   },
   "基于三维点云特征与 SHAP 可解释集成学习的老年住宅环境跌倒风险空间预测": {
     "statusDot": "💖",
@@ -644,5 +648,11 @@
     "journalTrack": "Egyptian Informatics Journal (Minor revision requested: EGIJ-D-26-00407R1; due 2026-12-23)",
     "submissionSystemInfo": "Editorial Manager / Egyptian Informatics Journal；稿号：EGIJ-D-26-00407R1（原稿 EGIJ-D-26-00407）；R1 修订稿确认时间：2026-05-20 14:27 Asia/Shanghai；R1 审稿决定：2026-11-23 16:19 Asia/Shanghai（USM Outlook，Editor-in-Chief Reda El-Khoribi）要求 minor revision，修回截止 2026-12-23；当前文件夹：Submissions Needing Revision；用户名：QUAN WEN；右上角显示名：WEN QUAN；投稿系统注册邮箱：wenquan@student.usm.my；ORCID：已绑定 0009-0005-3975-8104；核对时间：2026-12-07；未存储密码。",
     "updatedAt": "2026-11-23"
+  },
+  "马来西亚监狱老年服刑人员住区适老化环境评估：指标工具与 AHP 优先结构": {
+    "madeBy": "学术狐狸"
+  },
+  "世界模型介导的住宅室内适老化评估：五十指标框架与可观测性轴": {
+    "madeBy": "学术狐狸"
   }
 }

@@ -470,6 +470,7 @@ def parse_rows():
                     "status": row.get("status") or STATUS_META[dot]["label"],
                     "statusOrder": STATUS_META[dot]["order"],
                     "title": row.get("title", ""),
+                    "madeBy": row.get("madeBy", ""),
                     "qualityRisk": row.get("qualityRisk", ""),
                     "journalTrack": row.get("journalTrack", ""),
                     "submissionSystemInfo": row.get("submissionSystemInfo", ""),
@@ -694,6 +695,7 @@ def enrich_rows(rows):
         row["submissionSystemInfo"] = submission_system_by_title.get(row["title"], row.get("submissionSystemInfo", ""))
         row["loginInfo"] = row_override.get("loginInfo", row.get("loginInfo", ""))
         row["codexCode"] = row_override.get("codexCode", row.get("codexCode", ""))
+        row["madeBy"] = row_override.get("madeBy", row.get("madeBy", ""))
         row["rejectionIndex"] = rejection_index(row["journalTrack"])
         row["situation"] = situation_by_title.get(row["title"], "")
         row["plagiarism"] = bool(row.get("plagiarism")) or row["qualityRisk"] == PLAGIARISM_LABEL
@@ -923,6 +925,7 @@ def render(rows):
     const columns = [
       ["status", "状态"],
       ["title", "论文标题"],
+      ["madeBy", "制作"],
       ["qualityRisk", "质量风险"],
       ["similarity", "重复率"],
       ["currentJournal", "当前所在期刊名称"],

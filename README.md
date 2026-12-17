@@ -12,6 +12,9 @@
 
 
 
+**本 bot（学术狐狸 / agefriendly）制作的论文（5 篇，index.html 表「制作」列标注）：**
+《面向老年人的15分钟城市：健康与适老城市化的操作框架》· 《马来西亚城市社区适老化改造加权指标框架》· 《马来西亚监狱老年服刑人员住区适老化环境评估》· 《世界模型介导的住宅室内适老化评估》· 《中国监狱老年服刑人员居住环境适老化评估》。
+
 ## 颜色图例
 
 
@@ -174,7 +177,7 @@
 <tr bgcolor="#f2f2f2" style="background-color:#f2f2f2;">
 <td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top; white-space: nowrap;">&#9898;</td>
 <td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">面向老年人的15分钟城市：健康与适老城市化的操作框架</td>
-<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">Scientific Reports (Rejected: 18f592ab-282a-47fb-91c9-3bd372a0da53)</td><td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">Springer Nature / Scientific Reports；Submission ID：18f592ab-282a-47fb-91c9-3bd372a0da53；2026-06-23 21:38:42 Asia/Shanghai 收到 Scientific Reports 拒稿决定（Gmail messageId 19ef4b47b69a9f68），编辑认为数据限制使结论无法充分成立，并指出 scientific rigour / validity concerns；2026-06-24 21:27:42 Asia/Shanghai Research Square 通知该稿 no longer undergoing peer review at Scientific Reports（Gmail messageId 19ef9d0c7f5b11c9，RSID rs-8878196）。未发现此后有效新投稿确认；当前待投稿。未存储密码。</td>
+<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">Scientific Reports (Rejected: 18f592ab-282a-47fb-91c9-3bd372a0da53) → Cities (Elsevier; in preparation, rebuilt manuscript 2026-12-17, not yet submitted)</td><td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">尚未投稿（2026-12-17 学术狐狸按 indicator-pipeline 从零重做，S1–S6 完成，manuscript 30 页）；目标期刊 Cities（Elsevier）。旧记录：Springer Nature / Scientific Reports；Submission ID：18f592ab-282a-47fb-91c9-3bd372a0da53；2026-06-23 21:38:42 Asia/Shanghai 收到 Scientific Reports 拒稿决定（Gmail messageId 19ef4b47b69a9f68），编辑认为数据限制使结论无法充分成立，并指出 scientific rigour / validity concerns；2026-06-24 21:27:42 Asia/Shanghai Research Square 通知该稿 no longer undergoing peer review at Scientific Reports（Gmail messageId 19ef9d0c7f5b11c9，RSID rs-8878196）。未发现此后有效新投稿确认；当前待投稿。未存储密码。</td>
 <td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">&nbsp;</td>
 <td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">&nbsp;</td>
 <td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">1</td>
