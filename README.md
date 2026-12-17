@@ -45,8 +45,8 @@
 <td valign="top" width="34%">
 <table width="100%">
 <tr><th>状态</th><th>数量</th></tr>
-<tr bgcolor="#f2f2f2" style="background-color:#f2f2f2;"><td>&#9898; 待投稿</td><td>42</td></tr>
-<tr bgcolor="#ffd9ec" style="background-color:#ffd9ec;"><td>&#128150; 需修订</td><td>2</td></tr>
+<tr bgcolor="#f2f2f2" style="background-color:#f2f2f2;"><td>&#9898; 待投稿</td><td>43</td></tr>
+<tr bgcolor="#ffd9ec" style="background-color:#ffd9ec;"><td>&#128150; 需修订</td><td>1</td></tr>
 <tr bgcolor="#fff8d9" style="background-color:#fff8d9;"><td>&#128993; 内审中</td><td>12</td></tr>
 <tr bgcolor="#e8f9ee" style="background-color:#e8f9ee;"><td>&#128994; 外审中</td><td>2</td></tr>
 <tr bgcolor="#dbeafe" style="background-color:#dbeafe;"><td>&#9989; 已接受</td><td>15</td></tr>
@@ -479,13 +479,14 @@
 <td bgcolor="#ffd9ec" style="background-color:#ffd9ec; vertical-align: top;">0</td>
 </tr>
 
-<tr bgcolor="#ffd9ec" style="background-color:#ffd9ec;">
-<td bgcolor="#ffd9ec" style="background-color:#ffd9ec; vertical-align: top; white-space: nowrap;">&#128150;</td>
-<td bgcolor="#ffd9ec" style="background-color:#ffd9ec; vertical-align: top;">遗产街区中老年人的意义建构与地方依恋：结构方程模型框架</td>
-<td bgcolor="#ffd9ec" style="background-color:#ffd9ec; vertical-align: top;">Frontiers in Psychology (Rejected: 1871456; 2026-07-28 15:58 Asia/Shanghai) -&gt; PLOS ONE (Submitted 2026-12-15 02:00 +08:00, ID PONE-D-26-63385) -&gt; PLOS ONE (Edits requested: PONE-D-26-63385; article type must change to Study Protocol / Registered Report Protocol; 2026-12-17 16:26 +08:00, due ~2027-01-07)</td><td bgcolor="#ffd9ec" style="background-color:#ffd9ec; vertical-align: top;">Editorial Manager / PLOS ONE（https://www.editorialmanager.com/pone/）；英文题名：Meaning construction and older adults&#39; place attachment in heritage districts: a structural equation modeling framework；稿号 PONE-D-26-63385（投稿前草稿号 PONE-S-26-83216，docid 1011729）。2026-12-15 02:00:34 +08:00 正式提交；收稿邮件 Gmail messageId 1a275b6a9ae24d6c。2026-12-16 01:49:35 +08:00 门户通过格式基本检查、转 staff editor 政策审查（Gmail 1a27ad2f6a17d4c4，Submission moving to editorial review）。2026-12-17 16:26:40 +08:00 编辑部退回要求修改（Gmail messageId 1a2831c51a7dd6b4，主题 “PLOS One: Edits requested on your submission PONE-D-26-63385 - [EMID:7ed09128eb3b8e71]”），稿件已退回作者账户。要求原文：“We note that you intended to submit a protocol but did not select the correct article type. At this time, please change your manuscript&#39;s article type to Study Protocol or Registered Report Protocol and resubmit.” 期限 21 天（约 2027-01-07 前），逾期自动撤稿；可申请延长至到期后一个月。账号 QUAN WEN（用户名带空格，非邮箱）/ wenquan6328@gmail.com，密码见 Notion 密码合集 → PLOS ONE (PONE) — Editorial Manager，不入库。</td>
-<td bgcolor="#ffd9ec" style="background-color:#ffd9ec; vertical-align: top;"></td>
-<td bgcolor="#ffd9ec" style="background-color:#ffd9ec; vertical-align: top;">&nbsp;</td>
-<td bgcolor="#ffd9ec" style="background-color:#ffd9ec; vertical-align: top;">1</td>
+<tr bgcolor="#f2f2f2" style="background-color:#f2f2f2;">
+<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top; white-space: nowrap;">⚪</td>
+<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">遗产街区中老年人的意义建构与地方依恋：结构方程模型框架</td>
+<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">Frontiers in Psychology (Rejected: 1871456; 2026-07-28 15:58 Asia/Shanghai) -&gt; PLOS ONE (Submitted 2026-12-15 02:00 +08:00, ID PONE-D-26-63385) -&gt; PLOS ONE (Edits requested: PONE-D-26-63385; article type must change to Study Protocol / Registered Report Protocol; 2026-12-17 16:26 +08:00, due ~2027-01-07; still in Submissions Sent Back to Author) -&gt; Frontiers in Public Health (Draft prepared 2026-12-18, not submitted)</td>
+<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">Frontiers 自有投稿系统（https://www.frontiersin.org）；目标期刊 Frontiers in Public Health，article type Conceptual Analysis，section Aging and Public Health（备选 Environmental Health and Exposome）；B-type 费用 CHF 2,600。2026-12-18 建好稿件但未开始填表：CDP 9248 停在 https://www.frontiersin.org/people/login（邮箱密码 / ORCID / ESOT / LinkedIn / Facebook，无机构 SSO），p9248 无 frontiersin 会话，Notion 密码合集只有他人账号 zhaoyiliang@student.usm.my。PLOS ONE 历史：Editorial Manager，账号 QUAN WEN，稿号 PONE-D-26-63385（2026-12-15 02:00:34 +08:00 提交；2026-12-17 16:26:40 退回），该记录仍是 Submissions Sent Back to Author，撤回前不能声明一稿一投。稿件包：submission_frontiers/Z2-FIPH_frontiers_public-health_latex_source_20261218.zip；仓库 commit 8e3a8d9。</td>
+<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">&nbsp;</td>
+<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">&nbsp;</td>
+<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">3</td>
 </tr>
 
 <tr bgcolor="#fff8d9" style="background-color:#fff8d9;">
