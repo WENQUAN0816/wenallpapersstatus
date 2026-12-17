@@ -1251,7 +1251,7 @@
     "correspondingAuthors": [
       "Xueping Han"
     ],
-    "situation": "【2026-12-15 NCA 撤回，已投 Information，稿号 information-4813087，内审中】NCA 编辑部 2026-12-15 13:20（Asia/Shanghai）第二次退回 NCAA-D-26-08061，理由仍是通讯作者必须使用官方机构邮箱并要求在 EM 用户记录中删除个人邮箱；「学校不分配机构邮箱」的书面声明路线两次被否，且韩雪平名下确无机构邮箱（密码合集里只有 Wen Quan 的 wenquan@hngm.edu.cn，不可代用）。用户决定改走接受 Gmail 的 MDPI，已于当日通过 EM「Remove Submission」永久删除该投稿，回读 Author Main Menu 全部队列为 0（页面确认 has been removed）。新刊 Information（MDPI）：Ei Compendex + ESCI，无 SCIE/SSCI，2025 年发文 1123 篇；Section: Artificial Intelligence；Article。已按官方 MDPI LaTeX 包重排：21 页、0 overfull、0 undefined、24 条参考文献、摘要 169 词。提交时间 2026-12-15 19:50:26（Asia/Shanghai），确认邮件 information@mdpi.com（Gmail 1a2798a30c44b202），门户状态 Pending review。作者口径为 Han Xueping 单作者（承 2026-12-13 cd57367 作者更正）。Funding：无（SKL2022608 不得出现）。SuSy 账号 xuepinghan118@gmail.com，ORCID 未绑定。「Use of GenAI」一栏由作者本人在门户勾选为 No（提交后回读 gen_ai_val=0），agent 未代填。仓库：paper-50-Semi-Supervised-Meta-Learning-Few-Shot-Home-Safety-Assessment，commit ba179b5。",
+    "situation": "【2026-12-15 NCA 撤回，已投 Information，稿号 information-4813087，内审中】NCA 编辑部 2026-12-15 13:20（Asia/Shanghai）第二次退回 NCAA-D-26-08061，理由仍是通讯作者必须使用官方机构邮箱并要求在 EM 用户记录中删除个人邮箱；「学校不分配机构邮箱」的书面声明路线两次被否，且韩雪平名下确无机构邮箱（密码合集里只有 Wen Quan 的 wenquan@hngm.edu.cn，不可代用）。用户决定改走接受 Gmail 的 MDPI，已于当日通过 EM「Remove Submission」永久删除该投稿，回读 Author Main Menu 全部队列为 0（页面确认 has been removed）。新刊 Information（MDPI）：Ei Compendex + ESCI，无 SCIE/SSCI，2025 年发文 1123 篇；Section: Artificial Intelligence；Article。已按官方 MDPI LaTeX 包重排：21 页、0 overfull、0 undefined、24 条参考文献、摘要 169 词。提交时间 2026-12-15 19:50:26（Asia/Shanghai），确认邮件 information@mdpi.com（Gmail 1a2798a30c44b202），门户状态 Pending review。作者口径为 Han Xueping 单作者（承 2026-12-13 cd57367 作者更正）。Funding：无（SKL2022608 不得出现）。SuSy 账号 xuepinghan118@gmail.com，ORCID 未绑定。「Use of GenAI」一栏由作者本人在门户勾选为 No（提交后回读 gen_ai_val=0），agent 未代填。仓库：paper-50-Semi-Supervised-Meta-Learning-Few-Shot-Home-Safety-Assessment，commit ba179b5。【撤回证据】EM 发出确认邮件「Your submission to Neural Computing and Applications has been removed」，2026-12-15 08:16:36 +0000（= 2026-12-15 16:16:36 Asia/Shanghai），Gmail messageId 1a278c668585acd9，EMID 5f8812ebca0085c5；门户回读 Author Main Menu 全部队列为 0。该刊邮件另注明：若再次投稿将按新稿处理。",
     "plagiarism": false,
     "impactSort": -1,
     "apc": ""
@@ -1306,7 +1306,7 @@
     "cas": "",
     "xr": "",
     "jcr": "Q1",
-    "impactFactor": "2.4",
+    "impactFactor": "2.0",
     "indexType": "SSCI",
     "recommendedJournals": "",
     "authors": "Xuejia Zhu；Quan Wen（唯一通讯作者）；Suebsiri Saelee",
@@ -1315,7 +1315,7 @@
     ],
     "situation": "Submitted to Journal（内审中）— SAGE Open（ScholarOne Manuscripts）— 稿号 SO-26-17771 — 2026-12-14 04:08:18 +08:00（Asia/Shanghai）— repo commit 1325682。提交事实：2026-12-14 04:08:18 +08:00 在 ScholarOne Step 6 点击最终 Submit 并确认，门户确认页原文「Thank you for your submission / Submitted to: Sage Open / Manuscript ID: SO-26-17771 / Authors: Zhu, Xuejia; WEN, QUAN; Saelee, Suebsiri」，Date Submitted 显示 13-Dec-2026（门户美东日期，与 04:08 +08:00 同一时刻）；Author Dashboard → Submitted Manuscripts 状态原文 Initial Checklist（ADM: Editorial Office, SAGE Open）。邮件证据：Gmail messageId 1a27105094ef9d26（threadId 同），发件人 Sage Open <onbehalfof@manuscriptcentral.com>，主题「Sage Open  SO-26-17771」，服务端时间 Sun, 13 Dec 2026 20:08:04 +0000 = 2026-12-14 04:08:04 +08:00，收件人 zhuxuejia652@gmail.com / wenquan6328@gmail.com / S0648792945@gmail.com，正文「Your manuscript entitled \"From Spatial Symbols to Social Practice…\" has been successfully submitted online and is presently being given full consideration for publication in Sage Open.」+「Your manuscript ID is SO-26-17771.」提交前门禁核对：期刊=sageopen、题名与 Z1 一致、作者顺序 Zhu→WEN→Saelee（Wen 唯一通讯）、8 文件且 Main Document 排第一、Funding=Education Department of Henan Province（无批准号）、服务器 10 页 proof 已阅（Anonymous×4、无泄漏、图1-5与32条参考文献齐全）。确认页截图：论文仓库 confirmation_submitted_20261214.png（full page，2026-12-14 04:08:18 +08:00 抓取），另有 confirmation_page_20261214.json、dashboard_submitted_status_20261214.png、pre_submit_step6_20261214.png。期刊信息：SAGE Open，SSCI/ESCI 综合社科 OA 刊，Double anonymized 双盲审稿，APC $2400（与官方指南一致）。待用户手工事项：① 在 ScholarOne 账户内正式关联 ORCID 0009-0005-3975-8104（门户邮件明确要求作者本人操作，编辑部不能代填）；② 决定账户邮箱 wenquan6328@gmail.com 与 title page 通讯邮箱 wenquan@student.usm.my 的取舍。历史：Buildings 2026-08-10 用户确认拒稿；2026-05-03 曾准备 Buildings 本地投稿包。本稿为纯概念框架稿，未报告任何实证数据；逆向项目 E:\\NX\\1213ZX1从空间符号到社会实践NX数据 未被打开/引用/写入。论文仓库提交 1325682226c4b08ab7828acd09e142bb643066f7（main，local=origin=ls-remote）。",
     "plagiarism": false,
-    "impactSort": 2.4,
+    "impactSort": 2.0,
     "apc": "官网价 USD 2,400 ≈ ¥16,013（无付款记录）"
   },
   {
@@ -1412,13 +1412,13 @@
     "status": "内审中",
     "statusOrder": 2,
     "title": "基于注意力机制与跨模态特征融合的痴呆早期检测多模态情绪分析",
-    "journalTrack": "Computers in Biology and Medicine (Rejected: CIBM-D-26-00934) → Biomedical Signal Processing and Control (Rejected: BSPC-D-26-07670) → Frontiers in Neurology (Rejected: 1901990) → Frontiers in Aging Neuroscience (Rejected: 1852729; user confirmation 2026-08-10) → Brain Informatics (Submitted: 6a6317f2-6ae3-4254-90be-00b0ad92baad; 2026-12-13)",
+    "journalTrack": "Computers in Biology and Medicine (Rejected: CIBM-D-26-00934) → Biomedical Signal Processing and Control (Rejected: BSPC-D-26-07670) → Frontiers in Neurology (Rejected: 1901990) → Frontiers in Aging Neuroscience (Rejected: 1852729; user confirmation 2026-08-10) → Brain Informatics (Submitted: 6a6317f2-6ae3-4254-90be-00b0ad92baad; 2026-12-13) → Brain Informatics (Submitted: 6a6317f2-6ae3-4254-90be-00b0ad92baad; 2026-12-13; Amendment Required: 2026-12-16)",
     "submissionSystemInfo": "【投稿系统账号】用户名：xuepinghan118@gmail.com（Springer Nature 无独立用户名，以邮箱 + Google 单点登录）；注册邮箱（投稿系统个人信息）：xuepinghan118@gmail.com；ORCID：未绑定；系统作者：Xueping Han；与 LaTeX 作者：一致。Springer Nature 投稿系统（submission.springernature.com）；期刊：Brain Informatics（SpringerOpen）；Submission ID：6a6317f2-6ae3-4254-90be-00b0ad92baad（v.1）；Article type：Research；评审模式：Single anonymous（单盲）；投稿时间：2026-12-13 23:46 Asia/Shanghai（确认邮件 15:46:03 +0000）；当前状态：Submission received → Technical check in progress；确认邮件：do-not-reply@springernature.com，主题 \"Track the status of your manuscript\"，Gmail messageId 1a270152c565f98b（另有 nidhi.bafna@springernature.com 的 started-a-submission 邮件 messageId 1a26cf0fe1b6ec8e）；详情页：https://submission.springernature.com/submission-details/6a6317f2-6ae3-4254-90be-00b0ad92baad；APC：GBP 840 / USD 1140 / EUR 940（个人承担，投稿时已同意）；投稿版本：manuscript_brain_informatics.tex / .pdf（Springer Nature sn-jnl 模板 + sn-mathphys-num.bst，摘要 202 词，72 条参考文献，13 图，0 overfull、0 undefined），仓库 commit 0a13ae7；论文仓库：https://github.com/WENQUAN0816/paper-2-Multimodal-Emotion-Analysis-Early-Detection-Dementia-Attention-Cross-Modal-Feature-Fusion；证据：仓库 kingtou_brain_informatics_20261213/ 下 confirmation_20261213.png、submission_record.md；未存储密码、cookie、token 或会话。",
     "loginInfo": "用户名：xuepinghan118@gmail.com（Springer Nature 无独立用户名，以邮箱 + Google 单点登录）；注册邮箱：xuepinghan118@gmail.com；ORCID：未绑定；系统个人信息作者：Xueping Han。投稿系统：Springer Nature（submission.springernature.com / idp.springernature.com）；登录标识：xuepinghan118@gmail.com（Springer Nature 账号无独立用户名，该邮箱已关联 Google，本次通过 Google 单点登录进入）；注册邮箱：xuepinghan118@gmail.com；系统个人信息姓名：xueping han（系统显示 \"Dear Dr xueping\"，Title=Dr.）；ORCID：未绑定（本次投稿未填写 ORCID）；稿件作者：Han Xueping（单作者、通讯作者，xuepinghan118@gmail.com）；作者一致性：系统账号、系统个人信息与稿件作者为同一人同一邮箱，无不一致；密码：见 Notion 密码合集 → Springer Nature，未在本仓库存储。",
     "codexCode": "",
-    "rejectionIndex": 4,
+    "rejectionIndex": 5,
     "bg": "#fff8d9",
-    "updatedAt": "2026-12-13",
+    "updatedAt": "2026-12-17",
     "currentJournal": "Brain Informatics",
     "similarity": "8.6%",
     "qualityRisk": "",
@@ -1433,7 +1433,7 @@
     "correspondingAuthors": [
       "Han Xueping"
     ],
-    "situation": "内审中。2026-12-13 通过 Springer Nature 投稿系统提交至 Brain Informatics（SpringerOpen），Submission ID 6a6317f2-6ae3-4254-90be-00b0ad92baad（v.1），Article type Research，评审模式单盲。门户状态 Submission received → Technical check in progress。该刊为 Ei Compendex + Scopus + ESCI 收录，ESCI 在计算机人工智能与神经科学两类均为 Q1，CiteScore 12.7，年发文量 55 篇（2026，OpenAlex），APC GBP 840 / USD 1140 / EUR 940。投稿前处理：由原 Frontiers 模板转换为 Springer Nature 官方 sn-jnl 模板（sn-mathphys-num.bst 数字引用），摘要 202 词符合期刊 150–250 词要求，72 条参考文献，13 个图 PDF 全部随包上传，本地编译 0 overfull、0 undefined；因单盲评审，正文保留单位名称不做匿名处理。系统内声明：同意支付 APC；无竞争利益；未在他处发表或同时在投；已确认作者资格政策；无第三方版权材料；数据按合理要求提供（受隐私与伦理限制）；有基金——Henan Provincial Federation of Social Sciences and Henan Provincial Economic Group Federation Research Project，Grant ID SKL2022608（与正文 Funding 段一致）；已拒绝 Research Square In Review 预印本发布。作者已由历史 Peng Chao 更正为 Han Xueping（2026-12-13），历史 2026-06 Frontiers in Neurology 1901990 与 Frontiers in Aging Neuroscience 1852729 的拒稿与补料请求保留在 journalTrack 作历史，未重复投往任何已拒期刊。 【2026-12-14 待更正】已提交版本（12-13）声明了基金 Henan Provincial Federation of Social Sciences and Henan Provincial Economic Group Federation Research Project / SKL2022608（正文 Funding、cover letter、系统 Declarations 三处）。按作者 2026-12-14 指示本稿无基金，本地包已改为 Springer 官方无资助声明并重编译（28 页，0 overfull/undefined，PDF 内 0 处 SKL2022608）。投稿后记录已锁定，用户决定等 Technical Check 退回作者时再改；若技术检查未问询则从 submission-details 页联系 Editorial Office。当前状态仍为 Technical check in progress。 【2026-12-14 21:50 复查】Gmail 无 BI 技术检查退回邮件；门户仍为 Submission received → Technical check in progress（Last update 13 December 2026），Notifications 仅 1 条已读的 submitted 通知。基金更正继续等待。",
+    "situation": "内审中。2026-12-13 通过 Springer Nature 投稿系统提交至 Brain Informatics（SpringerOpen），Submission ID 6a6317f2-6ae3-4254-90be-00b0ad92baad（v.1），Article type Research，评审模式单盲。门户状态 Submission received → Technical check in progress。该刊为 Ei Compendex + Scopus + ESCI 收录，ESCI 在计算机人工智能与神经科学两类均为 Q1，CiteScore 12.7，年发文量 55 篇（2026，OpenAlex），APC GBP 840 / USD 1140 / EUR 940。投稿前处理：由原 Frontiers 模板转换为 Springer Nature 官方 sn-jnl 模板（sn-mathphys-num.bst 数字引用），摘要 202 词符合期刊 150–250 词要求，72 条参考文献，13 个图 PDF 全部随包上传，本地编译 0 overfull、0 undefined；因单盲评审，正文保留单位名称不做匿名处理。系统内声明：同意支付 APC；无竞争利益；未在他处发表或同时在投；已确认作者资格政策；无第三方版权材料；数据按合理要求提供（受隐私与伦理限制）；有基金——Henan Provincial Federation of Social Sciences and Henan Provincial Economic Group Federation Research Project，Grant ID SKL2022608（与正文 Funding 段一致）；已拒绝 Research Square In Review 预印本发布。作者已由历史 Peng Chao 更正为 Han Xueping（2026-12-13），历史 2026-06 Frontiers in Neurology 1901990 与 Frontiers in Aging Neuroscience 1852729 的拒稿与补料请求保留在 journalTrack 作历史，未重复投往任何已拒期刊。 【2026-12-14 待更正】已提交版本（12-13）声明了基金 Henan Provincial Federation of Social Sciences and Henan Provincial Economic Group Federation Research Project / SKL2022608（正文 Funding、cover letter、系统 Declarations 三处）。按作者 2026-12-14 指示本稿无基金，本地包已改为 Springer 官方无资助声明并重编译（28 页，0 overfull/undefined，PDF 内 0 处 SKL2022608）。投稿后记录已锁定，用户决定等 Technical Check 退回作者时再改；若技术检查未问询则从 submission-details 页联系 Editorial Office。当前状态仍为 Technical check in progress。 【2026-12-14 21:50 复查】Gmail 无 BI 技术检查退回邮件；门户仍为 Submission received → Technical check in progress（Last update 13 December 2026），Notifications 仅 1 条已读的 submitted 通知。基金更正继续等待。 【2026-12-17 技术检查退回作者修改，需补伦理声明】编辑部邮件（nidhi.bafna@springernature.com，2026-12-16 07:48:03 +0000 = 2026-12-16 15:48 Asia/Shanghai，Gmail messageId 1a27dd2a3ecc4b80）：「Technical Check of your submission has now taken place... 1. Ethics declaration missing. Please ensure that all the necessary declarations are listed in the manuscript... Your submission has been placed back in the menu of the submitting author」，并要求「Do not change anything else in your manuscript」、无需逐点回复，期限为收到邮件起 2 天内 → **2026-12-18 07:48 UTC / 15:48 Asia/Shanghai**。本地已按该刊 SpringerOpen Declarations 结构改好并重新编译：28 页、0 overfull、0 undefined；标题改为 Ethics approval and consent to participate（段首含字面「Ethics declaration:」）、Consent for publication、Data availability、Acknowledgements、Competing interests，正文其余未动。新源码包 kingtou_brain_informatics_20261213/brain_informatics_source_20261217.zip。同批必须一并更正：门户 Declarations 步骤仍记着 2026-12-13 填报的 Grant SKL2022608，按作者 2026-12-14 指示本稿无资助，上传修回件时须改为「无资助」并在说明中披露该更正。修回件尚未上传，等作者确认。修改入口：https://submission.springernature.com/submission/92e7e27b-41f1-4ca3-932c-a61ae3369116",
     "plagiarism": false,
     "impactSort": -1,
     "apc": ""
@@ -2026,7 +2026,7 @@
     "cas": "",
     "xr": "",
     "jcr": "Q1",
-    "impactFactor": "4.5",
+    "impactFactor": "3.8",
     "indexType": "SCIE&SSCI",
     "recommendedJournals": "",
     "authors": "Quan Wen；Mazran Ismail；Muhammad Hafeez Abdul Nasir；Yanting Wu",
@@ -2037,7 +2037,7 @@
     ],
     "situation": "已接受。英文题名为 “An Older HIV-Infected Individual-Centric Framework for Age-Friendly Living Environment Assessment in China: Integrating Topic Modeling, Delphi Consensus, and Hierarchical Needs Analysis”。Submission ID c4ee9984-966a-4c9f-a548-2341676a77aa。2026-08-04 02:00 Asia/Shanghai，腾讯企业邮箱正式接受邮件写明 manuscript has been accepted for publication in BMC Geriatrics；Gmail Spam 有同一接受决定。2026-08-06 Gmail 收到 proofs，并有签署 publishing agreement 的邮件；DOI 为 10.1186/s12877-026-08090-6。论文仓库已同步接受状态，commit 15d95c34785ed70bc4a0144e93fc0bd1a6ab794d。",
     "plagiarism": false,
-    "impactSort": 4.5,
+    "impactSort": 3.8,
     "apc": "原价 EUR 2,340.90 ≈ ¥17,261｜自付 是 ¥17,261｜USM 补助 已申请 RM 8,000（¥13,058）"
   },
   {
@@ -2121,7 +2121,7 @@
     "cas": "",
     "xr": "",
     "jcr": "Q1",
-    "impactFactor": "4.1",
+    "impactFactor": "3.4",
     "indexType": "SCIE&SSCI",
     "recommendedJournals": "",
     "authors": "Quan Wen；Yanting Wu；Frontiers portal 名单如前；最终 LaTeX 不一致：Quan Wen、Dr. Mazran Ismail、Dr. Muhammad Hafeez Abdul Nasir、Yanting Wu，前三位为通讯作者，portal 作者同步请求待处理",
@@ -2130,7 +2130,7 @@
     ],
     "situation": "已接受。Frontiers in Public Health / Aging and Public Health 稿号 1873646，最终英文题名为 “Literature-derived criteria and expert-perceived influence structure for age-friendly living environments among older adults living with HIV in China: a text-mining, fuzzy Delphi, and fuzzy DEMATEL study”。2026-05-06 正式投稿；2026-07-10 06:31 Review Forum 显示 Version 2 提交成功。Version 2 删除因果表述和不受支持的 affiliation-based regional EWM，替换不受支持引用，补充完整 43 项 FDM 表与敏感性分析，并按标准零对角线重算 FDEMATEL。2026-07-16 15:09:11 Asia/Shanghai 收到正式录用邮件 “Fantastic news: your article has been accepted”（Gmail messageId 19f69c222aea8e1c），确认稿件已接受并进入 production；同日收到 Frontiers invoice，2026-07-18 已发送 authorship change form 签名请求。Frontiers portal 当前作者为 Quan Wen（corresponding）、Yanting Wu（non-corresponding）；最终 LaTeX 作者为 Quan Wen、Dr. Mazran Ismail、Dr. Muhammad Hafeez Abdul Nasir、Yanting Wu，前三位为通讯作者，portal 同步仍待处理。最终修订记录在论文仓库 commit 1acc520，录用状态记录在 commit 3dfda39。",
     "plagiarism": false,
-    "impactSort": 4.1,
+    "impactSort": 3.4,
     "apc": "原价 CHF 2,047.50 ≈ ¥16,294｜自付 否（他人付款）｜未申请补助"
   },
   {
@@ -2217,7 +2217,7 @@
     "cas": "",
     "xr": "",
     "jcr": "Q1",
-    "impactFactor": "4.5",
+    "impactFactor": "3.8",
     "indexType": "SCIE&SSCI",
     "recommendedJournals": "",
     "authors": "Quan Wen；Dr. Mazran Ismail；Dr. Muhammad Hafeez Abdul Nasir",
@@ -2228,7 +2228,7 @@
     ],
     "situation": "",
     "plagiarism": false,
-    "impactSort": 4.5,
+    "impactSort": 3.8,
     "apc": "原价 EUR 2,259.90 ≈ ¥16,664｜自付 是 ¥16,664｜USM 补助 已申请 RM 8,000（¥13,058）"
   },
   {
@@ -2250,7 +2250,7 @@
     "cas": "",
     "xr": "",
     "jcr": "Q1",
-    "impactFactor": "2.4",
+    "impactFactor": "2.0",
     "indexType": "SSCI",
     "recommendedJournals": "",
     "authors": "Wenjing Xu；Dr. Mazran Ismail；Syafizal Shahruddin；Wen Quan；Yingrui Li",
@@ -2259,7 +2259,7 @@
     ],
     "situation": "",
     "plagiarism": false,
-    "impactSort": 2.4,
+    "impactSort": 2.0,
     "apc": "官网价 USD 2,400 ≈ ¥16,013（无付款记录）"
   },
   {
