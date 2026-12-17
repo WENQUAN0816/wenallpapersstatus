@@ -42,9 +42,9 @@
 <td valign="top" width="34%">
 <table width="100%">
 <tr><th>状态</th><th>数量</th></tr>
-<tr bgcolor="#f2f2f2" style="background-color:#f2f2f2;"><td>&#9898; 待投稿</td><td>41</td></tr>
-<tr bgcolor="#ffd9ec" style="background-color:#ffd9ec;"><td>&#128150; 需修订</td><td>1</td></tr>
-<tr bgcolor="#fff8d9" style="background-color:#fff8d9;"><td>&#128993; 内审中</td><td>14</td></tr>
+<tr bgcolor="#f2f2f2" style="background-color:#f2f2f2;"><td>&#9898; 待投稿</td><td>42</td></tr>
+<tr bgcolor="#ffd9ec" style="background-color:#ffd9ec;"><td>&#128150; 需修订</td><td>2</td></tr>
+<tr bgcolor="#fff8d9" style="background-color:#fff8d9;"><td>&#128993; 内审中</td><td>12</td></tr>
 <tr bgcolor="#e8f9ee" style="background-color:#e8f9ee;"><td>&#128994; 外审中</td><td>2</td></tr>
 <tr bgcolor="#dbeafe" style="background-color:#dbeafe;"><td>&#9989; 已接受</td><td>15</td></tr>
 <tr><td><strong>合计</strong></td><td><strong>73</strong></td></tr>
@@ -458,6 +458,15 @@
 <td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">5</td>
 </tr>
 
+<tr bgcolor="#f2f2f2" style="background-color:#f2f2f2;">
+<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top; white-space: nowrap;">&#9898;</td>
+<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">历史社区智慧适老化改造策略的居民支持：整合地方依恋与技术接受</td>
+<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">Buildings (Rejected: buildings-4326137) → Buildings (Rejected: buildings-4326224) → Land (Rejected: land-4335735) → Frontiers in Environmental Science (Rejected: 1889154; decision email 2026-09-18 17:53:29 Asia/Shanghai) → Sustainability (Submitted 2026-12-14 03:54 +08:00, ID sustainability-4808118) → Sustainability (Rejected: sustainability-4808118; portal status &quot;Rejected by editor&quot;, verified 2026-12-17 Asia/Shanghai)</td><td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">Sustainability (MDPI SuSy)；稿号 sustainability-4808118。2026-12-14 03:54:01 +08:00 投稿成功（门户当时原文 All steps completed / has been successfully submitted，收稿邮件发至 wenquan@hngm.edu.cn，该邮箱未接入邮件 API）。2026-12-17 21:45 +08:00（Asia/Shanghai）核验 复核 MDPI SuSy 门户：该稿已从 Under processing 移入 Rejected / Withdrawn / Archived 分组，Manuscript Information Overview 状态原文 “Status | Rejected by editor”，Under processing (0)。门户该页未显示拒稿决定日期，只给 Received Date 13 December 2026；拒稿邮件应发至 wenquan@hngm.edu.cn（未接入 API），故拒稿的确切决定时间与编辑部意见原文未能核实，不臆测。账号 wenquan@hngm.edu.cn（密码见 Notion 密码合集 → auth.mdpi.com，不入库）。论文仓库：https://github.com/WENQUAN0816/zhuxuejia-paper-5-smart-age-friendly-retrofit-historic-communities-place-attachment-tech-acceptance（submission_record.md 保留投稿证据；拒稿需在门户/hngm 邮箱补证后再更新）。</td>
+<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">&nbsp;</td>
+<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">&nbsp;</td>
+<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">6</td>
+</tr>
+
 <tr bgcolor="#ffd9ec" style="background-color:#ffd9ec;">
 <td bgcolor="#ffd9ec" style="background-color:#ffd9ec; vertical-align: top; white-space: nowrap;">&#128150;</td>
 <td bgcolor="#ffd9ec" style="background-color:#ffd9ec; vertical-align: top;">基于三维点云特征与 SHAP 可解释集成学习的老年住宅环境跌倒风险空间预测</td>
@@ -465,6 +474,15 @@
 <td bgcolor="#ffd9ec" style="background-color:#ffd9ec; vertical-align: top;">&nbsp;</td>
 <td bgcolor="#ffd9ec" style="background-color:#ffd9ec; vertical-align: top;">&nbsp;</td>
 <td bgcolor="#ffd9ec" style="background-color:#ffd9ec; vertical-align: top;">0</td>
+</tr>
+
+<tr bgcolor="#ffd9ec" style="background-color:#ffd9ec;">
+<td bgcolor="#ffd9ec" style="background-color:#ffd9ec; vertical-align: top; white-space: nowrap;">&#128150;</td>
+<td bgcolor="#ffd9ec" style="background-color:#ffd9ec; vertical-align: top;">遗产街区中老年人的意义建构与地方依恋：结构方程模型框架</td>
+<td bgcolor="#ffd9ec" style="background-color:#ffd9ec; vertical-align: top;">Frontiers in Psychology (Rejected: 1871456; 2026-07-28 15:58 Asia/Shanghai) -&gt; PLOS ONE (Submitted 2026-12-15 02:00 +08:00, ID PONE-D-26-63385) -&gt; PLOS ONE (Edits requested: PONE-D-26-63385; article type must change to Study Protocol / Registered Report Protocol; 2026-12-17 16:26 +08:00, due ~2027-01-07)</td><td bgcolor="#ffd9ec" style="background-color:#ffd9ec; vertical-align: top;">Editorial Manager / PLOS ONE（https://www.editorialmanager.com/pone/）；英文题名：Meaning construction and older adults&#39; place attachment in heritage districts: a structural equation modeling framework；稿号 PONE-D-26-63385（投稿前草稿号 PONE-S-26-83216，docid 1011729）。2026-12-15 02:00:34 +08:00 正式提交；收稿邮件 Gmail messageId 1a275b6a9ae24d6c。2026-12-16 01:49:35 +08:00 门户通过格式基本检查、转 staff editor 政策审查（Gmail 1a27ad2f6a17d4c4，Submission moving to editorial review）。2026-12-17 16:26:40 +08:00 编辑部退回要求修改（Gmail messageId 1a2831c51a7dd6b4，主题 “PLOS One: Edits requested on your submission PONE-D-26-63385 - [EMID:7ed09128eb3b8e71]”），稿件已退回作者账户。要求原文：“We note that you intended to submit a protocol but did not select the correct article type. At this time, please change your manuscript&#39;s article type to Study Protocol or Registered Report Protocol and resubmit.” 期限 21 天（约 2027-01-07 前），逾期自动撤稿；可申请延长至到期后一个月。账号 QUAN WEN（用户名带空格，非邮箱）/ wenquan6328@gmail.com，密码见 Notion 密码合集 → PLOS ONE (PONE) — Editorial Manager，不入库。</td>
+<td bgcolor="#ffd9ec" style="background-color:#ffd9ec; vertical-align: top;"></td>
+<td bgcolor="#ffd9ec" style="background-color:#ffd9ec; vertical-align: top;">&nbsp;</td>
+<td bgcolor="#ffd9ec" style="background-color:#ffd9ec; vertical-align: top;">1</td>
 </tr>
 
 <tr bgcolor="#fff8d9" style="background-color:#fff8d9;">
@@ -487,17 +505,8 @@
 
 <tr bgcolor="#fff8d9" style="background-color:#fff8d9;">
 <td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top; white-space: nowrap;">&#128993;</td>
-<td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">遗产街区中老年人的意义建构与地方依恋：结构方程模型框架</td>
-<td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">Frontiers in Psychology (Rejected: 1871456; 2026-07-28 15:58 Asia/Shanghai) -&gt; PLOS ONE (Submitted 2026-12-15 02:00 +08:00, ID PONE-D-26-63385)</td><td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">Editorial Manager / PLOS ONE（https://www.editorialmanager.com/pone/）；英文题名：Meaning construction and older adults&#39; place attachment in heritage districts: a structural equation modeling framework；稿号 PONE-D-26-63385（投稿前草稿号 PONE-S-26-83216，docid 1011729）；2026-12-15 02:00:34 +08:00（Asia/Shanghai）正式提交；门户 Submissions Being Processed for Author 状态原文 Manuscript Submitted to Journal，Initial Date Submitted Dec 14 2026 1:00PM（美东渲染，同一时刻）；收稿确认邮件 Gmail messageId 1a275b6a9ae24d6c，主题 Submission Confirmation for PONE-D-26-63385 - [EMID:cb1d789d6f8b6cd1]，服务端 2026-12-14 18:00:34 UTC = 2026-12-15 02:00:34 +08:00；上传 7 文件（cover_letter.pdf=Cover Letter、manuscript_plos_submission.pdf=Manuscript 10 页无内嵌图、Fig1-5.tif=Figure）；Article Type=Research Article；Section=Social and Behavioral Sciences；Subsections=Art and Architecture/Gerontology/Urban studies；作者序 Xuejia Zhu → Quan Wen（唯一通讯，ORCID 0009-0005-3975-8104）→ Suebsiri Saelee；基金=Education Department of Henan Province（无批准号）；APC 报价 $2,477 USD 已确认但未付款（接受后开票）；证据 confirmation_submitted_20261215.png / submission_package_20261214/em_generated_PONE-D-26-63385.pdf；论文仓库提交 f6e1749（main，local=origin=ls-remote）；登录账号 QUAN WEN / wenquan6328@gmail.com（见 Notion 密码合集）；未存储密码。</td>
-<td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">2026-12-15 02:00:34 +08:00（Asia/Shanghai）：PLOS ONE（Editorial Manager）正式提交完成，稿号 PONE-D-26-63385。提交前核对：期刊 pone（非其他刊）、标题与 Z2 一致、作者序 Zhu → Wen（唯一通讯，ORCID 0009-0005-3975-8104）→ Saelee、7 个文件（Manuscript 10 页无内嵌图 + 5 个 600dpi TIFF 图 + cover letter）、Funding=Education Department of Henan Province 无批准号、EM 生成 PDF 22 页已阅（6 元数据 + 1 cover letter + 10 正文行号 1-341 + 5 图页，References [1]-[33]）。门户状态 Manuscript Submitted to Journal；收稿确认邮件已收到（Gmail 1a275b6a9ae24d6c）。坑1：Additional Information 页需二次 Proceed 才把 section 状态由 missing 翻成 Completed；坑2：Publication Charges 页的 apcViewed 门槛必须打开 APC 报价并点 I agree to pay the publication fee（仅费用确认，未填任何付款资料）。待用户手工事项：① 在 EM 账户内正式关联/认证 ORCID 0009-0005-3975-8104（PLOS ONE 要求通讯作者有认证 ORCID，编辑部不能代填）；② APC $2,477 USD 接受后开票再付；③ technical check 结果等邮件，PLOS 节假日 2026-12-21 至 2027-01-04 处理延迟。历史：Frontiers in Psychology 稿号 1871456，2026-07-28 拒稿。论文仓库提交 f6e1749（main，local=origin）。</td>
-<td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">&nbsp;</td>
-<td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">1</td>
-</tr>
-
-<tr bgcolor="#fff8d9" style="background-color:#fff8d9;">
-<td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top; white-space: nowrap;">&#128993;</td>
 <td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">从空间符号到社会实践：适老文化主题建筑空间意义建构的动态框架</td>
-<td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">Buildings (Rejected: ID unavailable; user confirmation 2026-08-10 05:08:42 +08:00) -&gt; SAGE Open (Submitted 2026-12-14 04:08 +08:00, ID SO-26-17771)</td><td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">ScholarOne Manuscripts / SAGE Open（https://mc.manuscriptcentral.com/sageopen）；英文题名：From Spatial Symbols to Social Practice: A Dynamic Framework for Meaning Construction in Age-Friendly Culturally Themed Architectural Spaces；稿号 SO-26-17771；2026-12-14 04:08:18 +08:00（Asia/Shanghai）正式提交，门户确认页原文「Thank you for your submission / Submitted to: Sage Open / Manuscript ID: SO-26-17771 / Authors: Zhu, Xuejia; WEN, QUAN; Saelee, Suebsiri」，Date Submitted 显示 13-Dec-2026（门户美东日期，与 04:08 +08:00 同一时刻）；Author Dashboard → Submitted Manuscripts 状态原文 Initial Checklist（ADM: Editorial Office, SAGE Open）；收稿确认邮件 Gmail messageId 1a27105094ef9d26（主题「Sage Open  SO-26-17771」，服务端 2026-12-13 20:08:04 UTC = 2026-12-14 04:08:04 +08:00，收件人三位作者）；上传 8 文件（manuscript.tex 双盲匿名版主文 + sagej.cls + 5&#215;600dpi PNG 图 + title_page_sage.docx），基金=Education Department of Henan Province（无批准号）；APC 知悉已勾选（$2400 与官方一致）；双盲期刊：完整署名版 manuscript_sage.tex 留仓库未上传；证据 confirmation_submitted_20261214.png / confirmation_page_20261214.json / dashboard_submitted_status_20261214.png / pre_submit_step6_20261214.png / proof_S1_20261214.pdf；论文仓库提交 1325682226c4b08ab7828acd09e142bb643066f7（main，local=origin=ls-remote）；登录账号 wenquan6328@gmail.com（见 Notion 密码合集）；未存储密码。</td>
+<td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">Buildings (Rejected: ID unavailable; user confirmation 2026-08-10 05:08:42 +08:00) -&gt; SAGE Open (Submitted 2026-12-14 04:08 +08:00, ID SO-26-17771)</td><td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">ScholarOne Manuscripts / SAGE Open（https://mc.manuscriptcentral.com/sageopen）；英文题名：From Spatial Symbols to Social Practice: A Dynamic Framework for Meaning Construction in Age-Friendly Culturally Themed Architectural Spaces；稿号 SO-26-17771；2026-12-14 04:08:18 +08:00（Asia/Shanghai）正式提交，门户确认页原文「Thank you for your submission / Submitted to: Sage Open / Manuscript ID: SO-26-17771 / Authors: Zhu, Xuejia; WEN, QUAN; Saelee, Suebsiri」，Date Submitted 显示 13-Dec-2026（门户美东日期，与 04:08 +08:00 同一时刻）；Author Dashboard → Submitted Manuscripts 状态原文 Initial Checklist（ADM: Editorial Office, SAGE Open）；收稿确认邮件 Gmail messageId 1a27105094ef9d26（主题「Sage Open  SO-26-17771」，服务端 2026-12-13 20:08:04 UTC = 2026-12-14 04:08:04 +08:00，收件人三位作者）；上传 8 文件（manuscript.tex 双盲匿名版主文 + sagej.cls + 5&#215;600dpi PNG 图 + title_page_sage.docx），基金=Education Department of Henan Province（无批准号）；APC 知悉已勾选（$2400 与官方一致）；双盲期刊：完整署名版 manuscript_sage.tex 留仓库未上传；证据 confirmation_submitted_20261214.png / confirmation_page_20261214.json / dashboard_submitted_status_20261214.png / pre_submit_step6_20261214.png / proof_S1_20261214.pdf；论文仓库提交 1325682226c4b08ab7828acd09e142bb643066f7（main，local=origin=ls-remote）；登录账号 wenquan6328@gmail.com（见 Notion 密码合集）；未存储密码。 2026-12-17 21:45 +08:00（Asia/Shanghai）核验 复核 ScholarOne Author Center → Submitted Manuscripts：仍 1 条，ID SO-26-17771，STATUS 原文 “Initial Checklist”，Created/Submitted 13-Dec-2026，尚未进入送审；另有 1 条与本稿无关的 2026-08-11 草稿。</td>
 <td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">2026-12-14 04:08:18 +08:00（Asia/Shanghai）：SAGE Open（ScholarOne Manuscripts）正式提交完成，稿号 SO-26-17771。提交前最后一次门禁核对全部通过：期刊为 sageopen（非其他刊）、Manuscript Title 与 Z1 一致、作者顺序 Zhu, Xuejia → WEN, QUAN → Saelee, Suebsiri（Wen 为登录/投稿作者、唯一通讯）、文件清单正好 8 个且 manuscript.tex 排第一（Main Document）、Funding=Education Department of Henan Province 无批准号、服务器 10 页 proof 已阅（Anonymous&#215;4、无署名泄漏、图1-5与32条参考文献齐全）。门户状态 Initial Checklist；收稿确认邮件已收到（Gmail 1a27105094ef9d26）。期刊信息：SAGE Open，SSCI/ESCI 综合社科 OA 刊，Double anonymized 双盲审稿，APC $2400（与官方指南一致）。待用户手工事项：① 在 ScholarOne 账户内用「Associate your existing ORCID ID」正式关联 ORCID 0009-0005-3975-8104（编辑部明确表示不能代填）；② 决定 ScholarOne 账户邮箱（wenquan6328@gmail.com）与 title page 通讯邮箱（wenquan@student.usm.my）的取舍，如需改用 USM 邮箱请在账户内修改并通知编辑部引用 SO-26-17771。2026-12-13 用户裁决署名与基金：第一作者 Xuejia Zhu，第二作者兼唯一通讯 Quan Wen（USM SHBP + 河南工贸双机构），第三作者 Suebsiri Saelee。Funding=河南省教育厅人文社会科学研究项目青年项目（黄河国家文化公园文化遗产价值重构与活化路径研究），无批准号。本稿为纯概念框架稿，未报告任何实证数据；逆向项目 E:\NX\1213ZX1从空间符号到社会实践NX数据 未被打开/引用/写入。历史：Buildings 2026-08-10 用户确认拒稿；2026-05-03 曾准备 Buildings 本地投稿包。论文仓库提交 1325682226c4b08ab7828acd09e142bb643066f7（main，local=origin）。</td>
 <td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">&nbsp;</td>
 <td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">1</td>
@@ -519,15 +528,6 @@
 <td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">submit.editorialmanager.com（ADVEI）；EM 账号 2026-12-13 04:50 注册，用户名 wenquan@hngm.edu.cn（密码经邮件重置链接设置，未落账存储）。未存储密码。</td>
 <td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">0</td>
 <td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">2</td>
-</tr>
-
-<tr bgcolor="#fff8d9" style="background-color:#fff8d9;">
-<td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top; white-space: nowrap;">&#128993;</td>
-<td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">历史社区智慧适老化改造策略的居民支持：整合地方依恋与技术接受</td>
-<td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">Buildings (Rejected: buildings-4326137) → Buildings (Rejected: buildings-4326224) → Land (Rejected: land-4335735) → Frontiers in Environmental Science (Rejected: 1889154; decision email 2026-09-18 17:53:29 Asia/Shanghai) → Sustainability (Submitted 2026-12-14 03:54 +08:00, ID sustainability-4808118)</td><td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">Sustainability (MDPI SuSy)；稿号 sustainability-4808118；2026-12-14 03:54:01 Asia/Shanghai 正式提交，门户确认页原文「All steps completed / Your manuscript (Manuscript ID: sustainability-4808118) has been successfully submitted」；Submitted Manuscripts 列表状态 Pending review（内审中）。账号 wenquan@hngm.edu.cn（MDPI 全站统一，凭据见 Notion 密码合集，未入库）。确认邮件投递该 hngm 邮箱，未接入邮件 API，需用户自查。 历史门户与账户资料（保留原验证时间，不表示本次已重新核验门户）：Frontiers submission portal / My Frontiers / Frontiers in Environmental Science；稿号 1889154；2026-05-23 18:13 Asia/Shanghai 收到正式投稿确认。2026-09-18 17:53:29 Asia/Shanghai 收到拒稿邮件（Gmail messageId 1a0b3ef8be92a2b3）。Frontiers 账号显示名 Quan Wen；注册邮箱 wenquan@student.usm.my；ORCID 0009-0005-3975-8104；未存储密码。</td>
-<td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">&nbsp;</td>
-<td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">&nbsp;</td>
-<td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">4</td>
 </tr>
 
 <tr bgcolor="#fff8d9" style="background-color:#fff8d9;">
