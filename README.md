@@ -42,9 +42,9 @@
 <td valign="top" width="34%">
 <table width="100%">
 <tr><th>状态</th><th>数量</th></tr>
-<tr bgcolor="#f2f2f2" style="background-color:#f2f2f2;"><td>&#9898; 待投稿</td><td>36</td></tr>
+<tr bgcolor="#f2f2f2" style="background-color:#f2f2f2;"><td>&#9898; 待投稿</td><td>40</td></tr>
 <tr bgcolor="#ffd9ec" style="background-color:#ffd9ec;"><td>&#128150; 需修订</td><td>1</td></tr>
-<tr bgcolor="#fff8d9" style="background-color:#fff8d9;"><td>&#128993; 内审中</td><td>19</td></tr>
+<tr bgcolor="#fff8d9" style="background-color:#fff8d9;"><td>&#128993; 内审中</td><td>15</td></tr>
 <tr bgcolor="#e8f9ee" style="background-color:#e8f9ee;"><td>&#128994; 外审中</td><td>2</td></tr>
 <tr bgcolor="#dbeafe" style="background-color:#dbeafe;"><td>&#9989; 已接受</td><td>15</td></tr>
 <tr><td><strong>合计</strong></td><td><strong>73</strong></td></tr>
@@ -413,6 +413,42 @@
 <td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">0</td>
 </tr>
 
+<tr bgcolor="#f2f2f2" style="background-color:#f2f2f2;">
+<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top; white-space: nowrap;">&#9898;</td>
+<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">用于自动代码审查评论生成的上下文与结构特征融合混合 Transformer-MLP 模型</td>
+<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">Software: Practice and Experience (Rejected: 3978540; 2026-09-15) → Algorithms (Declined: algorithms-4806350; 2026-12-14) → Computers (Submitted: computers-4813039; 2026-12-15) → Computers (Declined: computers-4813039; 2026-12-16)</td><td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">【投稿系统账号】用户名：xuepinghan118@gmail.com（SuSy 无独立用户名，以邮箱登录）；注册邮箱（投稿系统个人信息）：xuepinghan118@gmail.com；ORCID：未绑定；系统作者：Xueping Han；与 LaTeX 作者：一致。</td>
+<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">用户名：xuepinghan118@gmail.com（SuSy 无独立用户名，以邮箱登录）；注册邮箱：xuepinghan118@gmail.com；ORCID：未绑定；系统个人信息作者：Xueping Han。投稿系统：MDPI SuSy（https://susy.mdpi.com/）；投稿系统用户名/登录标识：xuepinghan118@gmail.com（SuSy 无独立用户名，以邮箱登录，页面右上角显示同一邮箱）；投稿系统注册邮箱（Primary Email）：xuepinghan118@gmail.com；投稿系统个人信息：Xueping Han，Title=Prof.，Affiliation=Henan Vocational and Technical College，Country=China，Time Zone=UTC+08:00；ORCID：未绑定（Profile 页 ORCID 栏显示 “Create or connect your ORCID iD”，五篇投稿作者记录 ORCID 字段均为空）；稿件作者：Xueping Han（单作者、通讯作者，xuepinghan118@gmail.com）；作者一致性：投稿系统账号 / 系统个人信息 / 稿件作者为同一人同一邮箱，无不一致；密码：见 Notion 密码合集 → MDPI，未在本仓库存储。2026-12-15 19:35:31（Asia/Shanghai）投稿 Computers，稿号 computers-4813039（前次为 Algorithms algorithms-4806350，2026-12-14 桌面拒稿）。</td>
+<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">01a01717-398a-70c3-b411-f1736601a234</td>
+<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">4</td>
+</tr>
+
+<tr bgcolor="#f2f2f2" style="background-color:#f2f2f2;">
+<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top; white-space: nowrap;">&#9898;</td>
+<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">DHA-BiGRU：用于自动代码审查评论分类的双注意力层次门控 BiGRU</td>
+<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">Software Testing, Verification and Reliability (Rejected: 2654260; 2026-06-22) → Computers (Submitted: computers-4806346; 2026-12-13) → Computers (Declined: computers-4806346; 2026-12-16)</td><td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">【投稿系统账号】用户名：xuepinghan118@gmail.com（SuSy 无独立用户名，以邮箱登录）；注册邮箱（投稿系统个人信息）：xuepinghan118@gmail.com；ORCID：未绑定；系统作者：Xueping Han；与 LaTeX 作者：一致。MDPI SuSy；期刊：Computers；Section：AI-Driven Innovations；稿号/Submission ID：computers-4806346；Article type：Article；投稿时间：2026-12-13 04:42:04 Asia/Shanghai（确认邮件 Date 头 2026-12-12 21:xx +0100 换算）；确认邮件：computers@mdpi.com → xuepinghan118@gmail.com，主题 [Computers] Manuscript ID: computers-4806346 - Submission Received；APC：1800 CHF（Invoice responsibility: Individual，CHF 结算）；投稿版本：manuscript_mdpi.tex / manuscript_mdpi.pdf（MDPI 官方 mdpi.cls + mdpi.bst，摘要 ≤200 词，六项声明齐备），仓库 commit 95c4fd6；论文仓库：https://github.com/WENQUAN0816/han-DHA-BiGRU；证据：仓库 mdpi_submission/ 下 confirmation_20261213.png、confirmation_text.txt、submission_record.md；README.md 含投稿系统账号信息；未存储密码、cookie、token 或会话。</td>
+<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">用户名：xuepinghan118@gmail.com（SuSy 无独立用户名，以邮箱登录）；注册邮箱：xuepinghan118@gmail.com；ORCID：未绑定；系统个人信息作者：Xueping Han。投稿系统：MDPI SuSy（https://susy.mdpi.com/）；投稿系统用户名/登录标识：xuepinghan118@gmail.com（SuSy 无独立用户名，以邮箱登录，页面右上角显示同一邮箱）；投稿系统注册邮箱（Primary Email）：xuepinghan118@gmail.com；投稿系统个人信息：Xueping Han，Title=Prof.，Affiliation=Henan Vocational and Technical College，Country=China，Time Zone=UTC+08:00；ORCID：未绑定（Profile 页 ORCID 栏显示 “Create or connect your ORCID iD”，五篇投稿作者记录 ORCID 字段均为空）；稿件作者：Xueping Han（单作者、通讯作者，xuepinghan118@gmail.com）；作者一致性：投稿系统账号 / 系统个人信息 / 稿件作者为同一人同一邮箱，无不一致；密码：见 Notion 密码合集 → MDPI，未在本仓库存储。</td>
+<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">01a01717-398a-70c3-b411-f1736601a234</td>
+<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">3</td>
+</tr>
+
+<tr bgcolor="#f2f2f2" style="background-color:#f2f2f2;">
+<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top; white-space: nowrap;">&#9898;</td>
+<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">LLM 生成测试用例优化：AI 辅助软件测试中的质量缺陷表征与缓解</td>
+<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">Software Testing, Verification and Reliability (Rejected: 3670125; 2026-06-22) → Information (Submitted: information-4806328; 2026-12-13) → Information (Declined: information-4806328; 2026-12-16)</td><td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">【投稿系统账号】用户名：xuepinghan118@gmail.com（SuSy 无独立用户名，以邮箱登录）；注册邮箱（投稿系统个人信息）：xuepinghan118@gmail.com；ORCID：未绑定；系统作者：Xueping Han；与 LaTeX 作者：一致。MDPI SuSy；期刊：Information；Section：Artificial Intelligence；稿号/Submission ID：information-4806328；Article type：Article；投稿时间：2026-12-13 04:27:56 Asia/Shanghai（确认邮件 Date 头 2026-12-12 21:xx +0100 换算）；确认邮件：information@mdpi.com → xuepinghan118@gmail.com，主题 [Information] Manuscript ID: information-4806328 - Submission Received；APC：1800 CHF（Invoice responsibility: Individual，CHF 结算）；投稿版本：manuscript_mdpi.tex / manuscript_mdpi.pdf（MDPI 官方 mdpi.cls + mdpi.bst，摘要 ≤200 词，六项声明齐备），仓库 commit 9d20616；论文仓库：https://github.com/WENQUAN0816/han-LLM-Test-Refinement；证据：仓库 mdpi_submission/ 下 confirmation_20261213.png、confirmation_text.txt、submission_record.md；README.md 含投稿系统账号信息；未存储密码、cookie、token 或会话。</td>
+<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">用户名：xuepinghan118@gmail.com（SuSy 无独立用户名，以邮箱登录）；注册邮箱：xuepinghan118@gmail.com；ORCID：未绑定；系统个人信息作者：Xueping Han。投稿系统：MDPI SuSy（https://susy.mdpi.com/）；投稿系统用户名/登录标识：xuepinghan118@gmail.com（SuSy 无独立用户名，以邮箱登录，页面右上角显示同一邮箱）；投稿系统注册邮箱（Primary Email）：xuepinghan118@gmail.com；投稿系统个人信息：Xueping Han，Title=Prof.，Affiliation=Henan Vocational and Technical College，Country=China，Time Zone=UTC+08:00；ORCID：未绑定（Profile 页 ORCID 栏显示 “Create or connect your ORCID iD”，五篇投稿作者记录 ORCID 字段均为空）；稿件作者：Xueping Han（单作者、通讯作者，xuepinghan118@gmail.com）；作者一致性：投稿系统账号 / 系统个人信息 / 稿件作者为同一人同一邮箱，无不一致；密码：见 Notion 密码合集 → MDPI，未在本仓库存储。</td>
+<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">01a01717-398a-70c3-b411-f1736601a234</td>
+<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">3</td>
+</tr>
+
+<tr bgcolor="#f2f2f2" style="background-color:#f2f2f2;">
+<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top; white-space: nowrap;">&#9898;</td>
+<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">基于大语言模型苏格拉底式推理的可解释自动代码审查</td>
+<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">Software: Practice and Experience (Rejected: 1936445; 2026-09-15) → Computers (Submitted: computers-4806348; 2026-12-13) → Computers (Declined: computers-4806348; 2026-12-16)</td><td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">【投稿系统账号】用户名：xuepinghan118@gmail.com（SuSy 无独立用户名，以邮箱登录）；注册邮箱（投稿系统个人信息）：xuepinghan118@gmail.com；ORCID：未绑定；系统作者：Xueping Han；与 LaTeX 作者：一致。MDPI SuSy；期刊：Computers；Section：AI-Driven Innovations；稿号/Submission ID：computers-4806348；Article type：Article；投稿时间：2026-12-13 04:43:46 Asia/Shanghai（确认邮件 Date 头 2026-12-12 21:xx +0100 换算）；确认邮件：computers@mdpi.com → xuepinghan118@gmail.com，主题 [Computers] Manuscript ID: computers-4806348 - Submission Received；APC：1800 CHF（Invoice responsibility: Individual，CHF 结算）；投稿版本：manuscript_mdpi.tex / manuscript_mdpi.pdf（MDPI 官方 mdpi.cls + mdpi.bst，摘要 ≤200 词，六项声明齐备），仓库 commit 755f190；论文仓库：https://github.com/WENQUAN0816/han-Explainable-Debugging；证据：仓库 mdpi_submission/ 下 confirmation_20261213.png、confirmation_text.txt、submission_record.md；README.md 含投稿系统账号信息；未存储密码、cookie、token 或会话。</td>
+<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">用户名：xuepinghan118@gmail.com（SuSy 无独立用户名，以邮箱登录）；注册邮箱：xuepinghan118@gmail.com；ORCID：未绑定；系统个人信息作者：Xueping Han。投稿系统：MDPI SuSy（https://susy.mdpi.com/）；投稿系统用户名/登录标识：xuepinghan118@gmail.com（SuSy 无独立用户名，以邮箱登录，页面右上角显示同一邮箱）；投稿系统注册邮箱（Primary Email）：xuepinghan118@gmail.com；投稿系统个人信息：Xueping Han，Title=Prof.，Affiliation=Henan Vocational and Technical College，Country=China，Time Zone=UTC+08:00；ORCID：未绑定（Profile 页 ORCID 栏显示 “Create or connect your ORCID iD”，五篇投稿作者记录 ORCID 字段均为空）；稿件作者：Xueping Han（单作者、通讯作者，xuepinghan118@gmail.com）；作者一致性：投稿系统账号 / 系统个人信息 / 稿件作者为同一人同一邮箱，无不一致；密码：见 Notion 密码合集 → MDPI，未在本仓库存储。</td>
+<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">01a01717-398a-70c3-b411-f1736601a234</td>
+<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">3</td>
+</tr>
+
 <tr bgcolor="#ffd9ec" style="background-color:#ffd9ec;">
 <td bgcolor="#ffd9ec" style="background-color:#ffd9ec; vertical-align: top; white-space: nowrap;">&#128150;</td>
 <td bgcolor="#ffd9ec" style="background-color:#ffd9ec; vertical-align: top;">基于三维点云特征与 SHAP 可解释集成学习的老年住宅环境跌倒风险空间预测</td>
@@ -429,15 +465,6 @@
 <td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">投稿系统：Elsevier Editorial Manager / BSPC；用户名：QWen-449；投稿系统注册邮箱（Update My Information 页实测）：wenquan@student.usm.my；系统个人信息：Quan Wen（firstname Quan / lastname Wen），Institution=Universiti Sains Malaysia，无 Title/Degree 填写；ORCID：未绑定（Update My Information 页 orcid 字段为空、orcidAuthenticated=False，仅有 Fetch/Register 按钮）；系统作者列表：Quan Wen（corresponding）→ Yanting Wu → Mazran Ismail → Muhammad Hafeez Abdul Nasir，与 LaTeX（title_page / manuscript \author 顺序）一致，无需差异标注。注意：同一期刊下另存在 SSO 身份 QUAN WEN / wenquan6328@gmail.com 的独立 EM 账户（无修订记录），勿混淆。QWen-449 密码不在 Notion 密码合集与本地清单中，历次均由用户手动登录（EM 连错 5 次锁号，勿猜测）。核对时间 2026-12-15。</td>
 <td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">&nbsp;</td>
 <td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">0</td>
-</tr>
-
-<tr bgcolor="#fff8d9" style="background-color:#fff8d9;">
-<td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top; white-space: nowrap;">&#128993;</td>
-<td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">用于自动代码审查评论生成的上下文与结构特征融合混合 Transformer-MLP 模型</td>
-<td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">Software: Practice and Experience (Rejected: 3978540; 2026-09-15) → Algorithms (Declined: algorithms-4806350; 2026-12-14) → Computers (Submitted: computers-4813039; 2026-12-15)</td><td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">【投稿系统账号】用户名：xuepinghan118@gmail.com（SuSy 无独立用户名，以邮箱登录）；注册邮箱（投稿系统个人信息）：xuepinghan118@gmail.com；ORCID：未绑定；系统作者：Xueping Han；与 LaTeX 作者：一致。</td>
-<td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">用户名：xuepinghan118@gmail.com（SuSy 无独立用户名，以邮箱登录）；注册邮箱：xuepinghan118@gmail.com；ORCID：未绑定；系统个人信息作者：Xueping Han。投稿系统：MDPI SuSy（https://susy.mdpi.com/）；投稿系统用户名/登录标识：xuepinghan118@gmail.com（SuSy 无独立用户名，以邮箱登录，页面右上角显示同一邮箱）；投稿系统注册邮箱（Primary Email）：xuepinghan118@gmail.com；投稿系统个人信息：Xueping Han，Title=Prof.，Affiliation=Henan Vocational and Technical College，Country=China，Time Zone=UTC+08:00；ORCID：未绑定（Profile 页 ORCID 栏显示 “Create or connect your ORCID iD”，五篇投稿作者记录 ORCID 字段均为空）；稿件作者：Xueping Han（单作者、通讯作者，xuepinghan118@gmail.com）；作者一致性：投稿系统账号 / 系统个人信息 / 稿件作者为同一人同一邮箱，无不一致；密码：见 Notion 密码合集 → MDPI，未在本仓库存储。2026-12-15 19:35:31（Asia/Shanghai）投稿 Computers，稿号 computers-4813039（前次为 Algorithms algorithms-4806350，2026-12-14 桌面拒稿）。</td>
-<td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">01a01717-398a-70c3-b411-f1736601a234</td>
-<td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">2</td>
 </tr>
 
 <tr bgcolor="#fff8d9" style="background-color:#fff8d9;">
@@ -510,33 +537,6 @@
 <td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">用户名：xuepinghan118@gmail.com（SuSy 无独立用户名，以邮箱登录）；注册邮箱：xuepinghan118@gmail.com；ORCID：未绑定；系统个人信息作者：Xueping Han。投稿系统：MDPI SuSy（https://susy.mdpi.com/）；投稿系统用户名/登录标识：xuepinghan118@gmail.com（SuSy 无独立用户名，以邮箱登录，页面右上角显示同一邮箱）；投稿系统注册邮箱（Primary Email）：xuepinghan118@gmail.com；投稿系统个人信息：Xueping Han，Title=Prof.，Affiliation=Henan Vocational and Technical College，Country=China，Time Zone=UTC+08:00；ORCID：未绑定（Profile 页 ORCID 栏显示 “Create or connect your ORCID iD”，五篇投稿作者记录 ORCID 字段均为空）；稿件作者：Xueping Han（单作者、通讯作者，xuepinghan118@gmail.com）；作者一致性：投稿系统账号 / 系统个人信息 / 稿件作者为同一人同一邮箱，无不一致；密码：见 Notion 密码合集 → MDPI，未在本仓库存储。</td>
 <td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">01a01717-398a-70c3-b411-f1736601a234</td>
 <td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">3</td>
-</tr>
-
-<tr bgcolor="#fff8d9" style="background-color:#fff8d9;">
-<td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top; white-space: nowrap;">&#128993;</td>
-<td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">DHA-BiGRU：用于自动代码审查评论分类的双注意力层次门控 BiGRU</td>
-<td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">Software Testing, Verification and Reliability (Rejected: 2654260; 2026-06-22) → Computers (Submitted: computers-4806346; 2026-12-13)</td><td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">【投稿系统账号】用户名：xuepinghan118@gmail.com（SuSy 无独立用户名，以邮箱登录）；注册邮箱（投稿系统个人信息）：xuepinghan118@gmail.com；ORCID：未绑定；系统作者：Xueping Han；与 LaTeX 作者：一致。MDPI SuSy；期刊：Computers；Section：AI-Driven Innovations；稿号/Submission ID：computers-4806346；Article type：Article；投稿时间：2026-12-13 04:42:04 Asia/Shanghai（确认邮件 Date 头 2026-12-12 21:xx +0100 换算）；确认邮件：computers@mdpi.com → xuepinghan118@gmail.com，主题 [Computers] Manuscript ID: computers-4806346 - Submission Received；APC：1800 CHF（Invoice responsibility: Individual，CHF 结算）；投稿版本：manuscript_mdpi.tex / manuscript_mdpi.pdf（MDPI 官方 mdpi.cls + mdpi.bst，摘要 ≤200 词，六项声明齐备），仓库 commit 95c4fd6；论文仓库：https://github.com/WENQUAN0816/han-DHA-BiGRU；证据：仓库 mdpi_submission/ 下 confirmation_20261213.png、confirmation_text.txt、submission_record.md；README.md 含投稿系统账号信息；未存储密码、cookie、token 或会话。</td>
-<td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">用户名：xuepinghan118@gmail.com（SuSy 无独立用户名，以邮箱登录）；注册邮箱：xuepinghan118@gmail.com；ORCID：未绑定；系统个人信息作者：Xueping Han。投稿系统：MDPI SuSy（https://susy.mdpi.com/）；投稿系统用户名/登录标识：xuepinghan118@gmail.com（SuSy 无独立用户名，以邮箱登录，页面右上角显示同一邮箱）；投稿系统注册邮箱（Primary Email）：xuepinghan118@gmail.com；投稿系统个人信息：Xueping Han，Title=Prof.，Affiliation=Henan Vocational and Technical College，Country=China，Time Zone=UTC+08:00；ORCID：未绑定（Profile 页 ORCID 栏显示 “Create or connect your ORCID iD”，五篇投稿作者记录 ORCID 字段均为空）；稿件作者：Xueping Han（单作者、通讯作者，xuepinghan118@gmail.com）；作者一致性：投稿系统账号 / 系统个人信息 / 稿件作者为同一人同一邮箱，无不一致；密码：见 Notion 密码合集 → MDPI，未在本仓库存储。</td>
-<td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">01a01717-398a-70c3-b411-f1736601a234</td>
-<td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">1</td>
-</tr>
-
-<tr bgcolor="#fff8d9" style="background-color:#fff8d9;">
-<td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top; white-space: nowrap;">&#128993;</td>
-<td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">LLM 生成测试用例优化：AI 辅助软件测试中的质量缺陷表征与缓解</td>
-<td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">Software Testing, Verification and Reliability (Rejected: 3670125; 2026-06-22) → Information (Submitted: information-4806328; 2026-12-13)</td><td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">【投稿系统账号】用户名：xuepinghan118@gmail.com（SuSy 无独立用户名，以邮箱登录）；注册邮箱（投稿系统个人信息）：xuepinghan118@gmail.com；ORCID：未绑定；系统作者：Xueping Han；与 LaTeX 作者：一致。MDPI SuSy；期刊：Information；Section：Artificial Intelligence；稿号/Submission ID：information-4806328；Article type：Article；投稿时间：2026-12-13 04:27:56 Asia/Shanghai（确认邮件 Date 头 2026-12-12 21:xx +0100 换算）；确认邮件：information@mdpi.com → xuepinghan118@gmail.com，主题 [Information] Manuscript ID: information-4806328 - Submission Received；APC：1800 CHF（Invoice responsibility: Individual，CHF 结算）；投稿版本：manuscript_mdpi.tex / manuscript_mdpi.pdf（MDPI 官方 mdpi.cls + mdpi.bst，摘要 ≤200 词，六项声明齐备），仓库 commit 9d20616；论文仓库：https://github.com/WENQUAN0816/han-LLM-Test-Refinement；证据：仓库 mdpi_submission/ 下 confirmation_20261213.png、confirmation_text.txt、submission_record.md；README.md 含投稿系统账号信息；未存储密码、cookie、token 或会话。</td>
-<td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">用户名：xuepinghan118@gmail.com（SuSy 无独立用户名，以邮箱登录）；注册邮箱：xuepinghan118@gmail.com；ORCID：未绑定；系统个人信息作者：Xueping Han。投稿系统：MDPI SuSy（https://susy.mdpi.com/）；投稿系统用户名/登录标识：xuepinghan118@gmail.com（SuSy 无独立用户名，以邮箱登录，页面右上角显示同一邮箱）；投稿系统注册邮箱（Primary Email）：xuepinghan118@gmail.com；投稿系统个人信息：Xueping Han，Title=Prof.，Affiliation=Henan Vocational and Technical College，Country=China，Time Zone=UTC+08:00；ORCID：未绑定（Profile 页 ORCID 栏显示 “Create or connect your ORCID iD”，五篇投稿作者记录 ORCID 字段均为空）；稿件作者：Xueping Han（单作者、通讯作者，xuepinghan118@gmail.com）；作者一致性：投稿系统账号 / 系统个人信息 / 稿件作者为同一人同一邮箱，无不一致；密码：见 Notion 密码合集 → MDPI，未在本仓库存储。</td>
-<td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">01a01717-398a-70c3-b411-f1736601a234</td>
-<td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">1</td>
-</tr>
-
-<tr bgcolor="#fff8d9" style="background-color:#fff8d9;">
-<td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top; white-space: nowrap;">&#128993;</td>
-<td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">基于大语言模型苏格拉底式推理的可解释自动代码审查</td>
-<td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">Software: Practice and Experience (Rejected: 1936445; 2026-09-15) → Computers (Submitted: computers-4806348; 2026-12-13)</td><td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">【投稿系统账号】用户名：xuepinghan118@gmail.com（SuSy 无独立用户名，以邮箱登录）；注册邮箱（投稿系统个人信息）：xuepinghan118@gmail.com；ORCID：未绑定；系统作者：Xueping Han；与 LaTeX 作者：一致。MDPI SuSy；期刊：Computers；Section：AI-Driven Innovations；稿号/Submission ID：computers-4806348；Article type：Article；投稿时间：2026-12-13 04:43:46 Asia/Shanghai（确认邮件 Date 头 2026-12-12 21:xx +0100 换算）；确认邮件：computers@mdpi.com → xuepinghan118@gmail.com，主题 [Computers] Manuscript ID: computers-4806348 - Submission Received；APC：1800 CHF（Invoice responsibility: Individual，CHF 结算）；投稿版本：manuscript_mdpi.tex / manuscript_mdpi.pdf（MDPI 官方 mdpi.cls + mdpi.bst，摘要 ≤200 词，六项声明齐备），仓库 commit 755f190；论文仓库：https://github.com/WENQUAN0816/han-Explainable-Debugging；证据：仓库 mdpi_submission/ 下 confirmation_20261213.png、confirmation_text.txt、submission_record.md；README.md 含投稿系统账号信息；未存储密码、cookie、token 或会话。</td>
-<td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">用户名：xuepinghan118@gmail.com（SuSy 无独立用户名，以邮箱登录）；注册邮箱：xuepinghan118@gmail.com；ORCID：未绑定；系统个人信息作者：Xueping Han。投稿系统：MDPI SuSy（https://susy.mdpi.com/）；投稿系统用户名/登录标识：xuepinghan118@gmail.com（SuSy 无独立用户名，以邮箱登录，页面右上角显示同一邮箱）；投稿系统注册邮箱（Primary Email）：xuepinghan118@gmail.com；投稿系统个人信息：Xueping Han，Title=Prof.，Affiliation=Henan Vocational and Technical College，Country=China，Time Zone=UTC+08:00；ORCID：未绑定（Profile 页 ORCID 栏显示 “Create or connect your ORCID iD”，五篇投稿作者记录 ORCID 字段均为空）；稿件作者：Xueping Han（单作者、通讯作者，xuepinghan118@gmail.com）；作者一致性：投稿系统账号 / 系统个人信息 / 稿件作者为同一人同一邮箱，无不一致；密码：见 Notion 密码合集 → MDPI，未在本仓库存储。</td>
-<td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">01a01717-398a-70c3-b411-f1736601a234</td>
-<td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">1</td>
 </tr>
 
 <tr bgcolor="#fff8d9" style="background-color:#fff8d9;">
