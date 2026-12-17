@@ -478,7 +478,12 @@
   },
   "代码漏洞检测深度学习模型的系统评估：具有多种表示策略的模块化框架": {
     "loginInfo": "投稿系统：Inderscience Submissions / International Journal of Information and Computer Security；投稿系统账号：WENQUAN0817；投稿邮箱：wenquan@student.usm.my；备用邮箱：wenquan6328@gmail.com；投稿系统网址：https://indersciencesubmissions.com/；个人资料名：Quan Wen。未存储密码。",
-    "codexCode": "01a01717-398a-70c3-b411-f1736601a234"
+    "codexCode": "01a01717-398a-70c3-b411-f1736601a234",
+    "authors": "Quan Wen（投稿系统通讯作者，wenquan@student.usm.my）；Xueping Han（投稿系统合著者）【与论文署名不一致：此前按 Xueping Han 单作者登记，2026-12-17 门户核实 IJICS-336943 实为 Quan Wen 一作兼通讯 + Xueping Han 合著，以投稿系统为准】",
+    "correspondingAuthors": [
+      "Quan Wen"
+    ],
+    "updatedAt": "2026-12-17"
   },
   "DHA-BiGRU：用于自动代码审查评论分类的双注意力层次门控 BiGRU": {
     "loginInfo": "用户名：xuepinghan118@gmail.com（SuSy 无独立用户名，以邮箱登录）；注册邮箱：xuepinghan118@gmail.com；ORCID：未绑定；系统个人信息作者：Xueping Han。投稿系统：MDPI SuSy（https://susy.mdpi.com/）；投稿系统用户名/登录标识：xuepinghan118@gmail.com（SuSy 无独立用户名，以邮箱登录，页面右上角显示同一邮箱）；投稿系统注册邮箱（Primary Email）：xuepinghan118@gmail.com；投稿系统个人信息：Xueping Han，Title=Prof.，Affiliation=Henan Vocational and Technical College，Country=China，Time Zone=UTC+08:00；ORCID：未绑定（Profile 页 ORCID 栏显示 “Create or connect your ORCID iD”，五篇投稿作者记录 ORCID 字段均为空）；稿件作者：Xueping Han（单作者、通讯作者，xuepinghan118@gmail.com）；作者一致性：投稿系统账号 / 系统个人信息 / 稿件作者为同一人同一邮箱，无不一致；密码：见 Notion 密码合集 → MDPI，未在本仓库存储。",
