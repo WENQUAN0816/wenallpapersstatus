@@ -1,6 +1,6 @@
 # 全部论文投稿状态
 
-> **最后更新：** 2026-12-17
+> **最后更新：** 2026-12-21
 
 > 前端显示仅保留中文内容；期刊名称保持英文；GitHub 仓库链接不在前端表格显示。
 
@@ -45,9 +45,9 @@
 <td valign="top" width="34%">
 <table width="100%">
 <tr><th>状态</th><th>数量</th></tr>
-<tr bgcolor="#f2f2f2" style="background-color:#f2f2f2;"><td>&#9898; 待投稿</td><td>43</td></tr>
+<tr bgcolor="#f2f2f2" style="background-color:#f2f2f2;"><td>&#9898; 待投稿</td><td>42</td></tr>
 <tr bgcolor="#ffd9ec" style="background-color:#ffd9ec;"><td>&#128150; 需修订</td><td>1</td></tr>
-<tr bgcolor="#fff8d9" style="background-color:#fff8d9;"><td>&#128993; 内审中</td><td>12</td></tr>
+<tr bgcolor="#fff8d9" style="background-color:#fff8d9;"><td>&#128993; 内审中</td><td>13</td></tr>
 <tr bgcolor="#e8f9ee" style="background-color:#e8f9ee;"><td>&#128994; 外审中</td><td>2</td></tr>
 <tr bgcolor="#dbeafe" style="background-color:#dbeafe;"><td>&#9989; 已接受</td><td>15</td></tr>
 <tr><td><strong>合计</strong></td><td><strong>73</strong></td></tr>
@@ -418,15 +418,6 @@
 
 <tr bgcolor="#f2f2f2" style="background-color:#f2f2f2;">
 <td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top; white-space: nowrap;">&#9898;</td>
-<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">用于自动代码审查评论生成的上下文与结构特征融合混合 Transformer-MLP 模型</td>
-<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">Software: Practice and Experience (Rejected: 3978540; 2026-09-15) → Algorithms (Declined: algorithms-4806350; 2026-12-14) → Computers (Submitted: computers-4813039; 2026-12-15) → Computers (Declined: computers-4813039; 2026-12-16)</td><td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">【投稿系统账号】用户名：xuepinghan118@gmail.com（SuSy 无独立用户名，以邮箱登录）；注册邮箱（投稿系统个人信息）：xuepinghan118@gmail.com；ORCID：未绑定；系统作者：Xueping Han；与 LaTeX 作者：一致。</td>
-<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">用户名：xuepinghan118@gmail.com（SuSy 无独立用户名，以邮箱登录）；注册邮箱：xuepinghan118@gmail.com；ORCID：未绑定；系统个人信息作者：Xueping Han。投稿系统：MDPI SuSy（https://susy.mdpi.com/）；投稿系统用户名/登录标识：xuepinghan118@gmail.com（SuSy 无独立用户名，以邮箱登录，页面右上角显示同一邮箱）；投稿系统注册邮箱（Primary Email）：xuepinghan118@gmail.com；投稿系统个人信息：Xueping Han，Title=Prof.，Affiliation=Henan Vocational and Technical College，Country=China，Time Zone=UTC+08:00；ORCID：未绑定（Profile 页 ORCID 栏显示 “Create or connect your ORCID iD”，五篇投稿作者记录 ORCID 字段均为空）；稿件作者：Xueping Han（单作者、通讯作者，xuepinghan118@gmail.com）；作者一致性：投稿系统账号 / 系统个人信息 / 稿件作者为同一人同一邮箱，无不一致；密码：见 Notion 密码合集 → MDPI，未在本仓库存储。2026-12-15 19:35:31（Asia/Shanghai）投稿 Computers，稿号 computers-4813039（前次为 Algorithms algorithms-4806350，2026-12-14 桌面拒稿）。</td>
-<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">01a01717-398a-70c3-b411-f1736601a234</td>
-<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">4</td>
-</tr>
-
-<tr bgcolor="#f2f2f2" style="background-color:#f2f2f2;">
-<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top; white-space: nowrap;">&#9898;</td>
 <td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">DHA-BiGRU：用于自动代码审查评论分类的双注意力层次门控 BiGRU</td>
 <td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">Software Testing, Verification and Reliability (Rejected: 2654260; 2026-06-22) → Computers (Submitted: computers-4806346; 2026-12-13) → Computers (Declined: computers-4806346; 2026-12-16)</td><td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">【投稿系统账号】用户名：xuepinghan118@gmail.com（SuSy 无独立用户名，以邮箱登录）；注册邮箱（投稿系统个人信息）：xuepinghan118@gmail.com；ORCID：未绑定；系统作者：Xueping Han；与 LaTeX 作者：一致。MDPI SuSy；期刊：Computers；Section：AI-Driven Innovations；稿号/Submission ID：computers-4806346；Article type：Article；投稿时间：2026-12-13 04:42:04 Asia/Shanghai（确认邮件 Date 头 2026-12-12 21:xx +0100 换算）；确认邮件：computers@mdpi.com → xuepinghan118@gmail.com，主题 [Computers] Manuscript ID: computers-4806346 - Submission Received；APC：1800 CHF（Invoice responsibility: Individual，CHF 结算）；投稿版本：manuscript_mdpi.tex / manuscript_mdpi.pdf（MDPI 官方 mdpi.cls + mdpi.bst，摘要 ≤200 词，六项声明齐备），仓库 commit 95c4fd6；论文仓库：https://github.com/WENQUAN0816/han-DHA-BiGRU；证据：仓库 mdpi_submission/ 下 confirmation_20261213.png、confirmation_text.txt、submission_record.md；README.md 含投稿系统账号信息；未存储密码、cookie、token 或会话。</td>
 <td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">用户名：xuepinghan118@gmail.com（SuSy 无独立用户名，以邮箱登录）；注册邮箱：xuepinghan118@gmail.com；ORCID：未绑定；系统个人信息作者：Xueping Han。投稿系统：MDPI SuSy（https://susy.mdpi.com/）；投稿系统用户名/登录标识：xuepinghan118@gmail.com（SuSy 无独立用户名，以邮箱登录，页面右上角显示同一邮箱）；投稿系统注册邮箱（Primary Email）：xuepinghan118@gmail.com；投稿系统个人信息：Xueping Han，Title=Prof.，Affiliation=Henan Vocational and Technical College，Country=China，Time Zone=UTC+08:00；ORCID：未绑定（Profile 页 ORCID 栏显示 “Create or connect your ORCID iD”，五篇投稿作者记录 ORCID 字段均为空）；稿件作者：Xueping Han（单作者、通讯作者，xuepinghan118@gmail.com）；作者一致性：投稿系统账号 / 系统个人信息 / 稿件作者为同一人同一邮箱，无不一致；密码：见 Notion 密码合集 → MDPI，未在本仓库存储。</td>
@@ -464,10 +455,20 @@
 <tr bgcolor="#f2f2f2" style="background-color:#f2f2f2;">
 <td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top; white-space: nowrap;">&#9898;</td>
 <td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">历史社区智慧适老化改造策略的居民支持：整合地方依恋与技术接受</td>
-<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">Buildings (Rejected: buildings-4326137) → Buildings (Rejected: buildings-4326224) → Land (Rejected: land-4335735) → Frontiers in Environmental Science (Rejected: 1889154; decision email 2026-09-18 17:53:29 Asia/Shanghai) → Sustainability (Submitted 2026-12-14 03:54 +08:00, ID sustainability-4808118) → Sustainability (Rejected: sustainability-4808118; portal status "Rejected by editor", verified 2026-12-17 Asia/Shanghai) → Frontiers in Psychology (Submission started 2026-12-18)</td><td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">Sustainability (MDPI SuSy)；稿号 sustainability-4808118（2026-12-14 03:54:01 +08:00 投稿成功，2026-12-17 21:45 +08:00 门户核验 “Rejected by editor”）。2026-12-18 改投 Frontiers in Psychology（Conceptual Analysis，Environmental Psychology 版块，B 型 APC CHF 2,600，Harvard 模板）；门户 https://www.frontiersin.org/people/login 停在登录页：本 profile 无 frontiersin 会话，Notion 密码合集仅有他人账号 zhaoyiliang@student.usm.my，本稿历史账号 wenquan@student.usm.my 无存储密码，未猜密码、未注册新账号，等待用户登录。repo commit 265afad。</td>
+<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">Buildings (Rejected: buildings-4326137) → Buildings (Rejected: buildings-4326224) → Land (Rejected: land-4335735) → Frontiers in Environmental Science (Rejected: 1889154; decision email 2026-09-18 17:53:29 Asia/Shanghai) → Sustainability (Submitted 2026-12-14 03:54 +08:00, ID sustainability-4808118) → Sustainability (Rejected: sustainability-4808118; portal status &quot;Rejected by editor&quot;, verified 2026-12-17 Asia/Shanghai) → Frontiers in Psychology (Submission started 2026-12-18)</td><td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">Sustainability (MDPI SuSy)；稿号 sustainability-4808118。2026-12-14 03:54:01 +08:00 投稿成功（门户当时原文 All steps completed / has been successfully submitted，收稿邮件发至 wenquan@hngm.edu.cn，该邮箱未接入邮件 API）。2026-12-17 21:45 +08:00（Asia/Shanghai）核验 复核 MDPI SuSy 门户：该稿已从 Under processing 移入 Rejected / Withdrawn / Archived 分组，Manuscript Information Overview 状态原文 “Status | Rejected by editor”，Under processing (0)。门户该页未显示拒稿决定日期，只给 Received Date 13 December 2026；拒稿邮件应发至 wenquan@hngm.edu.cn（未接入 API），故拒稿的确切决定时间与编辑部意见原文未能核实，不臆测。账号 wenquan@hngm.edu.cn（密码见 Notion 密码合集 → auth.mdpi.com，不入库）。论文仓库：https://github.com/WENQUAN0816/zhuxuejia-paper-5-smart-age-friendly-retrofit-historic-communities-place-attachment-tech-acceptance（submission_record.md 保留投稿证据；拒稿需在门户/hngm 邮箱补证后再更新）。</td>
 <td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">&nbsp;</td>
 <td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">&nbsp;</td>
 <td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">6</td>
+</tr>
+
+<tr bgcolor="#f2f2f2" style="background-color:#f2f2f2;">
+<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top; white-space: nowrap;">&#9898;</td>
+<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">遗产街区中老年人的意义建构与地方依恋：结构方程模型框架</td>
+<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">Frontiers in Psychology (Rejected: 1871456; 2026-07-28 15:58 Asia/Shanghai) → PLOS ONE (Submitted 2026-12-15 02:00 +08:00, ID PONE-D-26-63385) → PLOS ONE (Edits requested: PONE-D-26-63385; article type must change to Study Protocol / Registered Report Protocol; 2026-12-17 16:26 +08:00, due ~2027-01-07; still in Submissions Sent Back to Author) → Frontiers in Public Health (portal draft 11271577 started 2026-12-21, not submitted)</td>
+<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">Frontiers 自有投稿系统（https://www.frontiersin.org）；目标期刊 Frontiers in Public Health，section Aging and Public Health（JournalId 1560 / SpecialtyId 2020）；article type 目标 Conceptual Analysis，但该 section 门户不提供（阻塞 A）。2026-12-21 草稿 id 11271577：https://www.frontiersin.org/submission/submit?status=p&amp;id=11271577；已存 标题 / running title / 结构化摘要 / scope statement；未上传文件、未选 article type。PLOS ONE 历史：Editorial Manager，账号 QUAN WEN，稿号 PONE-D-26-63385（2026-12-15 02:00:34 +08:00 提交；2026-12-17 16:26:40 退回），该记录仍是 Submissions Sent Back to Author，撤回前不能声明一稿一投。稿件包：submission_frontiers/Z2-FIPH_frontiers_public-health_latex_source_20261218.zip；仓库 commit bf4d13e。</td>
+<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;"></td>
+<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">&nbsp;</td>
+<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">3</td>
 </tr>
 
 <tr bgcolor="#ffd9ec" style="background-color:#ffd9ec;">
@@ -479,15 +480,14 @@
 <td bgcolor="#ffd9ec" style="background-color:#ffd9ec; vertical-align: top;">0</td>
 </tr>
 
-<tr bgcolor="#f2f2f2" style="background-color:#f2f2f2;">
-<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top; white-space: nowrap;">⚪</td>
-<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">遗产街区中老年人的意义建构与地方依恋：结构方程模型框架</td>
-<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">Frontiers in Psychology (Rejected: 1871456; 2026-07-28 15:58 Asia/Shanghai) → PLOS ONE (Submitted 2026-12-15 02:00 +08:00, ID PONE-D-26-63385) → PLOS ONE (Edits requested: PONE-D-26-63385; article type must change to Study Protocol / Registered Report Protocol; 2026-12-17 16:26 +08:00, due ~2027-01-07; still in Submissions Sent Back to Author) → Frontiers in Public Health (portal draft 11271577 started 2026-12-21, not submitted)</td>
-<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">Frontiers 自有投稿系统（https://www.frontiersin.org）；目标期刊 Frontiers in Public Health，section Aging and Public Health（JournalId 1560 / SpecialtyId 2020）；article type 目标 Conceptual Analysis，但该 section 门户不提供（阻塞 A）。2026-12-21 草稿 id 11271577：https://www.frontiersin.org/submission/submit?status=p&amp;id=11271577；已存 标题 / running title / 结构化摘要 / scope statement；未上传文件、未选 article type。PLOS ONE 历史：Editorial Manager，账号 QUAN WEN，稿号 PONE-D-26-63385（2026-12-15 02:00:34 +08:00 提交；2026-12-17 16:26:40 退回），该记录仍是 Submissions Sent Back to Author，撤回前不能声明一稿一投。稿件包：submission_frontiers/Z2-FIPH_frontiers_public-health_latex_source_20261218.zip；仓库 commit bf4d13e。</td>
-<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">&nbsp;</td>
-<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">&nbsp;</td>
-<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">3</td>
-</tr></tr>
+<tr bgcolor="#fff8d9" style="background-color:#fff8d9;">
+<td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top; white-space: nowrap;">&#128993;</td>
+<td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">用于自动代码审查评论生成的上下文与结构特征融合混合 Transformer-MLP 模型</td>
+<td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">Software: Practice and Experience (Rejected: 3978540; 2026-09-15) → Algorithms (Declined: algorithms-4806350; 2026-12-14) → Computers (Submitted: computers-4813039; 2026-12-15) → Computers (Declined: computers-4813039; 2026-12-16) → Systems and Soft Computing (Submitted: SASC-D-26-01973; 2026-12-21)</td><td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">【投稿系统账号】用户名：xuepinghan118@gmail.com（SuSy 无独立用户名，以邮箱登录）；注册邮箱（投稿系统个人信息）：xuepinghan118@gmail.com；ORCID：未绑定；系统作者：Xueping Han；与 LaTeX 作者：一致。</td>
+<td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">【投稿系统账号】投稿系统：Elsevier 新投稿服务 https://submit.editorialmanager.com/SASC（不是传统 Editorial Manager 界面；该刊 EM 的 Article Type 下拉为空）。账号：Elsevier ID xuepinghan118@gmail.com（2026-12-21 新建，邮箱已验证）；SASC EM 账号 xuepinghan118（密码见 Notion 密码合集 → www.editorialmanager.com/sasc）；投稿系统注册邮箱：xuepinghan118@gmail.com；ORCID：未绑定；系统个人信息作者：Xueping Han，Prof.，Henan Vocational and Technical College，Zhengzhou，China；稿件作者：Xueping Han（单作者、通讯作者）；与 LaTeX 作者一致。稿号：SASC-D-26-01973；投稿时间：2026-12-21 17:01（Asia/Shanghai）；状态：Manuscript Submitted。</td>
+<td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">01a01717-398a-70c3-b411-f1736601a234</td>
+<td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">4</td>
+</tr>
 
 <tr bgcolor="#fff8d9" style="background-color:#fff8d9;">
 <td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top; white-space: nowrap;">&#128993;</td>
