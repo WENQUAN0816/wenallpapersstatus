@@ -45,9 +45,9 @@
 <td valign="top" width="34%">
 <table width="100%">
 <tr><th>状态</th><th>数量</th></tr>
-<tr bgcolor="#f2f2f2" style="background-color:#f2f2f2;"><td>&#9898; 待投稿</td><td>42</td></tr>
+<tr bgcolor="#f2f2f2" style="background-color:#f2f2f2;"><td>&#9898; 待投稿</td><td>41</td></tr>
 <tr bgcolor="#ffd9ec" style="background-color:#ffd9ec;"><td>&#128150; 需修订</td><td>1</td></tr>
-<tr bgcolor="#fff8d9" style="background-color:#fff8d9;"><td>&#128993; 内审中</td><td>13</td></tr>
+<tr bgcolor="#fff8d9" style="background-color:#fff8d9;"><td>&#128993; 内审中</td><td>14</td></tr>
 <tr bgcolor="#e8f9ee" style="background-color:#e8f9ee;"><td>&#128994; 外审中</td><td>2</td></tr>
 <tr bgcolor="#dbeafe" style="background-color:#dbeafe;"><td>&#9989; 已接受</td><td>15</td></tr>
 <tr><td><strong>合计</strong></td><td><strong>73</strong></td></tr>
@@ -418,15 +418,6 @@
 
 <tr bgcolor="#f2f2f2" style="background-color:#f2f2f2;">
 <td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top; white-space: nowrap;">&#9898;</td>
-<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">DHA-BiGRU：用于自动代码审查评论分类的双注意力层次门控 BiGRU</td>
-<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">Software Testing, Verification and Reliability (Rejected: 2654260; 2026-06-22) → Computers (Submitted: computers-4806346; 2026-12-13) → Computers (Declined: computers-4806346; 2026-12-16)</td><td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">【投稿系统账号】用户名：xuepinghan118@gmail.com（SuSy 无独立用户名，以邮箱登录）；注册邮箱（投稿系统个人信息）：xuepinghan118@gmail.com；ORCID：未绑定；系统作者：Xueping Han；与 LaTeX 作者：一致。MDPI SuSy；期刊：Computers；Section：AI-Driven Innovations；稿号/Submission ID：computers-4806346；Article type：Article；投稿时间：2026-12-13 04:42:04 Asia/Shanghai（确认邮件 Date 头 2026-12-12 21:xx +0100 换算）；确认邮件：computers@mdpi.com → xuepinghan118@gmail.com，主题 [Computers] Manuscript ID: computers-4806346 - Submission Received；APC：1800 CHF（Invoice responsibility: Individual，CHF 结算）；投稿版本：manuscript_mdpi.tex / manuscript_mdpi.pdf（MDPI 官方 mdpi.cls + mdpi.bst，摘要 ≤200 词，六项声明齐备），仓库 commit 95c4fd6；论文仓库：https://github.com/WENQUAN0816/han-DHA-BiGRU；证据：仓库 mdpi_submission/ 下 confirmation_20261213.png、confirmation_text.txt、submission_record.md；README.md 含投稿系统账号信息；未存储密码、cookie、token 或会话。</td>
-<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">用户名：xuepinghan118@gmail.com（SuSy 无独立用户名，以邮箱登录）；注册邮箱：xuepinghan118@gmail.com；ORCID：未绑定；系统个人信息作者：Xueping Han。投稿系统：MDPI SuSy（https://susy.mdpi.com/）；投稿系统用户名/登录标识：xuepinghan118@gmail.com（SuSy 无独立用户名，以邮箱登录，页面右上角显示同一邮箱）；投稿系统注册邮箱（Primary Email）：xuepinghan118@gmail.com；投稿系统个人信息：Xueping Han，Title=Prof.，Affiliation=Henan Vocational and Technical College，Country=China，Time Zone=UTC+08:00；ORCID：未绑定（Profile 页 ORCID 栏显示 “Create or connect your ORCID iD”，五篇投稿作者记录 ORCID 字段均为空）；稿件作者：Xueping Han（单作者、通讯作者，xuepinghan118@gmail.com）；作者一致性：投稿系统账号 / 系统个人信息 / 稿件作者为同一人同一邮箱，无不一致；密码：见 Notion 密码合集 → MDPI，未在本仓库存储。</td>
-<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">01a01717-398a-70c3-b411-f1736601a234</td>
-<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">3</td>
-</tr>
-
-<tr bgcolor="#f2f2f2" style="background-color:#f2f2f2;">
-<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top; white-space: nowrap;">&#9898;</td>
 <td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">LLM 生成测试用例优化：AI 辅助软件测试中的质量缺陷表征与缓解</td>
 <td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">Software Testing, Verification and Reliability (Rejected: 3670125; 2026-06-22) → Information (Submitted: information-4806328; 2026-12-13) → Information (Declined: information-4806328; 2026-12-16)</td><td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">【投稿系统账号】用户名：xuepinghan118@gmail.com（SuSy 无独立用户名，以邮箱登录）；注册邮箱（投稿系统个人信息）：xuepinghan118@gmail.com；ORCID：未绑定；系统作者：Xueping Han；与 LaTeX 作者：一致。MDPI SuSy；期刊：Information；Section：Artificial Intelligence；稿号/Submission ID：information-4806328；Article type：Article；投稿时间：2026-12-13 04:27:56 Asia/Shanghai（确认邮件 Date 头 2026-12-12 21:xx +0100 换算）；确认邮件：information@mdpi.com → xuepinghan118@gmail.com，主题 [Information] Manuscript ID: information-4806328 - Submission Received；APC：1800 CHF（Invoice responsibility: Individual，CHF 结算）；投稿版本：manuscript_mdpi.tex / manuscript_mdpi.pdf（MDPI 官方 mdpi.cls + mdpi.bst，摘要 ≤200 词，六项声明齐备），仓库 commit 9d20616；论文仓库：https://github.com/WENQUAN0816/han-LLM-Test-Refinement；证据：仓库 mdpi_submission/ 下 confirmation_20261213.png、confirmation_text.txt、submission_record.md；README.md 含投稿系统账号信息；未存储密码、cookie、token 或会话。</td>
 <td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">用户名：xuepinghan118@gmail.com（SuSy 无独立用户名，以邮箱登录）；注册邮箱：xuepinghan118@gmail.com；ORCID：未绑定；系统个人信息作者：Xueping Han。投稿系统：MDPI SuSy（https://susy.mdpi.com/）；投稿系统用户名/登录标识：xuepinghan118@gmail.com（SuSy 无独立用户名，以邮箱登录，页面右上角显示同一邮箱）；投稿系统注册邮箱（Primary Email）：xuepinghan118@gmail.com；投稿系统个人信息：Xueping Han，Title=Prof.，Affiliation=Henan Vocational and Technical College，Country=China，Time Zone=UTC+08:00；ORCID：未绑定（Profile 页 ORCID 栏显示 “Create or connect your ORCID iD”，五篇投稿作者记录 ORCID 字段均为空）；稿件作者：Xueping Han（单作者、通讯作者，xuepinghan118@gmail.com）；作者一致性：投稿系统账号 / 系统个人信息 / 稿件作者为同一人同一邮箱，无不一致；密码：见 Notion 密码合集 → MDPI，未在本仓库存储。</td>
@@ -462,14 +453,14 @@
 </tr>
 
 <tr bgcolor="#f2f2f2" style="background-color:#f2f2f2;">
-<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top; white-space: nowrap;">⚪</td>
+<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top; white-space: nowrap;">&#9898;</td>
 <td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">遗产街区中老年人的意义建构与地方依恋：结构方程模型框架</td>
 <td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">Frontiers in Psychology (Rejected: 1871456; 2026-07-28 15:58 Asia/Shanghai) → PLOS ONE (Submitted 2026-12-15 02:00 +08:00, ID PONE-D-26-63385) → PLOS ONE (Edits requested: PONE-D-26-63385; article type must change to Study Protocol / Registered Report Protocol; 2026-12-17 16:26 +08:00, due ~2027-01-07; still in Submissions Sent Back to Author) → Frontiers in Public Health (portal draft 11271577, article type Hypothesis and Theory, all tiles completed 2026-12-21, NOT submitted)</td>
 <td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">Frontiers 自有投稿系统（https://www.frontiersin.org）；Frontiers in Public Health，section Aging and Public Health（JournalId 1560 / SpecialtyId 2020），article type **Hypothesis and Theory**（ArticleTypeId 26；A-type，12,000 词上限，APC CHF 3,250）。草稿 id 11271577：https://www.frontiersin.org/submission/submit?status=p&amp;id=11271577 ；已上传 manuscript_frontiers.tex / common_references.bib / manuscript_frontiers.pdf + Fig1–Fig8.TIF（8 张，600dpi RGB）；8 个 keywords 已落库；作者 Xuejia Zhu → Quan Wen（唯一通讯）→ Suebsiri Saelee，CRediT 已落库；Statements/Editorial/Payment 已完成（APC 仅勾知情，未付款）；一稿一投声明未勾（PLOS PONE-D-26-63385 未撤回），最终 Submit 未点。PLOS 历史：Editorial Manager，账号 QUAN WEN，稿号 PONE-D-26-63385（2026-12-15 02:00:34 +08:00 提交；2026-12-17 16:26:40 退回），仍在 Submissions Sent Back to Author。稿件包：submission_frontiers/Z2-FIPH_frontiers_public-health_latex_source_20261218.zip；仓库 commit 5ba6c3d。</td>
-<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">&nbsp;</td>
+<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;"></td>
 <td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">&nbsp;</td>
 <td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">3</td>
-</tr></tr>
+</tr>
 
 <tr bgcolor="#ffd9ec" style="background-color:#ffd9ec;">
 <td bgcolor="#ffd9ec" style="background-color:#ffd9ec; vertical-align: top; white-space: nowrap;">&#128150;</td>
@@ -478,6 +469,15 @@
 <td bgcolor="#ffd9ec" style="background-color:#ffd9ec; vertical-align: top;">&nbsp;</td>
 <td bgcolor="#ffd9ec" style="background-color:#ffd9ec; vertical-align: top;">&nbsp;</td>
 <td bgcolor="#ffd9ec" style="background-color:#ffd9ec; vertical-align: top;">0</td>
+</tr>
+
+<tr bgcolor="#fff8d9" style="background-color:#fff8d9;">
+<td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top; white-space: nowrap;">&#128993;</td>
+<td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">DHA-BiGRU：用于自动代码审查评论分类的双注意力层次门控 BiGRU</td>
+<td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">Software Testing, Verification and Reliability (Rejected: 2654260; 2026-06-22) → Computers (Submitted: computers-4806346; 2026-12-13) → Computers (Declined: computers-4806346; 2026-12-16) → Systems and Soft Computing (Submitted: SASC-S-26-02243; 2026-12-21)</td><td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">【投稿系统账号】用户名：xuepinghan118@gmail.com（SuSy 无独立用户名，以邮箱登录）；注册邮箱（投稿系统个人信息）：xuepinghan118@gmail.com；ORCID：未绑定；系统作者：Xueping Han；与 LaTeX 作者：一致。MDPI SuSy；期刊：Computers；Section：AI-Driven Innovations；稿号/Submission ID：computers-4806346；Article type：Article；投稿时间：2026-12-13 04:42:04 Asia/Shanghai（确认邮件 Date 头 2026-12-12 21:xx +0100 换算）；确认邮件：computers@mdpi.com → xuepinghan118@gmail.com，主题 [Computers] Manuscript ID: computers-4806346 - Submission Received；APC：1800 CHF（Invoice responsibility: Individual，CHF 结算）；投稿版本：manuscript_mdpi.tex / manuscript_mdpi.pdf（MDPI 官方 mdpi.cls + mdpi.bst，摘要 ≤200 词，六项声明齐备），仓库 commit 95c4fd6；论文仓库：https://github.com/WENQUAN0816/han-DHA-BiGRU；证据：仓库 mdpi_submission/ 下 confirmation_20261213.png、confirmation_text.txt、submission_record.md；README.md 含投稿系统账号信息；未存储密码、cookie、token 或会话。</td>
+<td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">【投稿系统账号】投稿系统：Elsevier 新投稿服务 https://submit.editorialmanager.com/SASC（该刊 Editorial Manager 的 Article Type 下拉为空）；账号：Elsevier ID xuepinghan118@gmail.com（2026-12-21 新建，邮箱已验证）；SASC EM 账号 xuepinghan118（密码见 Notion 密码合集 → www.editorialmanager.com/sasc）；注册邮箱：xuepinghan118@gmail.com；ORCID：未绑定；系统个人信息作者：Xueping Han，Prof.，Henan Vocational and Technical College，Zhengzhou，China；稿件作者：Xueping Han（单作者、通讯作者）；与 LaTeX 作者一致。稿号：SASC-S-26-02243；投稿时间：2026-12-21 17:27（Asia/Shanghai）。</td>
+<td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">01a01717-398a-70c3-b411-f1736601a234</td>
+<td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">3</td>
 </tr>
 
 <tr bgcolor="#fff8d9" style="background-color:#fff8d9;">
