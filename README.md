@@ -45,9 +45,9 @@
 <td valign="top" width="34%">
 <table width="100%">
 <tr><th>状态</th><th>数量</th></tr>
-<tr bgcolor="#f2f2f2" style="background-color:#f2f2f2;"><td>&#9898; 待投稿</td><td>41</td></tr>
+<tr bgcolor="#f2f2f2" style="background-color:#f2f2f2;"><td>&#9898; 待投稿</td><td>40</td></tr>
 <tr bgcolor="#ffd9ec" style="background-color:#ffd9ec;"><td>&#128150; 需修订</td><td>1</td></tr>
-<tr bgcolor="#fff8d9" style="background-color:#fff8d9;"><td>&#128993; 内审中</td><td>14</td></tr>
+<tr bgcolor="#fff8d9" style="background-color:#fff8d9;"><td>&#128993; 内审中</td><td>15</td></tr>
 <tr bgcolor="#e8f9ee" style="background-color:#e8f9ee;"><td>&#128994; 外审中</td><td>2</td></tr>
 <tr bgcolor="#dbeafe" style="background-color:#dbeafe;"><td>&#9989; 已接受</td><td>15</td></tr>
 <tr><td><strong>合计</strong></td><td><strong>73</strong></td></tr>
@@ -445,15 +445,6 @@
 
 <tr bgcolor="#f2f2f2" style="background-color:#f2f2f2;">
 <td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top; white-space: nowrap;">&#9898;</td>
-<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">历史社区智慧适老化改造策略的居民支持：整合地方依恋与技术接受</td>
-<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">Buildings (Rejected: buildings-4326137) → Buildings (Rejected: buildings-4326224) → Land (Rejected: land-4335735) → Frontiers in Environmental Science (Rejected: 1889154; decision email 2026-09-18 17:53:29 Asia/Shanghai) → Sustainability (Submitted 2026-12-14 03:54 +08:00, ID sustainability-4808118) → Sustainability (Rejected: sustainability-4808118; portal status &quot;Rejected by editor&quot;, verified 2026-12-17 Asia/Shanghai) → Frontiers in Psychology (Submission started 2026-12-18) → Frontiers in Psychology (draft 11271594, 7 tiles Completed, NOT submitted, 2026-12-21)</td><td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">Sustainability (MDPI SuSy)；稿号 sustainability-4808118。2026-12-14 03:54:01 +08:00 投稿成功（门户当时原文 All steps completed / has been successfully submitted，收稿邮件发至 wenquan@hngm.edu.cn，该邮箱未接入邮件 API）。2026-12-17 21:45 +08:00（Asia/Shanghai）核验 复核 MDPI SuSy 门户：该稿已从 Under processing 移入 Rejected / Withdrawn / Archived 分组，Manuscript Information Overview 状态原文 “Status | Rejected by editor”，Under processing (0)。门户该页未显示拒稿决定日期，只给 Received Date 13 December 2026；拒稿邮件应发至 wenquan@hngm.edu.cn（未接入 API），故拒稿的确切决定时间与编辑部意见原文未能核实，不臆测。账号 wenquan@hngm.edu.cn（密码见 Notion 密码合集 → auth.mdpi.com，不入库）。论文仓库：https://github.com/WENQUAN0816/zhuxuejia-paper-5-smart-age-friendly-retrofit-historic-communities-place-attachment-tech-acceptance（submission_record.md 保留投稿证据；拒稿需在门户/hngm 邮箱补证后再更新）。 2026-12-21 续跑：Frontiers 草稿 11271594（Hypothesis and Theory，Environmental Psychology，A 型 APC CHF 3,250），除可选的 Related Frontiers article 外所有 tile 已 Completed；正文上传 manuscript_frontiers.PDF/TEX + common_references.BIB，5 张图以 600-dpi RGB TIFF 上传成功（此前 PDF 图被门户以 unsupported file type 拒绝）；作者电话由用户提供（不入库）；停在最终确认页，未点 Submit。repo commit 8a4f0c7。</td>
-<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">&nbsp;</td>
-<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">&nbsp;</td>
-<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">7</td>
-</tr>
-
-<tr bgcolor="#f2f2f2" style="background-color:#f2f2f2;">
-<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top; white-space: nowrap;">&#9898;</td>
 <td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">遗产街区中老年人的意义建构与地方依恋：结构方程模型框架</td>
 <td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">Frontiers in Psychology (Rejected: 1871456; 2026-07-28 15:58 Asia/Shanghai) → PLOS ONE (Submitted 2026-12-15 02:00 +08:00, ID PONE-D-26-63385) → PLOS ONE (Edits requested: PONE-D-26-63385; article type must change to Study Protocol / Registered Report Protocol; 2026-12-17 16:26 +08:00, due ~2027-01-07; still in Submissions Sent Back to Author) → Frontiers in Public Health (portal draft 11271577, article type Hypothesis and Theory, all tiles completed 2026-12-21, NOT submitted)</td>
 <td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">Frontiers 自有投稿系统（https://www.frontiersin.org）；Frontiers in Public Health，section Aging and Public Health（JournalId 1560 / SpecialtyId 2020），article type **Hypothesis and Theory**（ArticleTypeId 26；A-type，12,000 词上限，APC CHF 3,250）。草稿 id 11271577：https://www.frontiersin.org/submission/submit?status=p&amp;id=11271577 ；已上传 manuscript_frontiers.tex / common_references.bib / manuscript_frontiers.pdf + Fig1–Fig8.TIF（8 张，600dpi RGB）；8 个 keywords 已落库；作者 Xuejia Zhu → Quan Wen（唯一通讯）→ Suebsiri Saelee，CRediT 已落库；Statements/Editorial/Payment 已完成（APC 仅勾知情，未付款）；一稿一投声明未勾（PLOS PONE-D-26-63385 未撤回），最终 Submit 未点。PLOS 历史：Editorial Manager，账号 QUAN WEN，稿号 PONE-D-26-63385（2026-12-15 02:00:34 +08:00 提交；2026-12-17 16:26:40 退回），仍在 Submissions Sent Back to Author。稿件包：submission_frontiers/Z2-FIPH_frontiers_public-health_latex_source_20261218.zip；仓库 commit 59554f2。</td>
@@ -469,6 +460,15 @@
 <td bgcolor="#ffd9ec" style="background-color:#ffd9ec; vertical-align: top;">&nbsp;</td>
 <td bgcolor="#ffd9ec" style="background-color:#ffd9ec; vertical-align: top;">&nbsp;</td>
 <td bgcolor="#ffd9ec" style="background-color:#ffd9ec; vertical-align: top;">0</td>
+</tr>
+
+<tr bgcolor="#fff8d9" style="background-color:#fff8d9;">
+<td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top; white-space: nowrap;">&#128993;</td>
+<td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">历史社区智慧适老化改造策略的居民支持：整合地方依恋与技术接受</td>
+<td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">Buildings (Rejected: buildings-4326137) → Buildings (Rejected: buildings-4326224) → Land (Rejected: land-4335735) → Frontiers in Environmental Science (Rejected: 1889154; decision email 2026-09-18 17:53:29 Asia/Shanghai) → Sustainability (Submitted 2026-12-14 03:54 +08:00, ID sustainability-4808118) → Sustainability (Rejected: sustainability-4808118; portal status &quot;Rejected by editor&quot;, verified 2026-12-17 Asia/Shanghai) → Frontiers in Psychology (Submission started 2026-12-18) → Frontiers in Psychology (draft 11271594, 7 tiles Completed, NOT submitted, 2026-12-21) → Frontiers in Psychology (Submitted 2026-12-21 18:02 +08:00, ID 2105419; Hypothesis and Theory, Environmental Psychology section)</td><td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">Frontiers 自有投稿系统（https://www.frontiersin.org）；稿号 2105419（draft id 11271594）；CDP 9243 / profile F:\chrome-profiles\p9243。2026-12-21 18:02 +08:00 提交成功，确认页原文「Completed! Thank you for submitting your manuscript to Frontiers.」，My Frontiers 项目列表 stage=initialValidation。此前 MDPI SuSy：稿号 sustainability-4808118，2026-12-14 03:54:01 +08:00 投稿成功，2026-12-17 21:45 +08:00 复核为 Rejected by editor。</td>
+<td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">&nbsp;</td>
+<td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">&nbsp;</td>
+<td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">8</td>
 </tr>
 
 <tr bgcolor="#fff8d9" style="background-color:#fff8d9;">
