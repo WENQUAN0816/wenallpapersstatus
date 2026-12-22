@@ -1,6 +1,6 @@
 # 全部论文投稿状态
 
-> **最后更新：** 2026-12-21
+> **最后更新：** 2026-12-22
 
 > 前端显示仅保留中文内容；期刊名称保持英文；GitHub 仓库链接不在前端表格显示。
 
@@ -45,9 +45,9 @@
 <td valign="top" width="34%">
 <table width="100%">
 <tr><th>状态</th><th>数量</th></tr>
-<tr bgcolor="#f2f2f2" style="background-color:#f2f2f2;"><td>&#9898; 待投稿</td><td>38</td></tr>
+<tr bgcolor="#f2f2f2" style="background-color:#f2f2f2;"><td>&#9898; 待投稿</td><td>37</td></tr>
 <tr bgcolor="#ffd9ec" style="background-color:#ffd9ec;"><td>&#128150; 需修订</td><td>1</td></tr>
-<tr bgcolor="#fff8d9" style="background-color:#fff8d9;"><td>&#128993; 内审中</td><td>17</td></tr>
+<tr bgcolor="#fff8d9" style="background-color:#fff8d9;"><td>&#128993; 内审中</td><td>18</td></tr>
 <tr bgcolor="#e8f9ee" style="background-color:#e8f9ee;"><td>&#128994; 外审中</td><td>2</td></tr>
 <tr bgcolor="#dbeafe" style="background-color:#dbeafe;"><td>&#9989; 已接受</td><td>15</td></tr>
 <tr><td><strong>合计</strong></td><td><strong>73</strong></td></tr>
@@ -425,16 +425,6 @@
 <td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">5</td>
 </tr>
 
-<tr bgcolor="#f2f2f2" style="background-color:#f2f2f2;">
-<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top; white-space: nowrap;">&#9898;</td>
-<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">遗产街区中老年人的意义建构与地方依恋：结构方程模型框架</td>
-<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">Frontiers in Psychology (Rejected: 1871456; 2026-07-28 15:58 Asia/Shanghai) → PLOS ONE (Submitted 2026-12-15 02:00 +08:00, ID PONE-D-26-63385) → PLOS ONE (Edits requested: PONE-D-26-63385; article type must change to Study Protocol / Registered Report Protocol; 2026-12-17 16:26 +08:00, due ~2027-01-07; still in Submissions Sent Back to Author) → Frontiers in Public Health (portal draft 11271577, article type Hypothesis and Theory, all tiles completed 2026-12-21, NOT submitted)</td>
-<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">Frontiers 自有投稿系统（https://www.frontiersin.org）；Frontiers in Public Health，section Aging and Public Health（JournalId 1560 / SpecialtyId 2020），article type **Hypothesis and Theory**（ArticleTypeId 26；A-type，12,000 词上限，APC CHF 3,250）。草稿 id 11271577：https://www.frontiersin.org/submission/submit?status=p&amp;id=11271577 ；已上传 manuscript_frontiers.tex / common_references.bib / manuscript_frontiers.pdf + Fig1–Fig8.TIF（8 张，600dpi RGB）；8 个 keywords 已落库；作者 Xuejia Zhu → Quan Wen（唯一通讯）→ Suebsiri Saelee，CRediT 已落库；Statements/Editorial/Payment 已完成（APC 仅勾知情，未付款）；一稿一投声明未勾（PLOS PONE-D-26-63385 未撤回），最终 Submit 未点。PLOS 历史：Editorial Manager，账号 QUAN WEN，稿号 PONE-D-26-63385（2026-12-15 02:00:34 +08:00 提交；2026-12-17 16:26:40 退回），仍在 Submissions Sent Back to Author。稿件包：submission_frontiers/Z2-FIPH_frontiers_public-health_latex_source_20261218.zip；仓库 commit 59554f2。</td>
-<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;"></td>
-<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">&nbsp;</td>
-<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">3</td>
-</tr>
-
 <tr bgcolor="#ffd9ec" style="background-color:#ffd9ec;">
 <td bgcolor="#ffd9ec" style="background-color:#ffd9ec; vertical-align: top; white-space: nowrap;">&#128150;</td>
 <td bgcolor="#ffd9ec" style="background-color:#ffd9ec; vertical-align: top;">基于三维点云特征与 SHAP 可解释集成学习的老年住宅环境跌倒风险空间预测</td>
@@ -442,6 +432,16 @@
 <td bgcolor="#ffd9ec" style="background-color:#ffd9ec; vertical-align: top;">&nbsp;</td>
 <td bgcolor="#ffd9ec" style="background-color:#ffd9ec; vertical-align: top;">&nbsp;</td>
 <td bgcolor="#ffd9ec" style="background-color:#ffd9ec; vertical-align: top;">0</td>
+</tr>
+
+<tr bgcolor="#fff8d9" style="background-color:#fff8d9;">
+<td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top; white-space: nowrap;">&#128993;</td>
+<td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">遗产街区中老年人的意义建构与地方依恋：结构方程模型框架</td>
+<td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">Frontiers in Psychology (Rejected: 1871456; 2026-07-28 15:58 Asia/Shanghai) → PLOS ONE (Submitted 2026-12-15 02:00 +08:00, ID PONE-D-26-63385) → PLOS ONE (Edits requested: PONE-D-26-63385; article type must change to Study Protocol / Registered Report Protocol; 2026-12-17 16:26 +08:00, due ~2027-01-07; still in Submissions Sent Back to Author) → Frontiers in Public Health (portal draft 11271577, article type Hypothesis and Theory, all tiles completed 2026-12-21, NOT submitted) → Frontiers in Public Health (Submitted 2026-12-22 21:2x +08:00, ID 2106953; Hypothesis and Theory, Aging and Public Health section)</td>
+<td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">Frontiers 自有投稿系统（https://www.frontiersin.org）；稿号 2106953（draft id 11271577）；CDP 9248 / profile F:\chrome-profiles\p9248。2026-12-22 21:27 +08:00 提交成功，确认页原文「Completed! Thank you for submitting your manuscript to Frontiers.」，My Frontiers 项目列表 stage=initialValidation。此前 PLOS ONE：稿号 PONE-D-26-63385，2026-12-15 02:00:34 +08:00 提交（Editorial Manager，账号 QUAN WEN），2026-12-17 16:26:40 +08:00 退回（要求改 Study Protocol / Registered Report Protocol），用户已决定不修回、任其自动撤稿。</td>
+<td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;"></td>
+<td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">&nbsp;</td>
+<td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">4</td>
 </tr>
 
 <tr bgcolor="#fff8d9" style="background-color:#fff8d9;">
