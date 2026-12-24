@@ -1,6 +1,6 @@
 # 全部论文投稿状态
 
-> **最后更新：** 2026-12-22
+> **最后更新：** 2026-12-24
 
 > 前端显示仅保留中文内容；期刊名称保持英文；GitHub 仓库链接不在前端表格显示。
 
@@ -45,9 +45,9 @@
 <td valign="top" width="34%">
 <table width="100%">
 <tr><th>状态</th><th>数量</th></tr>
-<tr bgcolor="#f2f2f2" style="background-color:#f2f2f2;"><td>&#9898; 待投稿</td><td>37</td></tr>
+<tr bgcolor="#f2f2f2" style="background-color:#f2f2f2;"><td>&#9898; 待投稿</td><td>39</td></tr>
 <tr bgcolor="#ffd9ec" style="background-color:#ffd9ec;"><td>&#128150; 需修订</td><td>1</td></tr>
-<tr bgcolor="#fff8d9" style="background-color:#fff8d9;"><td>&#128993; 内审中</td><td>18</td></tr>
+<tr bgcolor="#fff8d9" style="background-color:#fff8d9;"><td>&#128993; 内审中</td><td>16</td></tr>
 <tr bgcolor="#e8f9ee" style="background-color:#e8f9ee;"><td>&#128994; 外审中</td><td>2</td></tr>
 <tr bgcolor="#dbeafe" style="background-color:#dbeafe;"><td>&#9989; 已接受</td><td>15</td></tr>
 <tr><td><strong>合计</strong></td><td><strong>73</strong></td></tr>
@@ -425,6 +425,24 @@
 <td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">5</td>
 </tr>
 
+<tr bgcolor="#f2f2f2" style="background-color:#f2f2f2;">
+<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top; white-space: nowrap;">&#9898;</td>
+<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">马来西亚监狱老年服刑人员住区适老化环境评估：指标工具与 AHP 优先结构</td>
+<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">Cities (Rejected: JCIT-D-26-08628; 2026-11-30) → Habitat International (Rejected: HABITATINT-D-26-05286; 2026-12-04) → Sustainable Cities and Society (Rejected: SCSI-D-26-15965; 2026-12-15)</td><td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">Editorial Manager / Sustainable Cities and Society（期刊代码 SCSI）；英文题名 An Indicator Instrument and AHP Priority Structure for Assessing Age-Responsive Residential Environments for Older Prisoners in Malaysia；2026-12-14 03:58 Asia/Shanghai（UTC+08:00）提交，确认页 URL https://submit.editorialmanager.com/SCSI/31eec964-3144-44d3-80a4-64fc49db8bce/confirmation，确认页首句原文 “Your manuscript has now been submitted”；Article type Full Length Article；Publishing option Subscription（非 OA）；稿号未回写（待收稿确认邮件补入，不得臆测）；作者 5 位：Quan Wen（通讯，wenquan@student.usm.my，USM）、Mazran Ismail（USM）、Muhammad Hafeez Abdul Nasir（USM）、XiaoXi Zhao（Henan Industry and Trade Vocational College）、Shixin Sun（USM）；上传 6 件：title-page-scs.pdf、manuscript_blinded_scs.pdf（55 页）、cover_letter.pdf、manuscript_latex_source.zip（LaTeX source files 槽）、highlights.txt、Supplementary.pdf（358 页）；门户无 ORCID 字段、无门户内 AI 声明字段，按用户明确指令稿内未加 AI 声明；证据 scs_submission/confirmation_20261214.png（75 KB）、scs_submission/confirmation_review_before_submit_20261214.png；本稿为拒稿后转投：Cities JCIT-D-26-08628（2026-11-30 拒）→ Habitat International HABITATINT-D-26-05286（2026-12-02 10:19 Asia/Shanghai 提交，服务端 2026-12-02T02:19:41.816Z，status=SUBMITTED，确认页首句 “Your manuscript has now been submitted”，2026-12-04 21:48 拒）；论文仓库 WENQUAN0816/paper-72-Age-Responsive-Environmental-Assessment-Older-Prisoners-Malaysia。未存储密码。</td>
+<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">submit.editorialmanager.com（SCSI）；EM 账号注册 2026-02-22，用户名 EMIdentity_a1c9f4a8-1d8d-4cd5-ba94-92bf38e8b5d4，登录邮箱 wenquan@student.usm.my（密码未落账）；历史 Elsevier 新投稿服务 submit.elsevier.com：用户名 QuanWenUSM、显示名 Quan Wen、注册邮箱 wenquan@student.usm.my。未存储密码。</td>
+<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">&nbsp;</td>
+<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">3</td>
+</tr>
+
+<tr bgcolor="#f2f2f2" style="background-color:#f2f2f2;">
+<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top; white-space: nowrap;">&#9898;</td>
+<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">世界模型介导的住宅室内适老化评估：五十指标框架与可观测性轴</td>
+<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">Automation in Construction (Transferred to JBE: AUTCON-D-26-07038; 2026-11-29) → Journal of Building Engineering (Rejected: JBE-D-26-22547; 2026-12-06) → Advanced Engineering Informatics (Rejected: ADVEI-D-26-14805; 2026-12-15)</td><td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">Editorial Manager / Advanced Engineering Informatics（期刊代码 ADVEI）；英文题名 Can a Generative World Model Support Age-Responsive Assessment of the Residential Interior? A Fifty-Indicator Framework with an Observability Axis；2026-12-14 05:01 Asia/Shanghai（UTC+08:00）提交，确认页 URL https://submit.editorialmanager.com/ADVEI/683b18e3-fab1-431d-b99e-3754f856f602/confirmation，确认页首句原文 “Your manuscript has now been submitted”；草稿 UUID 683b18e3-fab1-431d-b99e-3754f856f602；Article type Full length article；学科分类 Architectural Engineering；Publishing option Subscription（非 OA）；数据共享答 No（附 174 字符说明：数据随稿与附件提供、解析文件以 SHA-256 存档、无人类被试数据）；SSRN 预印本答 NO；稿号未回写（待收稿确认邮件补入，不得臆测）；作者 4 位：Wen Quan（通讯，wenquan@hngm.edu.cn，USM）、Mazran Ismail（USM）、Muhammad Hafeez Abdul Nasir（USM）、Shixin Sun（USM），本稿不含 XiaoXi Zhao；上传 7 件全部 valid：manuscript.pdf（43 页）、cover_letter.pdf、manuscript_flat.tex、manuscript_latex_source.zip（25 成员）、Supplementary.pdf（165 页，Table S1-S10）、supplementary_data_files.zip（23 MB，S1-S10 CSV + README）、highlights.txt；门户无 ORCID 字段、无门户内 AI 声明字段，随稿 PDF 含中性化 Declaration of generative AI use 节（manuscript_flat.tex 第 1318 行附近）；证据说明：EM 截图接口反复超时（os error 10060），未能生成 confirmation 截图，确认页全文已以文本形式逐字提取存档；本稿为拒稿后转投：Automation in Construction AUTCON-D-26-07038（2026-11-29 17:41 Asia/Shanghai 提交，2026-12-01 17:56 编辑部转投 JBE）→ Journal of Building Engineering JBE-D-26-22547（2026-12-01 17:56 Asia/Shanghai 提交，2026-12-06 02:26 拒）；论文仓库 WENQUAN0816/paper-74-World-Model-Age-Responsive-Assessment-Residential-Interior-Observability。未存储密码。</td>
+<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">submit.editorialmanager.com（ADVEI）；EM 账号 2026-12-13 04:50 注册，用户名 wenquan@hngm.edu.cn（密码经邮件重置链接设置，未落账存储）。未存储密码。</td>
+<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">0</td>
+<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">3</td>
+</tr>
+
 <tr bgcolor="#ffd9ec" style="background-color:#ffd9ec;">
 <td bgcolor="#ffd9ec" style="background-color:#ffd9ec; vertical-align: top; white-space: nowrap;">&#128150;</td>
 <td bgcolor="#ffd9ec" style="background-color:#ffd9ec; vertical-align: top;">基于三维点云特征与 SHAP 可解释集成学习的老年住宅环境跌倒风险空间预测</td>
@@ -514,24 +532,6 @@
 <td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">2026-12-14 04:08:18 +08:00（Asia/Shanghai）：SAGE Open（ScholarOne Manuscripts）正式提交完成，稿号 SO-26-17771。提交前最后一次门禁核对全部通过：期刊为 sageopen（非其他刊）、Manuscript Title 与 Z1 一致、作者顺序 Zhu, Xuejia → WEN, QUAN → Saelee, Suebsiri（Wen 为登录/投稿作者、唯一通讯）、文件清单正好 8 个且 manuscript.tex 排第一（Main Document）、Funding=Education Department of Henan Province 无批准号、服务器 10 页 proof 已阅（Anonymous&#215;4、无署名泄漏、图1-5与32条参考文献齐全）。门户状态 Initial Checklist；收稿确认邮件已收到（Gmail 1a27105094ef9d26）。期刊信息：SAGE Open，SSCI/ESCI 综合社科 OA 刊，Double anonymized 双盲审稿，APC $2400（与官方指南一致）。待用户手工事项：① 在 ScholarOne 账户内用「Associate your existing ORCID ID」正式关联 ORCID 0009-0005-3975-8104（编辑部明确表示不能代填）；② 决定 ScholarOne 账户邮箱（wenquan6328@gmail.com）与 title page 通讯邮箱（wenquan@student.usm.my）的取舍，如需改用 USM 邮箱请在账户内修改并通知编辑部引用 SO-26-17771。2026-12-13 用户裁决署名与基金：第一作者 Xuejia Zhu，第二作者兼唯一通讯 Quan Wen（USM SHBP + 河南工贸双机构），第三作者 Suebsiri Saelee。Funding=河南省教育厅人文社会科学研究项目青年项目（黄河国家文化公园文化遗产价值重构与活化路径研究），无批准号。本稿为纯概念框架稿，未报告任何实证数据；逆向项目 E:\NX\1213ZX1从空间符号到社会实践NX数据 未被打开/引用/写入。历史：Buildings 2026-08-10 用户确认拒稿；2026-05-03 曾准备 Buildings 本地投稿包。论文仓库提交 1325682226c4b08ab7828acd09e142bb643066f7（main，local=origin）。</td>
 <td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">&nbsp;</td>
 <td bgcolor="#fff8d9" style="background-color:#fff8d9; vertical-align: top;">1</td>
-</tr>
-
-<tr bgcolor="#f2f2f2" style="background-color:#f2f2f2;">
-<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top; white-space: nowrap;">&#9898;</td>
-<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">马来西亚监狱老年服刑人员住区适老化环境评估：指标工具与 AHP 优先结构</td>
-<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">Cities (Rejected: JCIT-D-26-08628; 2026-11-30) → Habitat International (Rejected: HABITATINT-D-26-05286; 2026-12-04) → Sustainable Cities and Society (Rejected: SCSI-D-26-15965; 2026-12-15)</td><td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">Editorial Manager / Sustainable Cities and Society（期刊代码 SCSI）；英文题名 An Indicator Instrument and AHP Priority Structure for Assessing Age-Responsive Residential Environments for Older Prisoners in Malaysia；2026-12-14 03:58 Asia/Shanghai（UTC+08:00）提交，确认页 URL https://submit.editorialmanager.com/SCSI/31eec964-3144-44d3-80a4-64fc49db8bce/confirmation，确认页首句原文 “Your manuscript has now been submitted”；Article type Full Length Article；Publishing option Subscription（非 OA）；稿号未回写（待收稿确认邮件补入，不得臆测）；作者 5 位：Quan Wen（通讯，wenquan@student.usm.my，USM）、Mazran Ismail（USM）、Muhammad Hafeez Abdul Nasir（USM）、XiaoXi Zhao（Henan Industry and Trade Vocational College）、Shixin Sun（USM）；上传 6 件：title-page-scs.pdf、manuscript_blinded_scs.pdf（55 页）、cover_letter.pdf、manuscript_latex_source.zip（LaTeX source files 槽）、highlights.txt、Supplementary.pdf（358 页）；门户无 ORCID 字段、无门户内 AI 声明字段，按用户明确指令稿内未加 AI 声明；证据 scs_submission/confirmation_20261214.png（75 KB）、scs_submission/confirmation_review_before_submit_20261214.png；本稿为拒稿后转投：Cities JCIT-D-26-08628（2026-11-30 拒）→ Habitat International HABITATINT-D-26-05286（2026-12-02 10:19 Asia/Shanghai 提交，服务端 2026-12-02T02:19:41.816Z，status=SUBMITTED，确认页首句 “Your manuscript has now been submitted”，2026-12-04 21:48 拒）；论文仓库 WENQUAN0816/paper-72-Age-Responsive-Environmental-Assessment-Older-Prisoners-Malaysia。未存储密码。</td>
-<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">submit.editorialmanager.com（SCSI）；EM 账号注册 2026-02-22，用户名 EMIdentity_a1c9f4a8-1d8d-4cd5-ba94-92bf38e8b5d4，登录邮箱 wenquan@student.usm.my（密码未落账）；历史 Elsevier 新投稿服务 submit.elsevier.com：用户名 QuanWenUSM、显示名 Quan Wen、注册邮箱 wenquan@student.usm.my。未存储密码。</td>
-<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">&nbsp;</td>
-<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">3</td>
-</tr>
-
-<tr bgcolor="#f2f2f2" style="background-color:#f2f2f2;">
-<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top; white-space: nowrap;">&#9898;</td>
-<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">世界模型介导的住宅室内适老化评估：五十指标框架与可观测性轴</td>
-<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">Automation in Construction (Transferred to JBE: AUTCON-D-26-07038; 2026-11-29) → Journal of Building Engineering (Rejected: JBE-D-26-22547; 2026-12-06) → Advanced Engineering Informatics (Rejected: ADVEI-D-26-14805; 2026-12-15)</td><td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">Editorial Manager / Advanced Engineering Informatics（期刊代码 ADVEI）；英文题名 Can a Generative World Model Support Age-Responsive Assessment of the Residential Interior? A Fifty-Indicator Framework with an Observability Axis；2026-12-14 05:01 Asia/Shanghai（UTC+08:00）提交，确认页 URL https://submit.editorialmanager.com/ADVEI/683b18e3-fab1-431d-b99e-3754f856f602/confirmation，确认页首句原文 “Your manuscript has now been submitted”；草稿 UUID 683b18e3-fab1-431d-b99e-3754f856f602；Article type Full length article；学科分类 Architectural Engineering；Publishing option Subscription（非 OA）；数据共享答 No（附 174 字符说明：数据随稿与附件提供、解析文件以 SHA-256 存档、无人类被试数据）；SSRN 预印本答 NO；稿号未回写（待收稿确认邮件补入，不得臆测）；作者 4 位：Wen Quan（通讯，wenquan@hngm.edu.cn，USM）、Mazran Ismail（USM）、Muhammad Hafeez Abdul Nasir（USM）、Shixin Sun（USM），本稿不含 XiaoXi Zhao；上传 7 件全部 valid：manuscript.pdf（43 页）、cover_letter.pdf、manuscript_flat.tex、manuscript_latex_source.zip（25 成员）、Supplementary.pdf（165 页，Table S1-S10）、supplementary_data_files.zip（23 MB，S1-S10 CSV + README）、highlights.txt；门户无 ORCID 字段、无门户内 AI 声明字段，随稿 PDF 含中性化 Declaration of generative AI use 节（manuscript_flat.tex 第 1318 行附近）；证据说明：EM 截图接口反复超时（os error 10060），未能生成 confirmation 截图，确认页全文已以文本形式逐字提取存档；本稿为拒稿后转投：Automation in Construction AUTCON-D-26-07038（2026-11-29 17:41 Asia/Shanghai 提交，2026-12-01 17:56 编辑部转投 JBE）→ Journal of Building Engineering JBE-D-26-22547（2026-12-01 17:56 Asia/Shanghai 提交，2026-12-06 02:26 拒）；论文仓库 WENQUAN0816/paper-74-World-Model-Age-Responsive-Assessment-Residential-Interior-Observability。未存储密码。</td>
-<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">submit.editorialmanager.com（ADVEI）；EM 账号 2026-12-13 04:50 注册，用户名 wenquan@hngm.edu.cn（密码经邮件重置链接设置，未落账存储）。未存储密码。</td>
-<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">0</td>
-<td bgcolor="#f2f2f2" style="background-color:#f2f2f2; vertical-align: top;">3</td>
 </tr>
 
 <tr bgcolor="#fff8d9" style="background-color:#fff8d9;">
